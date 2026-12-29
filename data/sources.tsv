@@ -147,3 +147,13 @@ ANO	Aluminum Anodizers Council	What is anodizing?	行业资料	铝氧化层、�
 NIT	Bodycote	Case hardening without subsequent hardening	厂商资料	渗氮与氮碳共渗的特点	https://www.bodycote.com/what-we-do/precision-heat-treatment/case-hardening-without-subsequent-%20hardening-operation/
 COLD	TWI	Cold spraying	技术资料	低温固态粉末沉积及工业适用性	https://www.twi-global.com/what-we-do/research-and-technology/technologies/coating-and-surface-engineering/cold-spraying
 WAAM	TWI	Arc additive manufacturing	技术资料	送丝电弧增材、近净成形和后加工	https://www.twi-global.com/what-we-do/services-and-support/arc-additive-manufacturing
+AMQ	NIST	High-consequence additive manufacturing · Strategy	研究报告	金属增材制造的过程控制、鉴定和评估	https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.600-10.pdf
+MIM	MPIF	Metal injection molding tutorial	行业资料	MIM 工艺链、原料及成形与烧结环节	https://www.mpif.org/Events/PowderMet2024/Program2024/EducationalOpportunities/MetalInjectionMoldingTutorial.aspx
+ENERGY	U.S. DOE	Process heat basics	技术资料	工业过程加热方式和能效措施	https://www.energy.gov/cmei/ito/process-heat-basics
+P2	US EPA	Fabricated metal industry	监管资料	金属制品制造污染预防的工序背景，不作现行排放限值	https://www.epa.gov/sites/default/files/2015-08/documents/fabricatedmetalindustry.pdf
+LOCK	OSHA	Control of hazardous energy	安全资料	维修及清理设备前危险能量控制	https://www.osha.gov/control-hazardous-energy
+PMI	Thermo Fisher Scientific	PMI · XRF, LIBS and OES	厂商资料	手持 XRF 测碳局限和低碳牌号鉴别	https://www.thermofisher.com/blog/metals/pmi-technologies-whats-the-difference-between-xrf-libs-and-oes/
+UT	ASNT	Ultrasonic testing · PAUT, TOFD	技术资料	超声检测技术选择、优点和局限	https://www.asnt.org/what-is-nondestructive-testing/methods/ultrasonic-testing
+CT	NIST	Evaluating CT for metrology	研究报告	材料穿透厚度对计算机层析几何测量的影响	https://www.nist.gov/publications/evaluating-ct-metrology-influence-material-thickness-measurements
+MT	ASNT	Magnetic particle testing	技术资料	铁磁材料、漏磁场与检测方法	https://www.asnt.org/what-is-nondestructive-testing/methods/magnetic-particle-testing
+PRESS	HSE	GS4 · Safety requirements for pressure testing	安全资料	试压的储能风险、隔离、胜任能力和安全工作系统	https://www.hse.gov.uk/pubns/gs4.pdf
