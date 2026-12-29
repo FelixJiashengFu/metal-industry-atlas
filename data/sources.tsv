@@ -1,0 +1,121 @@
+id	org	title	kind	note	url
+WS	worldsteel	The steelmaking process	行业流程	原料、两条主要钢铁路线、半成品与下游用途	https://worldsteel.org/about-steel/steelmaking-process/
+RAW	worldsteel	Raw materials	行业流程	高炉转炉与电炉炉料。平均投入不作为工厂配比	https://worldsteel.org/about-steel/raw-materials/
+WS26	worldsteel	World Steel in Figures 2026	统计资料	2025 年炼钢方法、连铸和产量表。保留估算和统计口径	https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/
+GREEN	worldsteel	Breakthrough technologies	行业综述	氢基直接还原、碳管理和电力约束	https://worldsteel.org/climate-action/breakthrough-technologies/
+MCS	USGS	Mineral Commodity Summaries 2026	统计资料	按元素检索矿山生产、用途、回收与供应风险。区分金属量和矿量	https://pubs.usgs.gov/publication/mcs2026
+NBS	国家统计局	2025 年国民经济和社会发展统计公报	统计资料	主要工业产品产量、粗钢、钢材和有色金属。注意脚注	https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html
+IEA	IEA	Global Critical Minerals Outlook 2026	研究报告	执行摘要中的供应链集中、投资与冶炼环节	https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary
+IEAS	IEA 等	The Breakthrough Agenda Report 2026	研究报告	钢铁章节，已公布项目、需求与标准的区别	https://www.iea.org/files/db5f570c-e35a-4535-8358-ca8f79b1400f/BreakthroughAgendaReport2026.pdf
+NRC	Natural Resources Canada	Aluminum facts	统计资料	加拿大铝产业分布及 2024 年原铝估算	https://natural-resources.canada.ca/minerals-mining/mining-data-statistics-analysis/minerals-metals-facts/aluminum-facts
+BF	欧盟 JRC	Iron and Steel Production · JRC69967	工艺报告	烧结、焦化、炼铁、炼钢、精炼、连铸及排放环节	https://doi.org/10.2791/97469
+FM	欧盟 JRC	Ferrous Metals Processing · JRC131649	工艺报告	热轧、冷轧、拉丝、连续及批量热浸镀	https://doi.org/10.2760/196475
+NF	欧盟 JRC	Non-Ferrous Metals Industries · JRC107041	工艺报告	铜、铝、锌铅、贵金属、铁合金与再生冶炼	https://doi.org/10.2760/8224
+SF	欧盟 JRC	Smitheries and Foundries · JRC140209	工艺报告	锻造、铸造、造型、熔炼、清理与环境措施	https://doi.org/10.2760/4805267
+AL	Aluminum Association	Aluminum Production and Processing	行业流程	原铝、二次铝、半成品制造	https://www.aluminum.org/aluminum-production-and-processing
+ALP	Aluminum Association	Processing 101	行业流程	铝铸造、挤压、轧制和锻造	https://www.aluminum.org/processing-101
+ALN	Aluminum Association	Standards	注册目录	铝合金及状态命名、成分登记册入口	https://www.aluminum.org/standards
+ALF	European Aluminium Foil Association	Alufoil Production	行业流程	箔坯、轧制及双合	https://www.alufoil.org/Alufoil-Production
+ALD	European Aluminium	Aluminium Automotive Manual · Design with aluminium	行业手册	汽车用铝设计、材料形态与连接	https://european-aluminium.eu/wp-content/uploads/2022/11/aam-design-2-design-with-aluminium.pdf
+IAI	International Aluminium Institute	Primary Aluminium Smelting Energy Intensity	统计资料	电解能耗指标和边界定义	https://international-aluminium.org/statistics/primary-aluminium-smelting-energy-intensity/
+CU	Copper Development Association	Wrought and Cast Copper Alloys	注册目录	UNS 铜合金检索，区分加工与铸造，注意产品形态和状态	https://alloys.copper.org/
+CUL	International Copper Association	Copper Environmental Profile	行业研究	从采矿、选矿到阴极铜的原生与再生物料路径，火法与湿法分支	https://copperalliance.org/wp-content/uploads/2023/05/ICA-LCI-GlobalSummary-202305-F.pdf
+SS	worldstainless	Categories, grades and product forms	行业手册	不锈钢家族、组织、典型牌号和产品形态	https://worldstainless.org/about-stainless/what-are-stainless-steels/categories-grades-and-product-forms/
+SSP	Euro Inox / worldstainless	Pickling and Passivating Stainless Steel	行业手册	热着色、表面污染、酸洗与钝化目的	https://worldstainless.org/wp-content/uploads/2025/02/Passivating_Pickling_EN.pdf
+AH	WorldAutoSteel	AHSS Guidelines · Defining Steels	行业手册	汽车板、常规高强钢与先进高强钢的组织和命名	https://ahssinsights.org/metallurgy/defining-steels/
+PHS	WorldAutoSteel	Press Hardened Steels Primer	行业手册	热冲压、模内淬火和材料体系	https://ahssinsights.org/forming/press-hardened-steels/phs-and-pqs-overview/
+PM	MPIF	Introducing Powder Metallurgy	行业流程	压制烧结、热等静压、注射成形和增材	https://www.mpif.org/IntrotoPM.aspx
+AM	NIST	Additive Manufacturing Technologies	技术资料	粉床熔融、定向能量沉积等设备原理与测量研究	https://www.nist.gov/additive-manufacturing/additive-manufacturing-technologies
+NDT	ASNT	Nondestructive testing methods	技术资料	无损检测原理、材料约束及应用	https://www.asnt.org/what-is-nondestructive-testing/methods
+WELD	TWI	What is welding?	技术资料	焊接分类、接头及热影响区	https://www.twi-global.com/technical-knowledge/faqs/what-is-welding
+GMA	TWI	Gas Metal Arc Welding · MIG/MAG	技术资料	保护气体差别及熔滴过渡	https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-mig-mag-welding
+FS	TWI	Friction Processes	技术资料	固相连接、摩擦堆焊和异种材料	https://www.twi-global.com/what-we-do/research-and-technology/technologies/welding-joining-and-cutting/friction-welding/home
+WF	TWI	Lack of sidewall and inter-run fusion	技术资料	未熔合形貌、成因和检测	https://www.twi-global.com/technical-knowledge/job-knowledge/weld-defects-imperfections-in-welds-lack-of-sidewall-and-inter-run-fusion-041
+HDG	American Galvanizers Association	ASTM Specifications	行业手册	制件、五金件、设计和检验规范分工	https://galvanizeit.org/specification-and-inspection/coating-specifications/astm-specs
+VENT	American Galvanizers Association	Hollow Structures	行业手册	中空制件通气、排液和挂镀设计复核	https://galvanizeit.org/designing-for-hot-dip-galvanizing/design-fabrication/venting-drainage/hollow-structures
+STEEL	SteelConstruction.info	Steel construction products	行业手册	板型材、空心截面、冷成形与镀层	https://steelconstruction.info/topics/design/steel-construction-products/
+FAB	SteelConstruction.info	Fabrication	行业手册	钢构件放样、切割、组焊、尺寸与制造交付	https://steelconstruction.info/topics/fabrication/
+PREP	SteelConstruction.info	Surface preparation	行业手册	涂装前表面状态、喷射处理和边缘	https://steelconstruction.info/topics/corrosion-protection/surface-preparation
+TUBE	Tenaris	Environmental Product Declaration · Seamless steel tubes	厂商案例	无缝管制造系统实例，环境数据不可跨厂套用	https://www.tenaris.com/umbraco/surface/downloads/pdf?url=%2Fmedia%2Fgfbeo4ae%2Fepd-seamless-steel-tubes.pdf
+BOLT	Fastenal	Screw Threads · Design	厂商案例	滚压与切削螺纹的差异	https://www.fastenal.com/content/feds/pdf/Article%20-%20Screw%20Threads%20Design.pdf
+BRG	SKF	Rolling bearings · Components and materials	厂商案例	滚道、滚动体、保持架及钢材	https://cdn.skfmediahub.skf.com/api/public/0901d196802809de/pdf_preview_medium/Rolling_bearings_-_17000_1_EN_pdf_preview_medium.pdf
+GEAR	Gear Solutions	Grinding Guidelines for Superior Surfaces	行业文章	齿轮精磨、表面完整性与烧伤风险	https://gearsolutions.com/features/grinding-guidelines-for-superior-surfaces/
+CUT	Sandvik Coromant	Formulas and definitions for turning · Metric	厂商资料	切削速度、进给和车削时间的公制公式	https://cdn.sandvik.coromant.com/files/sitecollectiondocuments/services/metal-cutting-e-learning/formulas-and-definitions/formulas-and-deinitions-for-turning-metric-enu.pdf
+DUST	OSHA	Combustible Dust	安全资料	金属细粉着火、爆炸与危害辨识	https://www.osha.gov/combustible-dust/
+FUME	CCOHS	Welding · Fumes and gases	安全资料	母材、镀层、焊材和通风条件对暴露的影响	https://www.ccohs.ca/oshanswers/safety_haz/welding/fumes.html
+MELT	HSE	Safety hazards in the molten metal industries	安全资料	熔融金属接触水、起吊与维护风险	https://www.hse.gov.uk/moltenmetals/safety-topics.htm
+EPA	US EPA	Metal Finishing Effluent Guidelines	监管资料	表面处理工序及废水边界。美国监管背景	https://www.epa.gov/eg/metal-finishing-effluent-guidelines
+STAT	NIST / SEMATECH	e-Handbook of Statistical Methods	技术手册	第 2、6 章，测量过程、统计控制与过程能力	https://www.itl.nist.gov/div898/handbook/
+FE	ASM International	ASM Handbook 1 · Properties and Selection: Irons, Steels, and High-Performance Alloys	手册目录	钢、铸铁和高性能合金的组织与选用	https://dl.asminternational.org/handbooks/edited-volume/16/Properties-and-Selection-Irons-Steels-and-High
+CI	ASM International	ASM Handbook 1A · Cast Iron Science and Technology	手册目录	灰铁、球铁、蠕铁、可锻铸铁和组织控制	https://dl.asminternational.org/handbooks/edited-volume/52/Cast-Iron-Science-and-Technology
+NON	ASM International	ASM Handbook 2 · Properties and Selection: Nonferrous Alloys and Special-Purpose Materials	手册目录	有色合金、功能材料和特殊用途材料	https://dl.asminternational.org/handbooks/edited-volume/14/Properties-and-Selection-Nonferrous-Alloys-and
+ALL	ASM International	ASM Handbook 2B · Properties and Selection of Aluminum Alloys	手册目录	铝合金系列、状态、性能与应用	https://dl.asminternational.org/handbooks/edited-volume/91/Properties-and-Selection-of-Aluminum-Alloys
+HT	ASM International	ASM Handbook 4A · Steel Heat Treating Fundamentals and Processes	手册目录	钢的相变、退火、淬回火和表层改性	https://dl.asminternational.org/handbooks/edited-volume/18/Steel-Heat-Treating-Fundamentals-and-Processes
+HTN	ASM International	ASM Handbook 4E · Heat Treating of Nonferrous Alloys	手册目录	铝、铜、镍、钛等有色合金的热处理	https://dl.asminternational.org/handbooks/edited-volume/10/Heat-Treating-of-Nonferrous-Alloys
+SURF	ASM International	ASM Handbook 5 · Surface Engineering	手册目录	清理、镀层、涂装、转化与表面工程	https://dl.asminternational.org/handbooks/edited-volume/20/Surface-Engineering
+JOIN	ASM International	ASM Handbook 6 · Welding, Brazing, and Soldering	手册目录	熔焊、钎焊、软钎焊及接头	https://dl.asminternational.org/handbooks/edited-volume/61/Welding-Brazing-and-Soldering
+JW	ASM International	ASM Handbook 6A · Welding Fundamentals and Processes	手册目录	焊接热源与固相、熔化连接方法	https://dl.asminternational.org/handbooks/edited-volume/28/Welding-Fundamentals-and-Processes
+POW	ASM International	ASM Handbook 7 · Powder Metallurgy	手册目录	制粉、压实、致密化、烧结和粉末材料	https://dl.asminternational.org/handbooks/edited-volume/22/Powder-Metallurgy
+MECH	ASM International	ASM Handbook 8 · Mechanical Testing and Evaluation	手册目录	力学试样、载荷形式和评价指标	https://dl.asminternational.org/handbooks/edited-volume/47/Mechanical-Testing-and-Evaluation
+MET	ASM International	ASM Handbook 9 · Metallography and Microstructures	手册目录	制样、金相组织和定量显微分析	https://dl.asminternational.org/handbooks/edited-volume/38/Metallography-and-Microstructures
+CHAR	ASM International	ASM Handbook 10 · Materials Characterization	手册目录	材料表征、化学分析和微区方法	https://dl.asminternational.org/handbooks/book/100/Materials-Characterization
+FAIL	ASM International	ASM Handbook 11 · Failure Analysis and Prevention	手册目录	失效模式、现场证据和原因调查	https://dl.asminternational.org/handbooks/edited-volume/139/Failure-Analysis-and-Prevention
+COR	ASM International	ASM Handbook 13A · Corrosion: Fundamentals, Testing, and Protection	手册目录	腐蚀机理、防护及实验室试验局限	https://dl.asminternational.org/handbooks/edited-volume/46/Corrosion-Fundamentals-Testing-and-Protection
+BULK	ASM International	ASM Handbook 14A · Metalworking: Bulk Forming	手册目录	锻造、轧制、挤压、拉拔与体积成形	https://dl.asminternational.org/handbooks/edited-volume/31/Metalworking-Bulk-Forming
+SHEET	ASM International	ASM Handbook 14B · Metalworking: Sheet Forming	手册目录	板材冲裁、拉深、弯曲、辊压与成形性	https://dl.asminternational.org/handbooks/edited-volume/35/Metalworking-Sheet-Forming
+CAST	ASM International	ASM Handbook 15 · Casting	手册目录	模具、充型、凝固、铸件特征和缺陷	https://dl.asminternational.org/handbooks/edited-volume/27/Casting
+MACH	ASM International	ASM Handbook 16 · Machining	手册目录	切削、磨削、精整与特种加工	https://dl.asminternational.org/handbooks/edited-volume/33/Machining
+ND	ASM International	ASM Handbook 17 · Nondestructive Evaluation of Materials	手册目录	无损评价、仪器选择和检测边界	https://dl.asminternational.org/handbooks/edited-volume/55/Nondestructive-Evaluation-of-Materials
+TRIB	ASM International	ASM Handbook 18 · Friction, Lubrication, and Wear Technology	手册目录	接触、润滑和磨损机制	https://dl.asminternational.org/handbooks/edited-volume/50/Friction-Lubrication-and-Wear-Technology
+FRAC	ASM International	ASM Handbook 19 · Fatigue and Fracture	手册目录	疲劳、裂纹扩展和断裂	https://dl.asminternational.org/handbooks/edited-volume/34/Fatigue-and-Fracture
+MODEL	ASM International	ASM Handbook 22A · Fundamentals of Modeling for Metals Processing	手册目录	金属加工建模和材料参数	https://dl.asminternational.org/handbooks/edited-volume/57/Fundamentals-of-Modeling-for-Metals-Processing
+SIM	ASM International	ASM Handbook 22B · Metals Process Simulation	手册目录	工艺模拟与实验校验	https://dl.asminternational.org/handbooks/edited-volume/58/Metals-Process-Simulation
+TEAL	Aluminum Association	Teal Sheets · December 2025	注册目录	按四位号检索变形铝成分上下限。注意单值、余量和注释	https://www.aluminum.org/sites/default/files/2026-01/Teal%20Sheets%20December%202025.pdf
+PINK	Aluminum Association	Pink Sheets · 2025	注册目录	铸件及铸锭的铝合金编号、成分说明与脚注	https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+AL6	Hydro	EN AW-6063 · Extruded products	厂商样本	核型材状态和壁厚分档，读表底注释	https://www.hydro.com/Document/Doc/Hydro%20EN%20AW%206063.PDF?docId=7823
+AL8	Hydro	EN AW-6082 · Extruded products	厂商样本	挤压型材机械性能、状态与厚度范围	https://www.hydro.com/globalassets/08-about-hydro/hydro-worldwide/germany/extrusion-germany/alloy-data-sheets/hydro-en-aw-6082.pdf
+SS1	Outokumpu	Core range datasheet	厂商样本	304、304L 等产品典型化学成分及性能表	https://www.outokumpu.com/en/products/product-ranges/-/media/files/products/core/outokumpu-core-range-datasheet.pdf?modified=20251117111909&revision=025e9931-a1d5-4c8f-8ff5-f881d38916da
+SS2	Outokumpu	Supra range datasheet	厂商样本	含钼奥氏体不锈钢的典型成分、耐蚀性和加工	https://www.outokumpu.com/-/media/files/products/supra/outokumpu-supra-range-datasheet.pdf?modified=20251117111951&revision=7a909396-d1f3-4d36-9c1c-99606be41fd2
+SS3	Outokumpu	Forta range datasheet	厂商样本	双相钢产品成分、强度与应用	https://www.outokumpu.com/-/media/files/products/forta/outokumpu-forta-range-datasheet.pdf?hash=7B45A6772A1C9FEFB2A94D694F888912&modified=20251117111938&revision=a7abe2a9-7ebb-45aa-88bf-ce0e9d4aca12
+NI1	Special Metals	Alloy 718 · Technical bulletin	厂商样本	表 1 限定成分、物性及不同处理态试验条件	https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-718.pdf
+NI2	Special Metals	Alloy 625 · Technical bulletin	厂商样本	表 1 限定成分和固溶强化特征	https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-625.pdf
+TI1	TIMET	TIMETAL 6-4 · Properties	厂商样本	Ti-6Al-4V 产品形态、处理态、力学与物理性能	https://www.timet.com/assets/local/documents/technicalmanuals/TIMETAL_6-4_Properties.pdf
+S355	SSAB	S355J2+N Zero · Product data	厂商样本	给定钢厂的钢板厚度、性能及方向，非全行业规范	https://www.ssab.com/en/brands-and-products/ssab-zero/product-offer/s355j2-plus-n-zero
+ELEC	Nippon Steel	Technical Report 122 · Electrical steel	厂商研究	电机用电工钢与磁性评价的应用讨论	https://www.nipponsteel.com/en/tech/report/pdf/122-25.pdf
+MAG	TDK	Neodymium magnets · HAL process	厂商研究	烧结钕铁硼及晶界控制实例	https://product.tdk.com/system/files/dam/doc/content/archive/en/tdk_tj_hal_e_0420_2.pdf
+SAC	Indium Corporation	SAC305 · Product data sheet	厂商样本	无铅钎料名义成分及用途	https://documents.indium.com/qdynamo/download.php?docid=5418
+BE	OSHA	Beryllium · Exposure evaluation and controls	安全资料	铍合金加工、空气暴露评估和工程控制	https://www.osha.gov/beryllium/exposure-evaluation-controls
+PCB	Würth Elektronik	Basics of PCB production · Part 1	厂商资料	电沉积铜箔和轧制退火铜箔差别	https://www.we-online.com/files/pdf1/webinar-presentation-basics-of-pcb-production-part1-we-cbt-en.pdf
+ZN	International Zinc Association	Zinc die casting alloys	行业手册	Zamak 和 ZA 系列性能取舍	https://diecasting.zinc.org/alloys/
+MG	Dynacast	Magnesium die casting	厂商案例	AZ91D、AM60B 压铸应用和性能取舍	https://www.dynacast.com/en-gb/metals/magnesium
+BEND	SSAB	Press brake · Workpiece recommendations	厂商资料	折弯方向、切边和工具要求应与钢级相配	https://www.ssab.com/en/support/how-to-process/how-to-bend/how-to-press-brake/how-to-set-up-the-work-piece/recommendations
+CHAIN	ASI	Chain of Custody · Guidance 2.1	行业手册	铝链条核算、质量平衡与声明边界	https://aluminium-stewardship.org/wp-content/uploads/2023/04/ASI-Chain-of-Custody-Standard-Guidance-V2.1-April-2023.pdf
+LCA	US EPA	Criteria for Product Category Rules	监管资料	环境产品声明、产品种类规则和比较边界	https://www.epa.gov/system/files/documents/2024-08/final-pcr-criteria_8-7-24_508.pdf
+CPK	NIST / SEMATECH	6.1.6 · What is Process Capability?	技术手册	过程稳定性、分布假设和能力指数公式	https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm
+C11000	Copper Development Association	UNS C11000	合金数据	成分、物性及产品用途。电导率注意温度与状态脚注	https://alloys.copper.org/alloy/C11000
+C12200	Copper Development Association	UNS C12200	合金数据	成分、物性及产品用途。电导率注意温度与状态脚注	https://alloys.copper.org/alloy/C12200
+C26000	Copper Development Association	UNS C26000	合金数据	成分、物性及产品用途。电导率注意温度与状态脚注	https://alloys.copper.org/alloy/C26000
+C17200	Copper Development Association	UNS C17200	合金数据	成分、物性及产品用途。电导率注意温度与状态脚注	https://alloys.copper.org/alloy/C17200
+C51000	Copper Development Association	UNS C51000	合金数据	成分、物性及产品用途。电导率注意温度与状态脚注	https://alloys.copper.org/alloy/C51000
+C70600	Copper Development Association	UNS C70600	合金数据	成分、物性及产品用途。电导率注意温度与状态脚注	https://alloys.copper.org/alloy/C70600
+C93200	Copper Development Association	UNS C93200	合金数据	成分、物性及产品用途。电导率注意温度与状态脚注	https://alloys.copper.org/alloy/C93200
+C95400	Copper Development Association	UNS C95400	合金数据	成分、物性及产品用途。电导率注意温度与状态脚注	https://alloys.copper.org/alloy/C95400
+C18150	Copper Development Association	UNS C18150	合金数据	成分、物性及产品用途。电导率注意温度与状态脚注	https://alloys.copper.org/alloy/C18150
+LEAD	OSHA	Battery manufacturing · Hazards	安全资料	含铅电池制造和回收的暴露危害	https://www.osha.gov/battery-manufacturing/hazards
+CR6	OSHA	Hexavalent Chromium	安全资料	不锈钢热作和铬系表面处理中的职业危害	https://www.osha.gov/hexavalent-chromium
+GUARD	OSHA	Machine guarding · Hazardous motions and actions	安全资料	夹点、卷入、剪切和冲压危险	https://www.osha.gov/etools/machine-guarding/introduction/hazardous-motions-actions
+MWF	CCOHS	Metalworking fluids	安全资料	金属加工液接触、雾化与健康风险	https://www.ccohs.ca/oshanswers/chemicals/metalworking_fluids.html
+SMA	ASM International	Shape Memory Alloys	手册摘要	形状记忆和超弹性合金的物理机制及特征	https://dl.asminternational.org/handbooks/edited-volume/49/chapter-abstract/599672/Shape-Memory-Alloys
+PGM	Heraeus	Palladium · Contact materials	厂商样本	贵金属触点材料的物性与应用	https://pim.heraeus.com/datasheets/HPM/FM/Contact%20Materials/Pd_Datasheet_EN_%28Heraeus_Precious_Metals%29.pdf
+RE	U.S. DOE	Rare Earth Permanent Magnets · Supply chain	研究报告	永磁体的原材料、加工与供应链	https://www.energy.gov/sites/default/files/2024-12/Neodymium%2520Magnets%2520Supply%2520Chain%2520Report%2520-%2520Final%5B1%5D.pdf
+HIP	Bodycote	What we do	厂商资料	热处理与热等静压工业服务类别	https://www.bodycote.com/investors/our-business/what-we-do/?lang=en
+ION	Bodycote	Ion implantation	厂商资料	表面离子注入的作用、对象与工艺限制	https://www.bodycote.com/wp-content/uploads/2024/06/FICHE_implantation_ionique_2016-EN-2.pdf
+REC	Heraeus	Precious metal recycling	厂商资料	贵金属物料循环、精炼与质量管理	https://www.heraeus.com/media/media/hpm/doc_hpm/products_and_solutions_12/hydrogen_systems_4/precious-metal-recycling.pdf
+CRM	U.S. DOE	Critical Materials Assessment 2023	研究报告	电工材料、磁体及能源系统用金属	https://www.energy.gov/sites/default/files/2023-07/doe-critical-material-assessment_07312023.pdf
+CLAD	TWI	What is roll bonding?	技术资料	复合板带轧制结合原理与典型层合应用	https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-roll-bonding
+DT	NIST	Digital twin implementation based on ISO 23247	研究报告	以具体制造用例确定数字孪生的数据接口	https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.400-2.pdf
+WC	Hyperion Materials & Technologies	Cemented carbide	厂商资料	硬质相、黏结相与性能折中	https://www.hyperionmt.com/en/Resources/materials/cemented-carbide/
+REF	Plansee	Our metals drive · 100 years	厂商资料	钼、钨的粉末冶金工业背景	https://www.plansee.com/100/content/Plansee_100Jahre-Festschrift_EN.pdf
+SC	Niobium technical library	Fabrication and application of NbTi and Nb3Sn superconductors	技术论文	多芯超导线的加工路线区别	https://www.niobium.tech/-/media/niobiumtech/attachments-biblioteca-tecnica/nt_fabrication-and-application-of-nbti-and-nb3sn-superconductors.pdf
+MMC	U.S. OSTI 收录	Metal matrix composites	研究资料	金属基颗粒增强与制造工艺背景	https://www.osti.gov/servlets/purl/82399
+LAS	NIST	FLaMI powder bed fusion testbed	研究报告	激光与金属粉床相互作用的测量及校准	https://www.nist.gov/publications/design-and-calibration-fundamentals-laser-matter-interaction-flami-powder-bed-fusion

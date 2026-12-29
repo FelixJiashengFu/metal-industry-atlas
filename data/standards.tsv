@@ -1,0 +1,70 @@
+id	region	group	code	name	since	use	caution	url
+G700	中国	结构钢	GB/T 700-2006	碳素结构钢	2007-02-01	普通碳素结构钢的订货与交货	写清质量等级、厚度和交付状态。Q235 不能单凭强度替换 A36	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=728DD12CB05533A5AE309BF47E6CBAA0
+G699	中国	结构钢	GB/T 699-2015	优质碳素结构钢	2016-11-01	机械零件用优质碳素结构钢	45 钢牌号和调质后零件强度要分开约定	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=9F80F33DB9597FB0C628094B1525042F
+G1591	中国	结构钢	GB/T 1591-2018	低合金高强度结构钢	2019-02-01	低合金高强度结构钢订货	牌号后缀、冲击温度、交货状态和厚度分档同时核	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D03B384873BCBA464E179A11EE14A89E
+G3077	中国	结构钢	GB/T 3077-2015	合金结构钢	2016-11-01	合金结构钢棒材及约定范围	热处理试样尺寸和成品截面不同，验证淬透性和取样位置	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=78606D953D9BCAE203395F3FDF2991C6
+G20878	中国	不锈钢	GB/T 20878-2024	不锈钢 牌号及化学成分	2025-02-01	统一化学成分和牌号语言	再选板、管、棒或锻件产品标准，核对低碳与稳定化要求	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8B23C177DDD1CF1F010206D48DAAC71D
+G3280	中国	不锈钢	GB/T 3280-2015	不锈钢冷轧钢板和钢带	2016-06-01	不锈钢冷轧板带交付	热轧板、中厚板或焊管需另找对应产品标准	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D70887EA9D2E0DEDA308A4177EE4B81C
+G3190	中国	有色金属	GB/T 3190-2020	变形铝及铝合金化学成分	2021-02-01	变形铝合金成分核对	状态和力学性能另查产品标准，铸造牌号另列	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=0E66ACED31283E3F3D7C0638D9BBC407
+G6892	中国	有色金属	GB/T 6892-2023	一般工业用铝及铝合金挤压型材	2024-04-01	一般工业挤压型材	建筑、轨交等专用型材核对相应标准，约定壁厚测量点	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=58108BA2613BD94536712DC11197ECD8
+G3880X2	中国	有色金属	GB/T 3880.2-2024	一般工业用铝及铝合金板、带材 第2部分：力学性能	2024-11-01	一般工业铝板带的力学性能	材质、状态、名义厚度和方向要同时匹配。公差另查	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C8F4FC40AD8234BD4A230560E9780142
+G5231	中国	有色金属	GB/T 5231-2022	加工铜及铜合金牌号和化学成分	2022-10-01	加工铜与铜合金牌号和成分	铸造铜件不直接套用，导电率和硬度按状态另列	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=09970C354C14FFD115E50D77FAE689AA
+G1499X2	中国	钢材与管型材	GB 1499.2-2024	钢筋混凝土用钢 第2部分：热轧带肋钢筋	2024-09-25	钢筋混凝土热轧带肋钢筋	核标志、直径、质量偏差和批次。焊接或机械连接另评	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=B54C4769E4CA87CFF4F0E6D00C20AFF8
+G6728	中国	钢材与管型材	GB/T 6728-2025	结构用冷弯型钢	2026-03-01	冷弯结构用型钢的分类和交付	用途为承压或流体时重新核适用标准	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2862F3B35CBDC75C7262BEAEE5B47FD
+G3091	中国	钢材与管型材	GB/T 3091-2025	低压流体输送用焊接钢管	2025-10-01	低压流体输送用焊接管	不由低压管资格推出高压或承重结构适用性	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=B905BB84FD17C2E1ECFD90AFDD97DA3D
+G8162	中国	钢材与管型材	GB/T 8162-2018	结构用无缝钢管	2019-02-01	结构用无缝管的交付	无缝是制造特征，不能据此推出耐压等级	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=09C5862DBA6CDD8D5E388C4516F5D579
+G2518	中国	表面防护	GB/T 2518-2019	连续热镀锌和锌合金镀层钢板及钢带	2020-07-01	连续钢板钢带的锌或锌合金镀层	核单面或双面镀层定义。成形后整件热镀另查	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8CF827D58C84C167F29E0DDBFC809FAB
+G13912	中国	表面防护	GB/T 13912-2020	金属覆盖层 钢铁制件热浸镀锌层 技术要求及试验方法	2021-05-01	制造后钢铁制件批量热浸镀锌	核适用范围、主要表面和局部与平均值，勿照搬卷板标识	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=9190F0DFA59976C6E3F22DB390393F4D
+G3098X1	中国	紧固件	GB/T 3098.1-2010	紧固件机械性能 螺栓、螺钉和螺柱	2011-10-01	规定范围内的螺栓、螺钉和螺柱	配套螺母、连接副、防松、摩擦和安装各需单列	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=BB6DB5A98B95CF4CEA43BAB678EB52F1
+G2975	中国	取样与检测	GB/T 2975-2018	钢及钢产品 力学性能试验取样位置及试样制备	2019-02-01	钢材力学试验试样制备及位置	取样部位、方向、热处理和产品标准要对应	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2687DA56E2AC937347FC99A8AA067CBA
+G228X1	中国	取样与检测	GB/T 228.1-2021	金属材料 拉伸试验 第1部分:室温试验方法	2022-07-01	室温拉伸的设备、方法、结果表达	判定限值来自产品标准。记录标距、方向和速率控制方法	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=199802936CD7F87F7E148344384BD6EE
+G11345	中国	取样与检测	GB/T 11345-2023	焊缝无损检测 超声检测 技术、检测等级和评定	2024-06-01	焊缝超声技术、覆盖等级和评定	接受等级和检测等级分开写，核材料、厚度和几何适用性	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=74F18273E6C78A39D2B5D0BE347162AB
+G10125	中国	取样与检测	GB/T 10125-2021	人造气氛腐蚀试验 盐雾试验	2022-03-01	加速腐蚀试验环境和操作定义	产品规范另定时长和评级，不换算户外年限	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4C8B2824D589D76F0CFE7812D7434D22
+G2828X1	中国	质量管理	GB/T 2828.1-2012	计数抽样检验程序 第1部分：按接收质量限(AQL)检索的逐批检验抽样计划	2013-02-15	按 AQL 检索逐批计数抽样	议定批次、缺陷分类、水平和转移规则，避免把 AQL 当作每批允许不良率	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C6B5F819E91CEE020AAD7BA9E872626B
+G229	中国	取样与检测	GB/T 229-2020	金属材料 夏比摆锤冲击试验方法	2021-04-01	缺口试样摆锤冲击吸收能量	缺口类型、试样尺寸、方向和试验温度一并报告	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4543A15DFB5A36C29DE387EEB62BFB8F
+G9439	中国	铸件	GB/T 9439-2023	灰铸铁件	2023-09-07	灰铸铁件交货	铸件壁厚、单铸或附铸试棒关系决定代表性	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=13A534018F2C8D85F7C4FA2B6CC05E0D
+G3620X1	中国	有色金属	GB/T 3620.1-2016	钛及钛合金牌号和化学成分	2017-11-01	钛合金牌号、间隙元素限值的入口	再定板棒锻件形式，核氢、氧等检测能力	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=39C20E84B11D5788545EA6CAC2F9E459
+G18254	中国	专用钢	GB/T 18254-2016	高碳铬轴承钢	2017-07-01	高碳铬轴承钢	夹杂物、碳化物和脱碳与成品寿命关联。轴承游隙另订	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=CC6194B7634E1747D91421F6616C3AE3
+G1222	中国	专用钢	GB/T 1222-2025	弹簧钢	2026-05-01	弹簧钢原料	热成形弹簧、冷卷钢丝和成品疲劳规范分别确认	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=9BE661E86DB1876258E4FE7ED2457C35
+G1299	中国	专用钢	GB/T 1299-2025	工模具钢	2026-05-01	工模具钢交货	锻制扁材与成品模具热处理、探伤要求分开	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=664E8CF25A59A14F85BDC133838D6954
+G19001	中国	质量管理	GB/T 19001-2016	质量管理体系 要求	2017-07-01	质量管理体系评价	组织体系认证与单批材料证明分别索取	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8211B23BE58F6076946628F7E83CB1BC
+G1804	中国	几何与图样	GB/T 1804-2000	一般公差 未注公差的线性和角度尺寸的公差	2000-12-01	图样指定的未注线性和角度尺寸公差	标明等级及适用工序。功能面形位不能据此默认	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=1BF8CFBC644315488F68433EEC2F9D58
+G2101	中国	质量管理	GB/T 2101-2017	型钢验收、包装、标志及质量证明书的一般规定	2018-04-01	型钢交收、标志与证明文件	实物标识与证书号在切割分批后继续关联	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=35932A429DF9C4480891A4CDA524FC99
+G18253	中国	质量管理	GB/T 18253-2018	钢及钢产品 检验文件的类型	2018-12-01	钢材检验文件类型选择	把检验批、签署角色和随附实测项目列入订单	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=75BDFF36F3E78F0AD38F6D9AD55D0240
+G8923X1	中国	表面防护	GB/T 8923.1-2011	涂覆涂料前钢材表面处理 表面清洁度的目视评定 第1部分：未涂覆过的钢材表面和全面清除原有涂层后的钢材表面的锈蚀等级和处理等级	2012-10-01	涂装前钢材表面锈蚀及处理等级的目视评定	可溶盐、粉尘、粗糙度和环境条件另测	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=6BC8D52A103AFEE95AC318BEB5DC4EC8
+G12467X2	中国	焊接	GB/T 12467.2-2009	金属材料熔焊质量要求 第2部分：完整质量要求	2010-04-01	熔焊完整质量要求	质量体系要求不能直接给出焊缝缺陷允许值	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=18A9879BBB07D4684BB2B25CA0835090
+G1800X1	中国	几何与图样	GB/T 1800.1-2020	产品几何技术规范（GPS） 线性尺寸公差ISO代号体系 第1部分：公差、偏差和配合的基础	2020-11-01	线性尺寸公差代号、偏差和配合基础	先确定功能及基准温度，再选配合和验收方法	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=B2EA3A6454B903DCF466A0CE16F2ED26
+G1182	中国	几何与图样	GB/T 1182-2018	产品几何技术规范（GPS） 几何公差 形状、方向、位置和跳动公差标注	2019-04-01	形状、方向、位置和跳动的标注	明确基准次序和约束状态，勿与其他图样体系默认规则混用	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C87A687A21B36E2F2D3A09BDF03DCA01
+G1800X2	中国	几何与图样	GB/T 1800.2-2020	产品几何技术规范（GPS） 线性尺寸公差ISO代号体系 第2部分：标准公差带代号和孔、轴的极限偏差表	2020-11-01	标准孔轴偏差查表	尺寸分段、上下偏差和单位应由受控文本核定	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8450464EA932756AE6C10593E68AA1AF
+G1348	中国	铸件	GB/T 1348-2019	球墨铸铁件	2020-07-01	约定性能级别、试块和取样	须区分附铸、单铸与本体试验。旧版 2009 已被代替	https://std.samr.gov.cn/gb/search/gbDetailed?id=9BFCCC5CEDF00F87E05397BE0A0A747C
+G1173	中国	铸件	GB/T 1173-2013	铸造铝合金	2014-06-01	铝合金铸造材料要求	铸造方法、状态和取样约定需配套。与变形铝分开	https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7E207D3A7E05397BE0A0AB82A
+G42124X3	中国	铸件	GB/T 42124.3-2025	模制件的尺寸和几何公差 第3部分 · 铸件及机械加工余量	2025-12-01	铸造毛坯公差和加工余量	已全部代替 GB/T 6414-2017。存量图纸先办受控版本核对，再决定变更	https://std.samr.gov.cn/gb/search/gbDetailed?id=36DE96AA3EC2CD71E06397BE0A0A23D9
+A500	ASTM	钢材与管型材	ASTM A500/A500M-23	冷成形碳钢结构管	按合同核版	圆、方、矩及异形结构管选型入口	承压用途另核。先确认壁厚定义、尺寸和钢级	https://store.astm.org/a0500_a0500m-23.html
+A53	ASTM	钢材与管型材	ASTM A53/A53M-24	黑管及热浸镀锌钢管	按合同核版	焊接或无缝管的用途、类型和试验入口	另核设计规范、端部、管号、压力和介质	https://store.astm.org/a0053_a0053m-24.html
+A123	ASTM	表面防护	ASTM A123/A123M-24	钢铁制件热浸锌层	按合同核版	钢结构等制件的材料类别与测厚要求	离心处理五金、连续线钢板和专用管可能另有要求	https://store.astm.org/a0123_a0123m-24.html
+A653	ASTM	表面防护	ASTM A653/A653M-25a	连续镀锌或锌铁合金钢板	按合同核版	卷板钢级、镀层代号和订货	单双面及单位依文件核对，不能直接当作制件局部厚度	https://store.astm.org/a0653_a0653m-25a.html
+A240	ASTM	不锈钢	ASTM A240/A240M-25a	承压及一般用不锈钢板带	按合同核版	核材料形态、牌号、成分与性能	不覆盖整个压力设备设计、焊接和检验	https://store.astm.org/a0240_a0240m-25a.html
+B221	ASTM	有色金属	ASTM B221M-21	铝合金挤压棒、线、型材与管材（公制）	按合同核版	合金状态、形状及厚度范围	区分公制与英制版本及通用型材与专用承压管	https://store.astm.org/b0221m-21.html
+CSA40	加拿大	结构钢	CSA G40.20-13/G40.21-13 (R2023)	轧制或焊接结构用钢与结构级钢	按合同核版	由 ANSI 目录定位 CSA 版次，先查材类和钢级	冲击等级、厚度及焊接要求独立核实，跨标代用经设计批准	https://webstore.ansi.org/standards/csa/csag4020201321r2023
+W471	加拿大	焊接	CSA W47.1 · CWB	钢熔焊企业认证	按合同核版	查机构认证流程、人员、工艺和分级	此处链接为认证入口，项目施工规范、接头合格和企业认证分开	https://www.cwbgroup.org/services/certification/company-certification/csa-w471-fusion-welding-of-steel
+I1461	ISO	表面防护	ISO 1461:2022	钢铁制件热浸锌层	按合同核版	成品件热浸镀的技术条件及试验	连续带材、专门标准覆盖的产品先查排除范围	https://www.iso.org/standard/81435.html
+I9227	ISO	表面防护	ISO 9227:2022	人造气氛盐雾试验	按合同核版	按产品规范选择 NSS、AASS 或 CASS	方法自身不给通用合格小时数，避免推算实际寿命	https://www.iso.org/standard/81744.html
+I12944	ISO	表面防护	ISO 12944-2:2017	钢结构防腐涂装环境分类	按合同核版	大气和浸没环境分类起点	选漆、施工与维护另查各分册，耐久等级与质保期分列	https://www.iso.org/standard/64834.html
+I8501	ISO	表面防护	ISO 8501-1:2007	钢基材目视清洁度	按合同核版	初始锈蚀与整体除旧涂层后的表面处理等级	不代替盐分、灰尘和表面轮廓检查	https://www.iso.org/standard/43426.html
+I9712	ISO	取样与检测	ISO 9712:2021	无损检测人员资格鉴定与认证	按合同核版	查人员等级、方法和工业门类	证书范围、雇主授权和具体工艺验证逐项确认	https://www.iso.org/standard/75614.html
+I15614	ISO	焊接	ISO 15614-1:2017	焊接工艺试验 第1部分	按合同核版	钢弧焊与气焊、镍及镍合金弧焊工艺评定	核修订件、评定等级和覆盖范围，不能替代焊工资格	https://www.iso.org/standard/51792.html
+I5817	ISO	焊接	ISO 5817:2023	熔焊接头缺欠质量等级	按合同核版	钢、镍、钛及其合金的适用接头	不覆盖束焊。按应用选级，质量等级与检测方法验收等级要衔接	https://www.iso.org/standard/80209.html
+I13919	ISO	焊接	ISO 13919-1:2019	电子束与激光束焊缝缺欠	按合同核版	钢、镍、钛及其合金束焊接头	查焊厚与适用接头，铝合金另查	https://www.iso.org/standard/75514.html
+I17635	ISO	焊接	ISO 17635:2025	金属材料焊缝无损检测通则	按合同核版	按材质、接头与缺欠方向安排检测组合	方法标准、检测比例和判级依据须明确	https://www.iso.org/standard/85705.html
+I3834	ISO	焊接	ISO 3834-2:2021	金属熔焊完整质量要求	按合同核版	工艺、人员、材料、生产与记录的体系框架	单一体系证书不能证明某一焊口符合订单	https://www.iso.org/standard/81651.html
+I6892	ISO	取样与检测	ISO 6892-1:2019	金属室温拉伸	按合同核版	屈服、抗拉和延性测量方法	应变测定、标距和取样方向记录完整	https://www.iso.org/standard/78322.html
+I6508	ISO	取样与检测	ISO 6508-1:2023	洛氏硬度	按合同核版	按材料、预期硬度、曲率及厚度选择标尺	不同标尺不能按数字大小直接比较	https://www.iso.org/standard/84343.html
+I6507	ISO	取样与检测	ISO 6507-1:2023	维氏硬度	按合同核版	压痕对角线和试验力记录	梯度测量要控制压痕间距、边缘和试样制备	https://www.iso.org/standard/83898.html
+I148	ISO	取样与检测	ISO 148-1:2016	夏比摆锤冲击	按合同核版	缺口试样冲击吸收能量	记录冲头、温度、尺寸和取向，签约前复核修订版	https://www.iso.org/standard/63802.html
+I898	ISO	紧固件	ISO 898-1:2013	碳钢及合金钢紧固件机械性能	按合同核版	螺栓、螺钉、螺柱的性能等级	不锈钢、螺母与安装预紧规范分列	https://www.iso.org/standard/60610.html
+I965	ISO	紧固件	ISO 965-1:2026	通用米制螺纹公差原则	按合同核版	内外螺纹公差体系和基本数据	镀后配合、量规与特殊用途另核	https://www.iso.org/standard/87889.html
+I17025	ISO	质量管理	ISO/IEC 17025:2017	检测和校准实验室能力	按合同核版	核方法、测量范围、场所和不确定度	按认可范围附件查具体能力，不泛化到全部项目	https://www.iso.org/standard/17025
+I10474	ISO	质量管理	ISO 10474:2013	钢和钢产品检验文件	按合同核版	约定文件类型、检验数据和签发责任	对方若要求 EN 10204 需按指定文本，不以相近名称互换	https://www.iso.org/standard/53736.html
+I52900	ISO	增材制造	ISO/ASTM 52900:2021	增材制造基础和术语	按合同核版	工艺类别、术语和方向约定	各材料、设备和零件鉴定另列，术语不赋予资格	https://www.iso.org/standard/74514.html
+I21920	ISO	几何与图样	ISO 21920-2:2021	轮廓法表面结构参数	按合同核版	定义 Ra、Rz 等参数及术语	技术图样、滤波、评定长度和判定规则一并约定	https://www.iso.org/standard/72226.html
+Y145	ASME	几何与图样	ASME Y14.5-2018	尺寸与几何公差	按合同核版	按图样指定的美标解释基准、形位和修饰符	链接为目录样本，勿混用 ISO GPS 的默认规则	https://www.asme.org/getmedia/88b96f5c-7fbb-4dfa-aa19-2ae5ddbf63c5/35976.pdf
