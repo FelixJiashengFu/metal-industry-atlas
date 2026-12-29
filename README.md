@@ -1,6 +1,18 @@
 # 金属工业图谱 · Metal Industry Atlas
 
+**[打开交互网页](https://felixjiashengfu.github.io/metal-industry-atlas/)**　·　[中文分册](handbook/README.md)　·　[数据表](data/)　·　[工程计算](https://felixjiashengfu.github.io/metal-industry-atlas/#tools)　·　[采购与质量表单](templates/README.md)
+
+<img align="right" src="docs/assets/train.webp" width="340" alt="齿轮、轴承和阶梯轴示意">
+
 从产品和服役环境出发，连起合金、工艺、失效和检验。中文技术笔记保留英文术语、牌号、状态及来源定位。
+
+## 从产品查起
+
+- [渗碳斜齿轮](https://felixjiashengfu.github.io/metal-industry-atlas/#R001) · [高强度螺栓](https://felixjiashengfu.github.io/metal-industry-atlas/#R004) · [滚动轴承](https://felixjiashengfu.github.io/metal-industry-atlas/#R003)
+- [方矩管](https://felixjiashengfu.github.io/metal-industry-atlas/#R021) · [焊接 H 梁](https://felixjiashengfu.github.io/metal-industry-atlas/#R029) · [镀锌栏杆](https://felixjiashengfu.github.io/metal-industry-atlas/#R030)
+- [材料](https://felixjiashengfu.github.io/metal-industry-atlas/#m) · [工艺](https://felixjiashengfu.github.io/metal-industry-atlas/#p) · [检验](https://felixjiashengfu.github.io/metal-industry-atlas/#q) · [标准](https://felixjiashengfu.github.io/metal-industry-atlas/#s)
+
+<br clear="right">
 
 ## 选材入口
 

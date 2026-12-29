@@ -1,0 +1,107 @@
+/* Optional UI smoke suite. Uses an existing Playwright runtime. */
+const {chromium}=require('playwright');
+const assert=require('node:assert/strict');
+const path=require('node:path');
+const {pathToFileURL}=require('node:url');
+const target=process.argv[2]||path.resolve(__dirname,'../docs/index.html');
+const url=target.startsWith('https://')?target:pathToFileURL(path.resolve(target)).href;
+(async()=>{
+ const browser=await chromium.launch({headless:true,executablePath:process.env.MA_CHROME||undefined});
+ try{
+  const errors=[],p=await browser.newPage({viewport:{width:1440,height:940}});
+  p.on('pageerror',err=>errors.push(err.message));
+  p.on('requestfailed',r=>errors.push(r.url().slice(0,130)));
+  p.on('response',r=>{if(r.status()>=400)errors.push([r.url().slice(0,120),r.status()])});
+  p.setDefaultTimeout(7000);
+  const go=async hash=>{await p.goto(url+'#'+hash);await p.waitForFunction(()=>document.querySelector('h1'))};
+  await go('home');
+  assert(await p.locator('h1').innerText()==='金属工业图谱');
+  assert(await p.evaluate(()=>[...document.images].every(i=>i.complete&&i.naturalWidth>0)));
+  await p.locator('.lg').click();
+  await p.waitForSelector('.flow');
+  assert.equal(await p.locator('.flow details').count(),8);
+  await p.locator('[data-do=steps]').click();
+  assert.equal(await p.locator('.flow details[open]').count(),8);
+  await p.locator('.stepInfo a').first().click();await p.waitForSelector('.eyebrow:text("P077")');
+  await p.locator('[data-do="up"]').click();await p.waitForSelector('.flow');
+  await p.locator('.brand').first().click();await p.waitForSelector('.hero');
+  await p.locator('.hero input').fill('316L');await p.locator('.hero input').press('Enter');
+  await p.waitForSelector('.line');
+  assert.equal(await p.locator('.mainline').first().getAttribute('href'),'#M30');
+  await p.locator('.mainline').first().click();await p.waitForSelector('.detailhead');
+  await p.locator('button[data-comp=M30]').click();await p.locator('button[data-save=M30]').click();
+  await p.reload();await p.waitForSelector('.detailhead');
+  assert.equal(await p.locator('button[data-save=M30]').getAttribute('aria-pressed'),'true');
+  await go('M29');await p.waitForSelector('[data-comp=M29]');await p.locator('button[data-comp=M29]').click();
+  await p.locator('a[href="#compare"]').first().click();await p.waitForSelector('.cmp');
+  assert.equal(await p.locator('.cmp thead th').count(),3);
+  await p.locator('[data-remove=M30]').click();await p.locator('[data-do=clear]').click();
+  await p.waitForSelector('.empty');
+  await p.keyboard.press('Control+k');await p.locator('#searchBox input').fill('GB/T 6414-2017');
+  await p.waitForSelector('#quick a[href="#G42124X3"]');await p.keyboard.press('Escape');
+  await go('all?q=notinthisguide123456789'); await p.waitForSelector('.empty');
+  await go('tools?tool=mass');await p.waitForSelector('#calc');
+  assert.match(await p.locator('.answer').innerText(),/141\.3/);
+  await p.selectOption('[name=shape]','pipe');await p.fill('[name=t]','40');
+  assert.match(await p.locator('.answer').innerText(),/两倍壁厚/);
+  await p.fill('[name=t]','');assert.match(await p.locator('.answer').innerText(),/检查/);
+  await p.fill('[name=t]','-1');assert.match(await p.locator('.answer').innerText(),/检查/);
+  const calc=await p.evaluate(()=>{
+    const outputs={};
+    for(const [k,t] of Object.entries(mathTools)){
+       const config=t.form('plate');
+       const input=Object.fromEntries(config.map(f=>[f.name,f.values?(k==='mass'?'plate':Object.keys(f.values)[0]):f.value]));
+       const [name,val,unit,text]=t.run(input);
+       outputs[k]=[val,text];
+    }
+    return outputs
+  });
+  assert(Math.abs(calc.mass[0]-141.3)<1e-9);
+  assert.equal(calc.cost[0],6000);assert.match(calc.cost[1],/800/);
+  assert(Math.abs(calc.yield[0]-2500.8)<1e-9);
+  assert(Math.abs(calc.bend[0]-(130+1.9*Math.PI))<1e-8);
+  assert.equal(calc.fit[0],'7 至 41');
+  assert(Math.abs(calc.zinc[0]-275/14.266)<1e-8);
+  assert(Math.abs(calc.paint[0]-120*80/650/.75)<1e-9);
+  assert(Math.abs(calc.capability[0]-4/3)<1e-9);
+  assert(Math.abs(calc.turning[0]-2000/Math.PI)<1e-9);
+  const report=await p.evaluate(()=>{
+   const bad=[],count={};
+   for(const r of all){
+     const html=detail(r);if(html.includes('undefined')||html.includes('NaN')||!html.includes(r.id))bad.push(r.id);
+     count[r.type]=(count[r.type]||0)+1;
+   }
+   return {count,bad};
+  });
+  assert.deepEqual(report.bad,[]);
+  for(const width of [320,390,768,1024,1440]){
+   await p.setViewportSize({width,height:900});
+   const extra=await p.evaluate(()=>{
+    const issues=[];
+    const keys=['home','R001','R030','M53','m','p','r','s','q','b','n','all?q=6063-T6','tools?tool=cost','tools?tool=mass','compare?ids=M29,M30,M35','about'];
+    if(T.d.length)keys.push('d',T.d[0].id);
+    if(T.g.length)keys.push('g',...T.g.map(x=>x.id));
+    for(const key of keys){
+      history.replaceState(null,'','#'+key);render();
+      if(document.body.scrollWidth>innerWidth+1)issues.push([key,innerWidth,document.body.scrollWidth]);
+      const h=document.querySelector('h1');if(!h||!h.textContent)issues.push([key,'missing h1']);
+      if(key==='home'){
+        for(const n of [...document.querySelectorAll('.model .leader span')]){
+          const box=n.getBoundingClientRect(),search=document.querySelector('.intro .search').getBoundingClientRect();
+          if(box.left<0||box.right>innerWidth||box.left<search.right&&box.top<search.bottom&&box.bottom>search.top)issues.push([innerWidth,n.textContent,'collision']);
+        }
+      }
+    }
+    return issues
+   });
+   assert.deepEqual(extra,[]);
+  }
+  await p.setViewportSize({width:390,height:852});await go('home');await p.waitForSelector('.hero');
+  await p.locator('[data-do=menu]').click();await p.locator('#nav a[href="#p"]').click();await p.waitForSelector('.groupLinks');
+  await p.locator('.groupLinks a').nth(2).click();await p.waitForSelector('.groupLinks a.here:not([href="#p"])');
+  await p.locator('#main .search input').fill('不可能的工艺示例');
+  await p.locator('#main .search button').click();await p.waitForSelector('.empty');
+  assert.deepEqual(errors,[]);
+  console.log('PASS',target,JSON.stringify(report.count),'5 viewports, navigation, filtering, comparison, bookmarks, 9 calculators, invalid inputs, all detail renderers');
+ }finally{await browser.close()}
+})().catch(err=>{console.error(err);process.exitCode=1});

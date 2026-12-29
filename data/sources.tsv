@@ -157,3 +157,22 @@ UT	ASNT	Ultrasonic testing · PAUT, TOFD	技术资料	超声检测技术选择�
 CT	NIST	Evaluating CT for metrology	研究报告	材料穿透厚度对计算机层析几何测量的影响	https://www.nist.gov/publications/evaluating-ct-metrology-influence-material-thickness-measurements
 MT	ASNT	Magnetic particle testing	技术资料	铁磁材料、漏磁场与检测方法	https://www.asnt.org/what-is-nondestructive-testing/methods/magnetic-particle-testing
 PRESS	HSE	GS4 · Safety requirements for pressure testing	安全资料	试压的储能风险、隔离、胜任能力和安全工作系统	https://www.hse.gov.uk/pubns/gs4.pdf
+BALL	NSK	Identifying Ball Screw Quality	厂商资料	滚珠丝杠精度、制造方式与质量维度	https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/TI%20-%20Ball%20Screw%20Quality.pdf
+COIL	ASM International	Steel Springs	手册摘要	弹簧材料与生产路线，注意成形和使用条件	https://dl.asminternational.org/handbooks/edited-volume/16/chapter-abstract/246785/Steel-Springs
+SHOT	ASM International	Shot Peening	手册摘要	喷丸强化、压应力与疲劳应用	https://dl.asminternational.org/handbooks/edited-volume/20/chapter-abstract/296268/Shot-Peening
+CAN	Aluminum Association	Life cycle assessment of aluminium cans §3.2.3	行业研究	制罐工艺、罐身和盖料的工序边界	https://www.aluminum.org/sites/default/files/2021-10/2021AluminumCanLCAReportFullVersion.pdf
+MESH	Telas Wire Cloth	Wire cloth	厂商资料	编织网用语、开孔及丝径	https://www.wirecloth.org/wire_cloth/wire_cloth.html
+EXPAND	Expanded Metal Company	What is expanded metal?	厂商资料	切缝和拉伸形成整体钢板网	https://www.expandedmetalcompany.com/media/brochures/EMC%20Architectural%20Brochure.pdf
+ROPE	Mazzella	Parts of a wire rope	厂商资料	钢丝、股、绳芯和润滑的作用	https://www.mazzellacompanies.com/learning-center/what-are-the-parts-of-a-wire-rope/
+SINK	Hydro	Heat sinks for machining	厂商资料	铝挤压与机加工形成散热件	https://www.hydro.com/gb/global/aluminium/products/extruded-profiles/aluminium-extrusions-in-use/heat-sinks-for-machining/
+AUST	IMOA / worldstainless	Practical guidelines for the fabrication of austenitic stainless steels	行业手册	奥氏体不锈钢的成形、焊接和制造实践	https://worldstainless.org/wp-content/uploads/2025/03/Austenitics.pdf
+RAIL	American Galvanizers Association	Tubular fabrications	行业资料	栏杆管件、通气和排液	https://galvanizeit.org/design-and-fabrication/design-considerations/venting-and-drainage/tubular-fabrications
+TRACK	ClarkDietrich	Structural track	厂商样本	轻钢轨道截面、厚度和涂层的订货维度	https://www.clarkdietrich.com/products/structural-track
+REBAR	Concrete Reinforcing Steel Institute	Reinforcing steel	行业资料	钢筋类型、加工和工程使用背景。具体牌号与验收按目标地区标准	https://www.crsi.org/reinforcing-basics/reinforcing-steel/
+RSTEEL	voestalpine Railway Systems	Heat-treated premium rail	厂商样本	轨头热处理、耐磨及接触疲劳用途示例	https://www.voestalpine.com/railway-systems/en/products/350-ht-hsh-rail/
+TIN	U.S. Steel	Tin mill products	厂商资料	镀锡和无锡包装钢材的产品形式	https://www.ussteel.com/es/customers/products/tin
+RBSS	worldstainless	Stainless rebar properties	行业资料	不锈钢筋的耐蚀选择和产品特征	https://worldstainless.org/applications/architecture-building-and-construction-applications/stainless-steel-rebar/stainless-properties/
+KF	SOLIDWORKS	K-Factor	技术资料	单个折弯的中性层展开长度计算，K 需与实际工艺校核	https://help.solidworks.com/2013/english/SolidWorks/sldworks/c_K_Factor.htm
+STDN	bauforumstahl	Structural steel sections and plates · EPD	行业样本	普通结构钢示例密度，估重时按采购材料复核	https://steelconstruction.info/upload/Wiki-Files/6/64/Bauforumstahl_EPD_2018.pdf
+PAINT	Hempel	Explanatory notes to product datasheets	厂商资料	体积固体分、干膜厚度和理论涂布率的关系	https://www.hempel.com/-/media/Files/Global/PDF/Technical-Guidelines/Explanatory-notes-to-product-datasheets-2023.pdf
+GAUGE	American Galvanizers Association	Coating thickness measurements	行业手册	锌层质量和厚度的转换口径与测量方法	https://galvanizeit.org/knowledgebase/article/inspection-of-products-coating-thickness-measurements
