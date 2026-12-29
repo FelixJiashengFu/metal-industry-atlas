@@ -43,7 +43,7 @@ A500	ASTM	钢材与管型材	ASTM A500/A500M-23	冷成形碳钢结构管	按合�
 A53	ASTM	钢材与管型材	ASTM A53/A53M-24	黑管及热浸镀锌钢管	按合同核版	焊接或无缝管的用途、类型和试验入口	另核设计规范、端部、管号、压力和介质	https://store.astm.org/a0053_a0053m-24.html
 A123	ASTM	表面防护	ASTM A123/A123M-24	钢铁制件热浸锌层	按合同核版	钢结构等制件的材料类别与测厚要求	离心处理五金、连续线钢板和专用管可能另有要求	https://store.astm.org/a0123_a0123m-24.html
 A653	ASTM	表面防护	ASTM A653/A653M-25a	连续镀锌或锌铁合金钢板	按合同核版	卷板钢级、镀层代号和订货	单双面及单位依文件核对，不能直接当作制件局部厚度	https://store.astm.org/a0653_a0653m-25a.html
-A240	ASTM	不锈钢	ASTM A240/A240M-25a	承压及一般用不锈钢板带	按合同核版	核材料形态、牌号、成分与性能	不覆盖整个压力设备设计、焊接和检验	https://store.astm.org/a0240_a0240m-25a.html
+A240	ASTM	不锈钢	ASTM A240/A240M-26	承压及一般用不锈钢板带	按合同核版	核材料形态、牌号、成分与性能	不覆盖整个压力设备设计、焊接和检验	https://store.astm.org/a0240_a0240m-26.html
 B221	ASTM	有色金属	ASTM B221M-21	铝合金挤压棒、线、型材与管材（公制）	按合同核版	合金状态、形状及厚度范围	区分公制与英制版本及通用型材与专用承压管	https://store.astm.org/b0221m-21.html
 CSA40	加拿大	结构钢	CSA G40.20-13/G40.21-13 (R2023)	轧制或焊接结构用钢与结构级钢	按合同核版	由 ANSI 目录定位 CSA 版次，先查材类和钢级	冲击等级、厚度及焊接要求独立核实，跨标代用经设计批准	https://webstore.ansi.org/standards/csa/csag4020201321r2023
 W471	加拿大	焊接	CSA W47.1 · CWB	钢熔焊企业认证	按合同核版	查机构认证流程、人员、工艺和分级	此处链接为认证入口，项目施工规范、接头合格和企业认证分开	https://www.cwbgroup.org/services/certification/company-certification/csa-w471-fusion-welding-of-steel
@@ -107,3 +107,21 @@ D11	北美	焊接	AWS D1.1/D1.1M:2025-AMD1	钢结构焊接规范	按合同核版
 I2408	ISO	钢材与管型材	ISO 2408:2017	钢丝绳要求	按合同核版	规定范围内的钢丝绳交货和试验	按具体用途核专用规范、端接与在役检查要求	https://www.iso.org/standard/66635.html
 I6935	ISO	钢材与管型材	ISO 6935-2:2019	混凝土配筋用带肋钢筋	按合同核版	肋形钢筋的产品要求与订货入口	中国、北美等具体项目按所在地及指定版本核准	https://www.iso.org/standard/72763.html
 I1127	ISO	钢材与管型材	ISO 1127:1992	不锈钢管的尺寸、公差和常规单位长度质量	按合同核版	用来定位不锈管尺寸数据	尺寸文件不包含全部材料、卫生、承压或无损验收条件	https://www.iso.org/standard/5660.html
+B165	ASME	设备与管道	ASME B16.5-2025	管法兰和法兰管件	按合同核版	适用尺寸与级别下的额定、尺寸及配套要求	Class 为等级标记，不能当作固定压力值，需结合材料组和温度	https://www.asme.org/codes-standards/find-codes-standards/b16-5-pipe-flanges-flanged-fittings-nps-1-2-nps-24-metric-inch-standard/2025
+B169	ASME	设备与管道	ASME B16.9-2024	工厂制造对焊管件	按合同核版	对焊弯头、三通和异径管等的规范入口	核适用范围。材料等级、端部和额外检测需配套文件	https://www.asme.org/codes-standards/find-codes-standards/b16-9-factory-made-wrought-buttwelding-fittings/2024
+BP8	ASME	设备与管道	ASME BPVC VIII-1 · 2025	压力容器建造规则第 1 分册	按合同核版	适用范围内的容器材料、设计、制造和检验	适用分册、司法管辖、授权检验和登记均需逐项确认	https://www.asme.org/codes-standards/find-codes-standards/bpvc-viii-1-bpvc-section-viii-rules-construction-pressure-vessels-division-1/2025
+BP9	ASME	设备与管道	ASME BPVC IX · 2025	焊、钎焊及熔接资格	按合同核版	工艺与人员资格入口	具体产品建造规范的引用和附加要求另查	https://www.asme.org/codes-standards/find-codes-standards/bpvc-ix-bpvc-section-ix-welding-brazing-fusing-qualifications
+B313	ASME	设备与管道	ASME B31.3-2024	工艺管道	按合同核版	按适用范围评估材料、设计、制造、检验和试验	核流体类别、设计工况和地区采用规则。不可照搬其他管系	https://www.asme.org/codes-standards/find-codes-standards/b31-3-process-piping
+A105	ASTM	设备与管道	ASTM A105/A105M-26	管道用碳钢锻件	按合同核版	碳钢法兰、阀类等锻制部件材料入口	核材料范围和热处理，不是法兰尺寸或整机压力规范	https://store.astm.org/a0105_a0105m-26.html
+A182	ASTM	设备与管道	ASTM A182/A182M-26b	合金与不锈钢锻轧法兰、管件及阀部件	按合同核版	核具体 F 级钢种和交付热处理	不从牌号直接得出允许工作压力，铸造阀体另查	https://store.astm.org/a0182_a0182m-26b.html
+A312	ASTM	钢材与管型材	ASTM A312/A312M-25	奥氏体不锈钢管	按合同核版	无缝、焊接和重度冷加工管道用钢管	核管号和适用配管规范，机械用方管不直接替换	https://store.astm.org/a0312_a0312m-25.html
+B88	ASTM	有色金属	ASTM B88-22	无缝铜水管	按合同核版	常规给水及类似用途铜管形态与状态	冷媒管、换热管和当地饮用水准入另行核实	https://store.astm.org/standards/b88
+A269	ASTM	钢材与管型材	ASTM A269/A269M-25	一般用途奥氏体不锈钢管	按合同核版	按规定用途核无缝或焊管、状态与尺寸	需另核高洁净及专用承压条件，注意 tube 与 pipe 订货差别	https://store.astm.org/a0269_a0269m-25.html
+A554	ASTM	钢材与管型材	ASTM A554-26	焊接不锈钢机械管	按合同核版	圆管及适用异形截面机械或装饰用途	不自动赋予卫生或压力管资格	https://store.astm.org/a0554-26.html
+A270	ASTM	钢材与管型材	ASTM A270/A270M-24	卫生用途不锈钢管	按合同核版	适用奥氏体及双相钢管的表面和产品要求	内壁精整、清洁、包装及整套卫生设计继续核对	https://store.astm.org/a0270_a0270m-24.html
+I2531	ISO	设备与管道	ISO 2531:2009	水用球墨铸铁管、管件和接口	按合同核版	按适用输水工况核管身、附件与接口	不涵盖全部饮水接触许可和土壤外腐蚀设计	https://www.iso.org/standard/40396.html
+I3506	ISO	紧固件	ISO 3506-1:2020	耐蚀不锈钢螺栓、螺钉与螺柱机械性能	按合同核版	牌号组别与性能等级选用	A2、A4 与材料标准牌号、强度和介质适用性分别核	https://www.iso.org/standard/70045.html
+I898N	ISO	紧固件	ISO 898-2:2022	碳钢和合金钢螺母性能	按合同核版	螺母等级、试验和配套	与螺栓强度级、旋合长度和具体连接副要求共同核查	https://www.iso.org/standard/79349.html
+F3125	ASTM	紧固件	ASTM F3125/F3125M-26	高强结构螺栓和组件	按合同核版	采购等级、形式和成套交付要求	按具体等级查允许涂层，不能直接把普通公制等级当作结构螺栓代用	https://store.astm.org/f3125_f3125m-26.html
+W472	加拿大	焊接	CSA W47.2 · CWB	铝熔焊企业认证	按合同核版	查询铝熔焊公司认证范围与分级入口	与钢熔焊公司认证不同，核具体工艺、人员和项目要求	https://www.cwbgroup.org/services/certification/company-certification/csa-w472-fusion-welding-of-aluminum
+I9606	ISO	焊接	ISO 9606-1:2012	钢熔焊焊工资格考试	按合同核版	核焊接方法、材料、位置等范围	核持续有效条件、采用文本与修订，自动焊操作人员另查	https://www.iso.org/standard/54936.html

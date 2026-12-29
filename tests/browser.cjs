@@ -68,7 +68,8 @@ const url=target.startsWith('https://')?target:pathToFileURL(path.resolve(target
   const report=await p.evaluate(()=>{
    const bad=[],count={};
    for(const r of all){
-     const html=detail(r);if(html.includes('undefined')||html.includes('NaN')||!html.includes(r.id))bad.push(r.id);
+     const html=detail(r).replace(/data:image\/webp;base64,[^"]+/g,'model');
+     if(html.includes('undefined')||html.includes('NaN')||!html.includes(r.id))bad.push(r.id);
      count[r.type]=(count[r.type]||0)+1;
    }
    return {count,bad};

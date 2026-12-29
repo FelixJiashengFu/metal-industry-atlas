@@ -176,3 +176,10 @@ KF	SOLIDWORKS	K-Factor	技术资料	单个折弯的中性层展开长度计算�
 STDN	bauforumstahl	Structural steel sections and plates · EPD	行业样本	普通结构钢示例密度，估重时按采购材料复核	https://steelconstruction.info/upload/Wiki-Files/6/64/Bauforumstahl_EPD_2018.pdf
 PAINT	Hempel	Explanatory notes to product datasheets	厂商资料	体积固体分、干膜厚度和理论涂布率的关系	https://www.hempel.com/-/media/Files/Global/PDF/Technical-Guidelines/Explanatory-notes-to-product-datasheets-2023.pdf
 GAUGE	American Galvanizers Association	Coating thickness measurements	行业手册	锌层质量和厚度的转换口径与测量方法	https://galvanizeit.org/knowledgebase/article/inspection-of-products-coating-thickness-measurements
+DIP	McWane Ductile	How is ductile iron pipe made?	厂商案例	离心铸造、退火、内衬和管身处理的实例	https://mcwaneductile.com/blog/how-is-ductile-iron-pipe-made
+BUS	Copper for Busbars · 公开镜像	Copper for Busbars	行业手册	母排导电、接头和接触设计，第三方托管副本	https://electrical-engineering-portal.com/res/Copper-for-busbars.pdf
+GO	Nippon Steel	Electrical steel sheets	厂商资料	取向与无取向产品及用途	https://www.nipponsteel.com/en/product/electrolytic-tinplate/
+CAP	TDK Electronics	Aluminum electrolytic capacitors	厂商资料	电极箔结构、介质和极性	https://www.tdk-electronics.tdk.com/download/185386/d19d07bb40c07fcbb5b4423a3c23b5e6/pdf-generaltechnicalinformation.pdf
+BFOIL	Hydro	Battery foil solution	厂商案例	电池用铝箔和涂布界面实例	https://www.hydro.com/en/global/media/news/2016/award-for-hydro-battery-foil-solution/
+RC	Research Council on Structural Connections	Specification for Structural Joints Using High-Strength Bolts · 2020	行业规范	高强螺栓连接、安装与检验，工程采用版本另核	https://boltcouncil.org/files/2020RCSCSpecification.pdf
+TERM	Kobe Steel	High strength and high formability copper alloy	厂商案例	端子带材成形、弹性与导电率的平衡	https://www.kobelco.co.jp/english/products/advanced-materials/copperplate/cac60.html
