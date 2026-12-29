@@ -119,3 +119,31 @@ REF	Plansee	Our metals drive · 100 years	厂商资料	钼、钨的粉末冶金�
 SC	Niobium technical library	Fabrication and application of NbTi and Nb3Sn superconductors	技术论文	多芯超导线的加工路线区别	https://www.niobium.tech/-/media/niobiumtech/attachments-biblioteca-tecnica/nt_fabrication-and-application-of-nbti-and-nb3sn-superconductors.pdf
 MMC	U.S. OSTI 收录	Metal matrix composites	研究资料	金属基颗粒增强与制造工艺背景	https://www.osti.gov/servlets/purl/82399
 LAS	NIST	FLaMI powder bed fusion testbed	研究报告	激光与金属粉床相互作用的测量及校准	https://www.nist.gov/publications/design-and-calibration-fundamentals-laser-matter-interaction-flami-powder-bed-fusion
+EXT	Aluminum Extruders Council	Aluminum Extrusion Process Basics	行业流程	直接及间接挤压、工序和型材后处理	https://aec.org/aluminum-extrusion-process
+HFI	TWI	High frequency induction welding	技术资料	带坯边缘高频感应加热和挤压连接	https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-high-frequency-hf-induction-welding
+HSS	Steel Tube Institute	Heat Treating HSS	行业资料	结构空心型材的成形路径及热历程	https://steeltubeinstitute.org/resources/heat-treating-hss/
+EDGE	WorldAutoSteel	AHSS Edge Stretching Limits	行业手册	局部扩孔能力、切边质量与试验条件	https://ahssinsights.org/news/ahss-edge-stretching-limits/
+SPR	WorldAutoSteel	Correcting Springback	行业手册	板件回弹及调模策略	https://ahssinsights.org/forming/springback/correcting-springback/
+DRAW	WorldAutoSteel	Drawing	行业手册	拉深时法兰进料、压边和材料变形	https://ahssinsights.org/forming/forming-modes/drawing/
+CUTS	TWI	Principal cutting process advantages and disadvantages	技术资料	热切割与水射流路线的特性对照	https://www.twi-global.com/technical-knowledge/faqs/faq-what-are-the-advantages-and-disadvantages-of-the-principal-cutting-process
+FSW	TWI	Friction stir welding	技术资料	搅拌摩擦焊原理、接头和应用	https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-friction-stir-welding
+EBW	TWI	Electron beam welding	技术资料	电子束焊接的设备和应用场景	https://www.twi-global.com/what-we-do/research-and-technology/technologies/welding-joining-and-cutting/electron-beam-technology/home
+RSW	TWI	Resistance welding	技术资料	电阻点焊、缝焊和凸焊机理	https://www.twi-global.com/technical-knowledge/faqs/what-is-resistance-welding
+BRAZE	TWI	Brazing · Definition and methods	技术资料	硬钎焊、润湿和毛细作用	https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-brazing
+RIVET	TWI	Self-piercing riveting	技术资料	铆钉、冲头、底模及截面互锁	https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-self-piercing-riveting-and-how-does-it-work
+HCR	TWI	Hydrogen cracks in steels · Identification	技术资料	氢致裂纹位置、识别和影响因素	https://www.twi-global.com/technical-knowledge/job-knowledge/defects-hydrogen-cracks-in-steels-identification-045?vAction=swpTextOnly
+WPS	TWI	Welder and weld procedure approval	技术资料	焊工资格与工艺评定的职责差别	https://www.twi-global.com/technical-knowledge/faqs/faq-what-are-the-differences-between-welder-approval-and-weld-procedure-approval
+LW	TWI	Typical defects in laser welds	技术资料	激光焊接缺陷、气孔和装配敏感性	https://www.twi-global.com/technical-knowledge/faqs/faq-what-are-the-typical-defects-in-laser-welds
+DB	TWI	Diffusion bonding	技术资料	扩散接合、材料及几何条件	https://www.twi-global.com/what-we-do/our-processes/diffusion-bonding
+ADH	TWI	Adhesive bonding	技术资料	结构胶接的界面、接头设计和验证	https://www.twi-global.com/what-we-do/research-and-technology/technologies/welding-joining-and-cutting/adhesive-bonding
+USW	TWI	Ultrasonic welding	技术资料	高频机械振动接合与应用	https://www.twi-global.com/technical-knowledge/faqs/what-is-ultrasonic-welding
+SPRAY	TWI	Differences between thermal spray processes	技术资料	各类喷涂的加热和粒子加速方式	https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-the-difference-between-the-thermal-spray-processes
+CASE	Bodycote	Case hardening with subsequent hardening	厂商资料	渗碳和碳氮共渗后淬火的组织路线	https://www.bodycote.com/what-we-do/precision-heat-treatment/case-hardening-atmosphere-vacuum/
+HARD	Aluminum Anodizers Council	Hard coat anodizing guideline	行业资料	硬质阳极层的耐磨、尺寸与膜层考虑	https://www.anodizing.org/wp-content/uploads/2024/05/Guideline-Hardcoat-Anodizing.pdf
+PC	Powder Coating Institute	What is powder coating?	行业资料	静电施粉与热固化	https://www.powdercoating.org/page/whatispc
+DUP	American Galvanizers Association	Preparing HDG for powder coat	行业手册	热浸锌表面处理、界面及放气问题	https://galvanizeit.org/specification-and-inspection/specifying-duplex-systems/preparing-hdg-for-powder-coating
+GDES	American Galvanizers Association	Design of products to be hot-dip galvanized after fabrication	行业手册	通气排液、变形和高强钢脆化风险	https://galvanizeit.org/uploads/publications/Design_Guide_Galvanized_Steel_Structures.pdf
+ANO	Aluminum Anodizers Council	What is anodizing?	行业资料	铝氧化层、着色和封孔概念	https://members.anodizing.org/general/custom.asp?page=what-is-anodizing
+NIT	Bodycote	Case hardening without subsequent hardening	厂商资料	渗氮与氮碳共渗的特点	https://www.bodycote.com/what-we-do/precision-heat-treatment/case-hardening-without-subsequent-%20hardening-operation/
+COLD	TWI	Cold spraying	技术资料	低温固态粉末沉积及工业适用性	https://www.twi-global.com/what-we-do/research-and-technology/technologies/coating-and-surface-engineering/cold-spraying
+WAAM	TWI	Arc additive manufacturing	技术资料	送丝电弧增材、近净成形和后加工	https://www.twi-global.com/what-we-do/services-and-support/arc-additive-manufacturing
