@@ -90,6 +90,51 @@ const url=target.startsWith('https://')?target:pathToFileURL(path.resolve(target
   assert(Math.abs(calc.paint[0]-120*80/650/.75)<1e-9);
   assert(Math.abs(calc.capability[0]-4/3)<1e-9);
   assert(Math.abs(calc.turning[0]-2000/Math.PI)<1e-9);
+  assert(Math.abs(calc.ce[0]-(0.18+1.35/6+0.08/5+0.10/15))<1e-9);
+  assert(Math.abs(calc.pren[0]-24.77)<1e-9);
+  assert(Math.abs(calc.heatinput[0]-0.9152)<1e-9);
+  assert(Math.abs(calc.milling[0]-96/Math.PI)<1e-9);
+  assert(Math.abs(calc.thermal[0]-120)<1e-9);
+  for(const tk of ['mass','cost','bend','fit','capability','ce','pren','heatinput','milling','thermal']){
+   await go('tools?tool='+tk);await p.waitForSelector('.vizBox svg');
+  }
+  await go('atlas');await p.waitForSelector('.stagePipeline .stageBtn');
+  assert.equal(await p.locator('.stagePipeline .stageBtn').count(),8);
+  const totalStageProcs=await p.evaluate(()=>T.p.reduce((acc,x)=>acc+(typeof stageOfProcess(x)==='number'?1:0),0));
+  assert.equal(totalStageProcs,342);
+  await p.locator('.stagePipeline .stageBtn').nth(2).click();
+  await p.waitForFunction(()=>location.hash.includes('stage=2'));
+  await go('atlas?tab=triage');await p.waitForSelector('.triageGrid .triageCard');
+  assert.equal(await p.locator('.triageGrid .triageCard').count(),82);
+  await p.locator('.triageChips a').nth(1).click();
+  await p.waitForFunction(()=>location.hash.includes('cat=cracks')&&document.querySelectorAll('.triageCard').length>5&&document.querySelectorAll('.triageCard').length<82);
+  await go('atlas?tab=props');await p.waitForSelector('.propPanels .propChart');
+  assert(await p.locator('.pbVal a[href^="#tools?tool=mass&rho="]').count()>=15);
+  assert(await p.locator('.pbVal a[href^="#tools?tool=pren&preset="]').count()===6);
+  await go('forms?form=itp&route=R001');await p.waitForSelector('.formTable tbody tr');
+  assert.equal(await p.locator('.formTable tbody tr').count(),7);
+  await p.locator('[data-form-act=add-row]').click();
+  assert.equal(await p.locator('.formTable tbody tr').count(),8);
+  await go('forms?form=routing&route=R001');await p.waitForSelector('.formTable tbody tr');
+  assert.equal(await p.locator('.formTable tbody tr').count(),8);
+  await go('forms?form=ncr&defect=D40');await p.waitForSelector('.formMD');
+  assert.match(await p.locator('.formMD').inputValue(),/D40/);
+  await go('R001');await p.waitForSelector('.flowGraph .flowNode');
+  assert.equal(await p.locator('.flowGraph .flowNode').count(),8);
+  await p.locator('.flowGraph .flowNode').nth(2).click();
+  await p.waitForFunction(()=>document.querySelector('.flow details[data-step-idx="2"]').open===true);
+  assert((await p.locator('.flow details[data-step-idx="6"] .stepDefects a[href="#D29"]').count())===1);
+  assert((await p.locator('.relist a[href="#D29"]').count())===1);
+  await go('compare?ids=M29,M30,M35');await p.waitForSelector('[data-do=diffonly]');
+  await p.locator('[data-do=diffonly]').click();
+  await p.waitForSelector('.cmp.diffOnly');
+  await p.keyboard.press('Control+k');await p.locator('#searchBox input').fill('316L');
+  await p.waitForSelector('#quick a');
+  await p.keyboard.press('ArrowDown');
+  await p.waitForSelector('#quick a.active');
+  await p.keyboard.press('Enter');
+  await p.waitForSelector('.detailhead');
+  await p.waitForFunction(()=>location.hash==='#M30');
   const report=await p.evaluate(()=>{
    const bad=[],count={};
    for(const r of all){
@@ -101,11 +146,11 @@ const url=target.startsWith('https://')?target:pathToFileURL(path.resolve(target
    return {count,bad};
   });
   assert.deepEqual(report.bad,[]);
-  for(const width of [320,390,768,1024,1440]){
+  for(const width of [320,390,768,921,1024,1440]){
    await p.setViewportSize({width,height:900});
    const extra=await p.evaluate(()=>{
     const issues=[];
-    const keys=['home','R001','R030','M53','m','p','r','s','q','b','n','all?q=6063-T6','tools?tool=cost','tools?tool=mass','compare?ids=M29,M30,M35','about'];
+    const keys=['home','atlas','atlas?tab=triage','atlas?tab=props','forms','forms?form=itp&route=R001','R001','R030','M53','m','p','r','s','q','b','n','all?q=6063-T6','tools?tool=cost','tools?tool=mass','tools?tool=ce','tools?tool=pren','tools?tool=heatinput','tools?tool=milling','tools?tool=thermal','compare?ids=M29,M30,M35','about'];
     if(T.d.length)keys.push('d',T.d[0].id);
     if(T.g.length)keys.push('g',...T.g.map(x=>x.id));
     for(const key of keys){
@@ -129,6 +174,6 @@ const url=target.startsWith('https://')?target:pathToFileURL(path.resolve(target
   await p.locator('#main .search input').fill('不可能的工艺示例');
   await p.locator('#main .search button').click();await p.waitForSelector('.empty');
   assert.deepEqual(errors,[]);
-  console.log('PASS',target,JSON.stringify(report.count),'5 viewports, navigation, filtering, comparison, bookmarks, 9 calculators, invalid inputs, all detail renderers');
+  console.log('PASS',target,JSON.stringify(report.count),'6 viewports, navigation, filtering, atlas, triage, props, forms, comparison, bookmarks, 14 calculators+SVG, invalid inputs, all detail renderers');
  }finally{await browser.close()}
 })().catch(err=>{console.error(err);process.exitCode=1});

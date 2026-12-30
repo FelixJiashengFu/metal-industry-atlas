@@ -9,9 +9,9 @@ const pic=k=>window.MODELS?.[k]||'assets/'+k+'.webp';
 const loc=()=>{const [key,q='']=location.hash.slice(1).split('?');return [key||'home',new URLSearchParams(q)]};
 const link=(k,p={})=>{let q=new URLSearchParams(Object.entries(p).filter(([k,v])=>v)).toString();return '#'+k+(q?'?'+q:'')};
 const types=['r','m','p','q','d','n','s','g','b'];
-const tabs=[['home','首页'],['r','产品路线'],['m','材料'],['p','工艺'],['q','检验'],['d','缺陷'],['s','标准'],['g','手册']];
-const groupNames={...labels,home:'首页',all:'全库检索',saved:'我的收藏',compare:'并排对比',tools:'工程计算',about:'关于图谱'};
-const typeEnglish={r:'Product routes',p:'Processes',m:'Materials',q:'Inspection',d:'Failure analysis',s:'Standards',b:'References',g:'Engineering handbook',n:'Properties',all:'Search',saved:'Bookmarks',compare:'Comparison',about:'Reference notes',tools:'Calculators'};
+const tabs=[['home','首页'],['atlas','图谱'],['r','产品路线'],['m','材料'],['p','工艺'],['q','检验'],['d','缺陷'],['s','标准'],['g','手册']];
+const groupNames={...labels,home:'首页',atlas:'全链图谱',forms:'工程表单',all:'全库检索',saved:'我的收藏',compare:'并排对比',tools:'工程计算',about:'关于图谱'};
+const typeEnglish={r:'Product routes',p:'Processes',m:'Materials',q:'Inspection',d:'Failure analysis',s:'Standards',b:'References',g:'Engineering handbook',n:'Properties',atlas:'Atlas workbench',forms:'Engineering forms',all:'Search',saved:'Bookmarks',compare:'Comparison',about:'Reference notes',tools:'Calculators'};
 const showFields={
  r:['choice','materials','path','control','risk','tests','deliver'],m:['grades','stock','mechanism','use','risk','check'],
  p:['principle','fit','variables','risk','check'],q:['principle','setup','blind','record'],
@@ -54,7 +54,7 @@ for(const r of all){
     for(const id of new Set(ids(r[f])))reverse.set(id,[...(reverse.get(id)||[]),r])
   }
 }
-const alias={M01:'A36 Q235',M02:'Q355 S355',M29:'SUS304 304L 06Cr19Ni10',M30:'SUS316L 022Cr17Ni12Mo2',M35:'双相钢',M52:'铝合金 铝型材',M53:'铝合金 铝型材 6063-T5 6063-T6 6063-T66',M62:'紫铜 红铜 无氧铜 T2',M63:'紫铜 铜管',M78:'钛材',M79:'Ti64',P097:'高频焊管 直缝焊管',P114:'钣金 折弯机',P118:'深冲',P132:'激光下料',P138:'CNC 数控机加工',P140:'CNC 数控机加工',P141:'五轴 CNC 数控',P169:'气保焊 二保焊',P170:'氩弧焊 钨极氩弧焊',P184:'摩擦搅拌焊',P218:'渗碳淬火',P230:'不锈钢酸洗钝化',P236:'热镀锌 热浸锌 后镀锌 冷热镀锌',P239:'冷镀锌 电镀锌',P248:'喷粉 喷塑 粉末涂装',P279:'金属3D打印 SLM 激光选区熔化',P280:'EBM 金属3D打印',P282:'电弧增材 WAAM',Q07:'光谱仪 材质鉴别',Q34:'探伤 超声波',Q37:'探伤 CT',Q45:'NSS SST 盐雾',R021:'方矩管 方钢管 矩形管 HSS',R030:'护栏 栏杆 扶手 热镀锌',R032:'钢格板 格栅板 踏步板',R044:'钣金外壳 电控箱',G42124X3:'GB/T 6414-2017 铸件公差'};
+const alias={M01:'A36 Q235 Q235B',M02:'Q355 Q355B S355',M06:'45钢 1045',M07:'40Cr 42CrMo 4140',M08:'20CrMnTi 18CrNiMo7-6',M11:'GCr15 100Cr6 52100',M18:'H13 4Cr5MoSiV1',M29:'SUS304 304L 06Cr19Ni10',M30:'SUS316L 022Cr17Ni12Mo2',M35:'双相钢',M51:'5083 5182',M52:'6061 铝合金 铝型材',M53:'铝合金 铝型材 6063-T5 6063-T6 6063-T66',M55:'7075 7050',M62:'紫铜 红铜 无氧铜 T2',M63:'紫铜 铜管',M78:'钛材',M79:'Ti64 TC4 Grade5',M84:'Inconel 625 C276',M85:'Inconel 718 GH4169',P057:'压铸 高压压铸 HPDC',P097:'高频焊管 直缝焊管',P114:'钣金 折弯机',P118:'深冲',P132:'激光下料',P138:'CNC 数控机加工',P140:'CNC 数控机加工',P141:'五轴 CNC 数控',P169:'气保焊 二保焊 MIG MAG GMAW',P170:'氩弧焊 钨极氩弧焊 TIG GTAW',P172:'埋弧焊 SAW',P174:'激光焊',P184:'摩擦搅拌焊',P218:'渗碳淬火',P230:'不锈钢酸洗钝化',P232:'发黑 氧化发黑',P233:'阳极氧化 氧化膜',P236:'热镀锌 热浸锌 后镀锌 冷热镀锌',P239:'冷镀锌 电镀锌',P248:'喷粉 喷塑 粉末涂装',P279:'金属3D打印 SLM 激光选区熔化',P280:'EBM 金属3D打印',P282:'电弧增材 WAAM',Q07:'光谱仪 材质鉴别',Q21:'洛氏硬度 HRC HRB',Q22:'维氏硬度 HV',Q32:'渗透 PT NDT',Q33:'磁粉 MT NDT',Q34:'探伤 超声波 UT NDT',Q36:'拍片 射线 RT DR NDT',Q37:'探伤 CT',Q45:'NSS SST 盐雾',D40:'氢脆 延迟裂纹 冷裂纹',R021:'方矩管 方钢管 矩形管 HSS',R030:'护栏 栏杆 扶手 热镀锌',R032:'钢格板 格栅板 踏步板',R044:'钣金外壳 电控箱',G42124X3:'GB/T 6414-2017 铸件公差'};
 for(const r of all){
   const rel=['materials','path','tests','refs','material','applies'].flatMap(f=>list(r[f]));
   const heading=norm([r.name,r.en||'',r.code||'',r.id,r.grades||'',alias[r.id]||''].join(' '));
@@ -88,9 +88,14 @@ function find(q,pool=all){
   return out.sort((a,b)=>b[0]-a[0]).map(z=>z[1]);
 }
 function readStore(key){try{return JSON.parse(localStorage.getItem('ma-'+key)||'[]').filter(k=>db.has(k))}catch{return []}}
-let saved=readStore('saved'), compare=readStore('compare'), timer;
+let saved=readStore('saved'), compare=readStore('compare'), recent=readStore('recent'), diffOnly=false, timer;
+function pushRecent(id){
+ if(!db.has(id))return;
+ recent=[id,...recent.filter(x=>x!==id)].slice(0,8);
+ try{localStorage.setItem('ma-recent',JSON.stringify(recent))}catch{}
+}
 function persist(){
-  try{localStorage.setItem('ma-saved',JSON.stringify(saved));localStorage.setItem('ma-compare',JSON.stringify(compare))}catch{}
+  try{localStorage.setItem('ma-saved',JSON.stringify(saved));localStorage.setItem('ma-compare',JSON.stringify(compare));localStorage.setItem('ma-recent',JSON.stringify(recent))}catch{}
   for(const b of $$('[data-save],[data-comp]')){
     const yes=b.dataset.save?saved.includes(b.dataset.save):compare.includes(b.dataset.comp);
     b.setAttribute('aria-pressed',String(yes));
@@ -106,12 +111,12 @@ function actions(r,full=false){
 }
 function mast(active){
    $('#mast').innerHTML=`<div class="wrap mast">${logo}<nav id="nav" aria-label="主要栏目">${tabs.filter(([k])=>!T[k]||T[k].length).map(([k,l])=>`<a class="${active===k?'active':''}" ${active===k?'aria-current="page"':''} href="#${k}">${l}</a>`).join('')}
-     <a class="mobile" href="#tools">工程计算</a><a class="mobile" href="#saved">收藏</a><a class="mobile" href="#n">材料数值</a><a class="mobile" href="#b">参考来源</a><a class="mobile" href="#about">使用说明</a>${window.MODELS?'':'<a class="mobile" href="Metal-Atlas-offline.zip" download>下载离线版</a>'}</nav>
+     <a class="mobile" href="#forms">工程表单</a><a class="mobile" href="#tools">工程计算</a><a class="mobile" href="#saved">收藏</a><a class="mobile" href="#n">材料数值</a><a class="mobile" href="#b">参考来源</a><a class="mobile" href="#about">使用说明</a>${window.MODELS?'':'<a class="mobile" href="Metal-Atlas-offline.zip" download>下载离线版</a>'}</nav>
      <div class="utilities">${active==='home'?'':`<button data-do="search" title="全库检索（Ctrl K）" aria-label="检索">${icon('search')}</button>`}
-     <a href="#tools" class="toolicon" aria-label="工程计算" title="工程计算">${icon('calc')}<span>计算</span></a><a href="#saved" class="favicon" aria-label="收藏" title="我的收藏">${icon('save')}</a>
+     <a href="#forms" class="formicon" aria-label="工程表单" title="工程表单">${icon('file')}<span>表单</span></a><a href="#tools" class="toolicon" aria-label="工程计算" title="工程计算">${icon('calc')}<span>计算</span></a><a href="#saved" class="favicon" aria-label="收藏" title="我的收藏">${icon('save')}</a>
      <a href="#compare" aria-label="查看对比" title="查看对比">${icon('compare')}<span>对比</span><strong class="compCount"></strong></a>
      <button class="mobile" data-do="menu" aria-controls="nav" aria-expanded="false" aria-label="导航菜单">${icon('menu',23)}</button></div></div>`;
-   $('#foot').innerHTML=`<div class="wrap footer"><div>${logo}<p>公开资料与工程分析 · 核对基准 ${A.date}</p></div><div><a href="#about">使用说明</a>${window.MODELS?external(A.site,'在线更新'):'<a class="offline" href="Metal-Atlas-offline.zip" download>下载离线版 ↓</a>'}<a href="#b">参考来源</a><a href="#saved">收藏</a>${external(A.repo,'GitHub')}${external(A.repo+'/tree/main/templates','空白模板')}</div></div>`;
+   $('#foot').innerHTML=`<div class="wrap footer"><div>${logo}<p>公开资料与工程分析 · 核对基准 ${A.date}</p></div><div><a href="#atlas">全链图谱</a><a href="#forms">工程表单</a><a href="#about">使用说明</a>${window.MODELS?external(A.site,'在线更新'):'<a class="offline" href="Metal-Atlas-offline.zip" download>下载离线版 ↓</a>'}<a href="#b">参考来源</a><a href="#saved">收藏</a>${external(A.repo,'GitHub')}${external(A.repo+'/tree/main/templates','空白模板')}</div></div>`;
 }
 
 
@@ -146,7 +151,7 @@ function home(){
       <div class="stageList">${stages.map(([name,...links],i)=>`<div><b>${format(i+1)}</b><strong>${name}</strong><span>${links.map(id=>`<a href="#${id}">${esc(by(id).name.split(/[与、，及]/)[0])}</a>`).join('')}</span></div>`).join('')}</div>
     </div>
     <div>${section('03','工程工具','TOOLS','tools','全部工具')}
-      <div class="asideList">${[['tools?tool=mass','理论重量计算','板、棒、管与卷材估重'],['tools?tool=cost','工艺成本比较','模具费、材料利用率与批量'],['n','材料数值表','按牌号、厚度和状态查证'],['compare?ids=M29,M30,M35','对比 304、316L 与 2205','查看腐蚀风险及验证条件'],['b','资料与标准出处',T.b.length+' 份资料，按来源类型查找']].map(([id,t,d])=>`<a href="#${id}"><div>${t}<small>${d}</small></div>${icon('ext',17)}</a>`).join('')}</div>
+      <div class="asideList">${[['atlas','全链工艺图谱与缺陷分诊台','8 阶段工艺密度与 82 项症状排查'],['forms','采购与质量表单生成器','ITP / 工艺卡 / RFQ / NCR 一键预填'],['tools?tool=mass','14 项工程计算与图解','含 CE/Pcm、PREN、热输入与铣削 MRR'],['atlas?tab=props','材料数值可视化对照','密度、电导率、铝强与 PREN 同量纲比较'],['compare?ids=M29,M30,M35','对比 304、316L 与 2205','差异高亮、复制 Markdown 或下载 TSV'],['b','资料与标准出处',T.b.length+' 份资料，按来源类型查找']].map(([id,t,d])=>`<a href="#${id}"><div>${t}<small>${d}</small></div>${icon('ext',17)}</a>`).join('')}</div>
     </div>
    </div>
    ${T.g.length?section('04','工程手册','HANDBOOK','g','全部专题')+`<div class="chapterGrid">${["H01","H08","H13","H16","H21","H30"].map(by).filter(Boolean).map(g=>`<a href="#${g.id}">${sym(g.id)}<h3>${esc(g.name)}</h3><p>${esc(g.intro)}</p>${icon('arrow',18)}</a>`).join('')}</div>`:''}
@@ -273,8 +278,9 @@ function catalog(k,params){
      <div class="catalog"><aside><div class="sidecap">${mix?'资料类型':'按分类浏览'}</div><div class="groupLinks">${options}</div></aside>
      <div class="listing">${searchBar(q,true)}${facetControl(k,facets,before.filter(x=>!filt||x.group===filt))}
       <div class="reshead"><b>${filtered.length} 条结果</b>${q||filt||Object.keys(facets).length?`<a href="#${k}">重置筛选 ×</a>`:''}${q&&!mix?`<a href="${link('all',{q})}">全库检索</a>`:''}
-      <span class="spacer"></span><a href="#compare">对比 <span class="compCount"></span></a></div>
+      <span class="spacer"></span>${k==='saved'&&saved.length?`<button type="button" class="miniBtn" data-do="export-saved-md">导出清单 .md</button><button type="button" class="miniBtn" data-do="export-saved-json">备份 JSON</button>`:''}<a href="#compare">对比 <span class="compCount"></span></a></div>
       ${results||((k==='saved'&&!saved.length)?empty('这里还没有收藏','浏览时点书签图标即可留存常用条目。','r','浏览产品路线'):empty('未找到匹配条目','可试用更短的牌号、去掉状态后缀或清除分类。',k,'清除筛选'))}${pagination}
+      ${k==='saved'&&recent.length?`<div class="recentStrip"><h3>最近浏览</h3><div class="rels">${recent.map(by).filter(Boolean).map(x=>compact(x)).join('')}</div></div>`:''}
      </div></div></div>`;
 }
 
@@ -304,8 +310,12 @@ function valBlock(r,k){
   return esc(r[k]);
 }
 function flow(r){
- return `<section class="flow"><div class="flowTitle"><h2>典型工序 <small>${ids(r.path).length} 步</small></h2><button data-do="steps">全部展开 ${icon('down',14)}</button></div><p class="muted">展开查看原理、变量和风险。示例仅标主要工序，转序清洁、过程检验等按图样和工艺评定安排。</p>${list(r.path).map((x,i)=>`<details><summary><span>${format(i+1)}</span><b>${esc(x.name)}</b><small>${x.id}</small>${icon('down',16)}</summary>
-  <div class="stepInfo">${['principle','variables','risk','check'].map(f=>`<p><b>${fields[f]}</b>${esc(x[f])}</p>`).join('')}${jump('查看工艺与来源',x.id)}</div></details>`).join('')}</section>`
+ const steps=list(r.path);
+ const stepDefs=steps.map(x=>(reverse.get(x.id)||[]).filter(d=>d.type==='d'));
+ return `<section class="flow"><div class="flowTitle"><h2>典型工序 <small>${steps.length} 步</small></h2><button data-do="steps">全部展开 ${icon('down',14)}</button></div><p class="muted">展开查看原理、变量和风险。示例仅标主要工序，转序清洁、过程检验等按图样和工艺评定安排。</p>
+ ${steps.length>=5?`<div class="scrollHint">左右滑动查看全部 ${steps.length} 道工序 →</div>`:''}<div class="flowGraph" role="group" aria-label="工艺流程节点图">${steps.map((x,i)=>`${i?'<span class="flowArr" aria-hidden="true">→</span>':''}<button type="button" class="flowNode" data-open-step="${i}" title="${esc(x.id+' '+x.name)}"><span class="fnIdx">${format(i+1)}</span><span class="fnName">${esc(x.name)}</span>${stepDefs[i].length?`<em class="fnRisk" title="${stepDefs[i].length} 项关联缺陷风险">${stepDefs[i].length} 险</em>`:''}</button>`).join('')}</div>
+ ${steps.map((x,i)=>`<details data-step-idx="${i}"><summary><span>${format(i+1)}</span><b>${esc(x.name)}</b><small>${x.id}</small>${icon('down',16)}</summary>
+  <div class="stepInfo">${['principle','variables','risk','check'].map(f=>`<p><b>${fields[f]}</b>${esc(x[f])}</p>`).join('')}${jump('查看工艺与来源',x.id)}${stepDefs[i].length?`<div class="stepDefects"><strong>本步关联缺陷风险</strong><div>${stepDefs[i].map(d=>`<a href="#${d.id}">${sym(d.id)} ${esc(d.name)}</a>`).join('')}</div></div>`:''}</div></details>`).join('')}</section>`
 }
 function facts(r){
  const nums=props.get(r.id)||[];
@@ -357,19 +367,36 @@ function detail(r){
     <aside>${assetIds[r.id]?`<div class="cutaway"><img width="360" height="270" alt="${esc(r.name)}示意" src="${pic(assetIds[r.id])}"></div>`:''}
     ${notes[r.type]?`<div class="caution">${icon('target',19)}<p>${notes[r.type]}</p></div>`:''}
     ${r.type==="g"?guideMenu(r):""}${connections(r)}
-    <div class="further">${mapLinks(r)}${navLink('tools','打开工程计算')}${navLink('b','查阅资料出处')}${navLink('compare')}</div></aside>
+    <div class="further">${mapLinks(r)}${r.type==='r'?navLink(`forms?form=itp&route=${r.id}`,'生成本路线 ITP 草案')+navLink(`forms?form=routing&route=${r.id}`,'生成本路线工艺卡')+navLink(`forms?form=rfq&route=${r.id}`,'生成询价单草案'):''}${r.type==='m'?((()=>{const dn=(props.get(r.id)||[]).find(n=>n.unit==='g/cm³');return (dn?navLink(`tools?tool=mass&rho=${encodeURIComponent(dn.value)}`,'按此密度估重'):'')+(['M29','M30','M35','M36'].includes(r.id)?navLink(`tools?tool=pren&preset=${r.id}`,'计算耐点蚀当量 PREN'):'');})()):''}${r.type==='d'?navLink(`forms?form=ncr&defect=${r.id}`,'带入 NCR 调查单'):''}${navLink('tools','打开工程计算')}${navLink('b','查阅资料出处')}${navLink('compare')}</div></aside>
    </div></div>`;
+}
+function compareRows(items,k){
+ const rowKeys=k==='n'?['value',...showFields[k]]:showFields[k];
+ return rowKeys.map(f=>{
+  const vals=items.map(r=>f==='value'?String(r.value+' '+r.unit):String(r[f]||''));
+  const differs=items.length>1&&new Set(vals).size>1;
+  return {f,differs};
+ });
+}
+function compareExportText(items,k,fmt){
+ const rows=compareRows(items,k);
+ const head=['比较项',...items.map(r=>`${r.id} ${short(r)}`)];
+ const body=rows.map(({f})=>[fields[f]||'数据',...items.map(r=>f==='value'?`${r.value} ${r.unit}`:String(r[f]||'').replace(/[\t\r\n]+/g,' '))]);
+ if(fmt==='tsv')return [head.join('\t'),...body.map(b=>b.join('\t'))].join('\n')+'\n';
+ const escMd=s=>String(s).replace(/\|/g,'\\|');
+ return `| ${head.map(escMd).join(' | ')} |\n| ${head.map(()=>'---').join(' | ')} |\n${body.map(b=>'| '+b.map(escMd).join(' | ')+' |').join('\n')}\n`;
 }
 function comparison(params){
  const selected=ids((params.get('ids')||'').replaceAll(',',' ')).filter(x=>by(x)&&'rmpqdns'.includes(by(x).type));
  if(selected.length&&selected.every(x=>by(x).type===by(selected[0]).type)){compare=[...new Set(selected)].slice(0,3);persist()}
  let items=compare.map(by).filter(Boolean), k=items[0]?.type;
- const choices=[['M29,M30,M35','304、316L 与 2205'],['P132,P133,P135','激光、等离子与水射流'],['P236,P237,P239','整件热镀、连续热镀与电镀'],['R018,R029','热轧与组焊 H 型钢'],['Q32,Q33,Q34','渗透、磁粉与超声']];
- let content=items.length?`<div class="compareHead"><a href="#${k}">${({m:'再选材料',r:'再选产品',n:'再选数值',s:'再选标准',p:'再选工艺',q:'再选检验',d:'再选缺陷'})[k]} ${icon('plus',15)}</a><button data-do="share">${icon('copy',16)} 复制对比链接</button><button data-do="clear">清空</button></div>
+ const choices=[['M29,M30,M35','304、316L 与 2205'],['M51,M52,M55','5083、6061 与 7075 铝合金'],['P132,P133,P135','激光、等离子与水射流'],['P169,P170,P174','MIG/MAG、TIG 与激光焊'],['P049,P053,P057','砂铸、熔模铸造与高压压铸'],['P236,P237,P239','整件热镀、连续热镀与电镀'],['R018,R029','热轧与组焊 H 型钢'],['Q32,Q33,Q34','渗透、磁粉与超声'],['D39,D40,D41','凝固裂纹、延迟氢裂与层状撕裂']];
+ const rows=items.length?compareRows(items,k):[];
+ let content=items.length?`<div class="compareHead"><a href="#${k}">${({m:'再选材料',r:'再选产品',n:'再选数值',s:'再选标准',p:'再选工艺',q:'再选检验',d:'再选缺陷'})[k]} ${icon('plus',15)}</a>${items.length>=2?`<button type="button" data-do="diffonly" aria-pressed="${diffOnly}">${diffOnly?'显示全部行':'仅看差异行'}</button>`:''}<button type="button" data-do="export-cmp-md">${icon('copy',16)} 复制 Markdown</button><button type="button" data-do="export-cmp-tsv">${icon('file',16)} 下载 TSV</button><button data-do="share">${icon('copy',16)} 复制对比链接</button><button data-do="clear">清空</button></div>
    ${items.length===1?'<p class="muted">已选一项。请在同一个栏目中再点一个对比按钮。</p>':''}
-   <div class="scroll"><table class="cmp"><thead><tr><th>比较项</th>${items.map(r=>`<th><button data-remove="${r.id}" aria-label="移除 ${esc(short(r))}">${icon('close',17)}</button><a href="#${r.id}">${sym(r.id)}<br>${title(r)}</a></th>`).join('')}</tr></thead>
-   <tbody>${(k==='n'?['value',...showFields[k]]:showFields[k]).map(f=>`<tr><th>${fields[f]||'数据'}</th>${items.map(r=>`<td>${f==='value'?esc(r.value+' '+r.unit):valBlock(r,f)}</td>`).join('')}</tr>`).join('')}
-   <tr><th>出处</th>${items.map(r=>`<td>${r.url?external(r.url,'原始目录'):list(r.refs).map(x=>`<a class="inline-ref" href="#${x.id}">${x.id}</a>`).join(' ')}</td>`).join('')}</tr></tbody></table></div>`:
+   <div class="scroll"><table class="cmp ${diffOnly&&items.length>=2?'diffOnly':''}"><thead><tr><th>比较项</th>${items.map(r=>`<th><button data-remove="${r.id}" aria-label="移除 ${esc(short(r))}">${icon('close',17)}</button><a href="#${r.id}">${sym(r.id)}<br>${title(r)}</a></th>`).join('')}</tr></thead>
+   <tbody>${rows.map(({f,differs})=>`<tr class="${differs?'diffRow':'sameRow'}"><th>${fields[f]||'数据'}</th>${items.map(r=>`<td>${f==='value'?esc(r.value+' '+r.unit):valBlock(r,f)}</td>`).join('')}</tr>`).join('')}
+   <tr class="diffRow"><th>出处</th>${items.map(r=>`<td>${r.url?external(r.url,'原始目录'):list(r.refs).map(x=>`<a class="inline-ref" href="#${x.id}">${x.id}</a>`).join(' ')}</td>`).join('')}</tr></tbody></table></div>`:
    empty('尚未选择对比项','在列表或条目页点击双栏图标，添加同一类的两到三项。','m','选择材料');
  return `<div class="wrap page">${pagehead('compare','并排对比','最多展示三项同类记录。示例工序只描述主要路径，材料数值须连同状态、厚度和测试条件一起看。')}
    ${content}<div class="presets"><h2>常用对比</h2>${choices.map(([v,t])=>`<a href="#compare?ids=${v}">${t} ${icon('arrow',16)}</a>`).join('')}</div></div>`
@@ -401,15 +428,17 @@ function render(){
  const titleText=r?(r.code||r.name):groupNames[key];
  document.title=key==='home'?'金属工业图谱 · Metal Atlas':(titleText||'未找到条目')+' · 金属工业图谱';
  let html;
- if(r)html=detail(r);
+ if(r){html=detail(r);pushRecent(r.id)}
  else if(key==='home')html=home();
+ else if(key==='atlas')html=window.atlasPage(params);
+ else if(key==='forms')html=window.formsPage(params);
  else if(types.includes(key)||key==='all'||key==='saved')html=catalog(key,params);
  else if(key==='compare')html=comparison(params);
  else if(key==='tools')html=window.calcPage(params);
  else if(key==='about')html=about();
  else html=`<div class="wrap page">${empty('未找到条目','请检查编号或回到检索页。','all','全库检索')}</div>`;
  $('#main').innerHTML=html;
- if(key==='tools')window.calcUpdate();
+ if(key==='tools')window.calcUpdate(true);
  document.body.dataset.view=type;
  persist();
  const selectedItem=$('.groupLinks .here');if(selectedItem){const group=selectedItem.parentElement;group.scrollLeft=selectedItem.offsetLeft-group.offsetLeft-6;group.scrollTop=selectedItem.offsetTop-group.offsetTop-15}
@@ -442,9 +471,12 @@ function addCompare(id){
  compare.push(id);setCompare();
  say('已加入对比 · '+compare.length+' / 3');
 }
+function quickDefault(){
+ return recent.length?`<div class="quickLabel">最近浏览</div>`+recent.slice(0,6).map(by).filter(Boolean).map(r=>`<a href="#${r.id}">${sym(r.id)} ${title(r)} ${icon('arrow',15)}</a>`).join(''):'';
+}
 function searchDialog(){
  const box=$('#searchBox');
- box.innerHTML=`<div class="dlgTitle"><h2>全库检索</h2><button data-do="dismiss" aria-label="关闭">${icon('close')}</button></div>${searchBar()}${suggest()}<div id="quick"></div>`;
+ box.innerHTML=`<div class="dlgTitle"><h2>全库检索</h2><button data-do="dismiss" aria-label="关闭">${icon('close')}</button></div>${searchBar()}${suggest()}<div id="quick">${quickDefault()}</div>`;
  box.showModal();box.querySelector('input').focus();
 }
 function share(){
@@ -456,9 +488,21 @@ function share(){
  }
  if(navigator.clipboard?.writeText)navigator.clipboard.writeText(url).then(()=>say('网页链接已复制')).catch(fallback);else fallback()
 }
+function triggerDownload(name,text,mime,bom=false){
+ const blob=new Blob([(bom?'\uFEFF':'')+text],{type:mime+';charset=utf-8'});
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(blob);a.download=name;
+ document.body.appendChild(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(a.href),1500);
+ say(`已导出 ${name}`);
+}
 document.addEventListener('submit',e=>{
  if(!e.target.matches('.search'))return;
  e.preventDefault();
+ if(e.target.closest('#searchBox')){
+  const act=$('#quick a.active');
+  if(act){go(act.getAttribute('href'));return}
+ }
  let q=e.target.elements.q.value.trim(), local=e.target.dataset.filter==='true';
  const [k,p]=loc(),type=local?k:'all';
  if(q&&by(q.toUpperCase())&&!local)go('#'+q.toUpperCase());
@@ -467,9 +511,20 @@ document.addEventListener('submit',e=>{
 document.addEventListener('input',e=>{
  if(!e.target.closest('#searchBox')||!e.target.matches('input'))return;
  let q=e.target.value.trim();
- $('#quick').innerHTML=q?(find(q).slice(0,6).map(r=>`<a href="#${r.id}">${sym(r.id)} ${title(r)} ${icon('arrow',15)}</a>`).join('')||'<p>试试更短的牌号或工艺名。</p>'):'';
+ $('#quick').innerHTML=q?(find(q).slice(0,8).map(r=>`<a href="#${r.id}">${sym(r.id)} ${title(r)} ${icon('arrow',15)}</a>`).join('')||'<p>试试更短的牌号或工艺名。</p>'):quickDefault();
 });
 document.addEventListener('keydown',e=>{
+ if($('#searchBox')?.open&&(e.key==='ArrowDown'||e.key==='ArrowUp')){
+  const items=$$('#quick a');
+  if(items.length){
+   e.preventDefault();
+   const cur=items.findIndex(x=>x.classList.contains('active'));
+   const next=e.key==='ArrowDown'?(cur+1)%items.length:(cur<=0?items.length-1:cur-1);
+   items.forEach((x,i)=>x.classList.toggle('active',i===next));
+   items[next].scrollIntoView({block:'nearest'});
+  }
+  return;
+ }
  if(e.key==='Escape'&&$('#nav.open'))menu();
  if(((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k')||(e.key==='/'&&!e.target.closest('input,select,textarea'))){
     e.preventDefault();if(!boxes().some(x=>x.open))searchDialog()
@@ -498,12 +553,38 @@ document.addEventListener('click',e=>{
  if(d.comp)addCompare(d.comp);
  if(d.switch){compare=[d.switch];closeBoxes();setCompare();say('已更换对比类别')}
  if(d.remove){compare=compare.filter(v=>v!==d.remove);setCompare()}
+ if(d.openStep!==undefined){
+  const el=document.querySelector(`.flow details[data-step-idx="${d.openStep}"]`);
+  if(el){el.open=true;el.scrollIntoView({behavior:'smooth',block:'center'});el.querySelector('summary')?.focus({preventScroll:true})}
+  return;
+ }
  switch(d.do){
  case 'menu':menu();break;
  case 'up':if(prevKey&&prevKey!==prior&&history.length>1)history.back();else go('#'+(by(loc()[0])?.type||'home'));break;
  case 'dismiss':closeBoxes();break;
  case 'search':searchDialog();break;
- case 'clear':compare=[];setCompare();break;
+ case 'clear':compare=[];diffOnly=false;setCompare();break;
+ case 'diffonly':diffOnly=!diffOnly;render();break;
+ case 'export-cmp-md':{
+  const items=compare.map(by).filter(Boolean);
+  if(items.length){
+   const md=compareExportText(items,items[0].type,'md');
+   if(navigator.clipboard?.writeText)navigator.clipboard.writeText(md).then(()=>say('对比表格 Markdown 已复制')).catch(()=>triggerDownload('Metal-Atlas-compare.md',md,'text/markdown'));
+   else triggerDownload('Metal-Atlas-compare.md',md,'text/markdown');
+  }
+ }break;
+ case 'export-cmp-tsv':{
+  const items=compare.map(by).filter(Boolean);
+  if(items.length)triggerDownload(`Metal-Atlas-compare-${items.map(x=>x.id).join('-')}.tsv`,compareExportText(items,items[0].type,'tsv'),'text/tab-separated-values',true);
+ }break;
+ case 'export-saved-md':{
+  const items=saved.map(by).filter(Boolean);
+  const md='# 金属工业图谱 · 我的收藏\n\n'+items.map(r=>`- **${r.id}** ${short(r)}（${labels[r.type]} / ${r.group}）— ${A.site}#${r.id}`).join('\n')+'\n';
+  triggerDownload('Metal-Atlas-saved.md',md,'text/markdown',false);
+ }break;
+ case 'export-saved-json':{
+  triggerDownload('Metal-Atlas-saved.json',JSON.stringify({date:A.date,saved,compare,recent},null,2),'application/json',false);
+ }break;
  case 'print':
   {const was=$$('details:not([open])');was.forEach(x=>x.open=true);window.print();was.forEach(x=>x.open=false)}break;
  case 'share':share();break;

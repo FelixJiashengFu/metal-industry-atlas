@@ -172,18 +172,25 @@ def handbooks(entries, index):
     content[ROOT/'guide'/'README.md']='\n'.join(nav).rstrip()+'\n'
     return content
 
+def load_templates():
+    return {
+        p.name: p.read_text(encoding='utf-8')
+        for p in sorted((ROOT/'templates').glob('*'), key=lambda p: p.name)
+        if p.is_file() and p.name != 'README.md'
+    }
+
 def compile_site(entries):
-    data=dict(date=ASOF, labels=LABELS, fields=FIELDS, site=SITE, repo=REPO, tables=entries)
+    data=dict(date=ASOF, labels=LABELS, fields=FIELDS, site=SITE, repo=REPO, tables=entries, templates=load_templates())
     return 'window.ATLAS='+json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')+';\n'
 
 def standalone():
     page=(DOCS/'index.html').read_text(encoding='utf8')
     css=(DOCS/'site.css').read_text(encoding='utf8')
     page=page.replace('<link rel="stylesheet" href="site.css">','<style>'+css+'</style>')
-    images={p.stem:'data:image/webp;base64,'+base64.b64encode(p.read_bytes()).decode() for p in (DOCS/'assets').glob('*.webp')}
+    images={p.stem:'data:image/webp;base64,'+base64.b64encode(p.read_bytes()).decode() for p in sorted((DOCS/'assets').glob('*.webp'), key=lambda p: p.name)}
     page=page.replace('href="assets/mark.svg"','href="data:image/svg+xml;base64,'+base64.b64encode((DOCS/'assets'/'mark.svg').read_bytes()).decode()+'"')
     page=page.replace('</head>','<script>window.MODELS='+json.dumps(images)+';</script></head>')
-    for name in ['data.js','app.js','tools.js']:
+    for name in ['data.js','app.js','tools.js','workbench.js']:
         src=(DOCS/name).read_text(encoding='utf8').replace('</script','<\\/script')
         page=page.replace(f'<script defer src="{name}"></script>','')
         page=page.replace('</body>', '<script>'+src+'</script></body>')
@@ -193,7 +200,7 @@ def zip_offline(page):
     buf=io.BytesIO()
     with zipfile.ZipFile(buf,mode='w') as z:
         for name,data in [('Metal-Atlas.html',page)]+[
-            ('templates/'+p.name,p.read_bytes()) for p in sorted((ROOT/'templates').glob('*')) if p.is_file()]:
+            ('templates/'+p.name,p.read_bytes()) for p in sorted((ROOT/'templates').glob('*'), key=lambda p: p.name) if p.is_file()]:
             info=zipfile.ZipInfo(name,(2026,12,29,0,0,0))
             info.create_system=3
             z.writestr(info,data,compress_type=zipfile.ZIP_DEFLATED,compresslevel=9)

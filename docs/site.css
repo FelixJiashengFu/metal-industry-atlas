@@ -508,3 +508,220 @@ dialog::backdrop{background:#060707aa;backdrop-filter:blur(6px)}
   .shareRow div span:nth-child(2){font-family:var(--display)}
 }
 @media print{.facets,.toc,.reading>aside,.skip{display:none!important}.shares{break-inside:avoid}.shareRow div span,.legend span:before{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+/* --- Upgraded header spacing for 9 nav items + forms button --- */
+@media(min-width:921px) and (max-width:1020px){.lb span{right:24px;top:62px}.lb span:before{width:54px}}
+@media(max-width:1250px){.mast nav{gap:16px}.brand span{font-size:21px}}
+@media(max-width:1050px){.mast{gap:12px}.mast nav{gap:12px}.mast nav a{font-size:13px}.brand span{font-size:19px}.utilities{gap:8px}}
+@media(max-width:460px){.mast .utilities .formicon{display:none}}
+
+/* --- Code badge non-wrapping & scroll hint --- */
+.code,.rel .code{white-space:nowrap;flex-shrink:0}
+.scrollHint{font-size:12px;color:#adb6bc;margin:2px 0 8px;display:flex;align-items:center;gap:6px}
+.scrollHint.mobileOnly{display:none}
+
+/* --- Flow node strip & inline step defect risk chips --- */
+.flowGraph{display:flex;align-items:stretch;gap:6px;overflow-x:auto;max-width:100%;padding:12px 2px 14px;margin:4px 0 2px;scrollbar-width:thin;scrollbar-color:#687278 var(--well)}
+.flowArr{display:flex;align-items:center;color:var(--muted);font-family:var(--mono);font-size:13px;flex:none}
+.flowNode{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:122px;max-width:156px;flex:none;padding:9px 11px;background:var(--plate);border:1px solid var(--cut);border-radius:4px;text-align:left;color:var(--metal);position:relative}
+.flowNode:hover{border-color:var(--warm);color:#fff}
+.flowNode .fnIdx{font:600 11px var(--mono);color:var(--warm)}
+.flowNode .fnName{font-size:12px;line-height:1.35;color:var(--text)}
+.flowNode .fnRisk{font:600 10px var(--mono);font-style:normal;color:var(--ink);background:var(--warm);padding:1px 5px;border-radius:2px;margin-top:auto}
+.stepDefects{margin-top:14px;padding-top:12px;border-top:1px dashed var(--cut)}
+.stepDefects strong{display:block;font-size:12px;color:var(--warm);margin-bottom:8px;letter-spacing:.03em}
+.stepDefects div{display:flex;flex-wrap:wrap;gap:6px}
+.stepDefects a{display:inline-flex;align-items:center;gap:6px;margin:0;padding:5px 9px;font-size:12px;background:#1d1613;border:1px solid #ff84484d;border-radius:3px;color:var(--metal)}
+.stepDefects a:hover{border-color:var(--warm);color:#fff}
+
+/* --- Calculator SVG diagrams & presets --- */
+.vizBox{margin-top:18px;padding:12px;background:var(--well);border:1px solid var(--line);border-radius:4px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.vizBox svg{display:block;width:100%;height:auto}
+.presetBar{margin-top:12px}
+.presetBar button{padding:5px 9px;border:1px solid var(--line);border-radius:3px;background:var(--well);color:var(--sub);font-size:12px}
+.presetBar button:hover{border-color:var(--warm);color:var(--warm)}
+
+/* --- Compare diff toggle & saved exports / recent --- */
+.cmp.diffOnly tr.sameRow{display:none}
+.cmp tr.diffRow th:first-child{box-shadow:inset 3px 0 var(--ember)}
+.miniBtn{min-height:32px;padding:4px 10px;border:1px solid var(--cut);border-radius:3px;color:var(--sub);font-size:13px;background:var(--plate)}
+.miniBtn:hover{border-color:var(--warm);color:var(--warm)}
+.recentStrip{margin-top:32px;padding-top:20px;border-top:1px solid var(--line)}
+.recentStrip h3{font-size:16px;margin-bottom:12px;color:var(--sub)}
+.quickLabel{font:500 12px var(--mono);color:var(--muted);padding:10px 0 4px;letter-spacing:.08em}
+#quick a.active{color:var(--warm);background:#ff793314;padding-inline:8px;margin-inline:-8px}
+.compareHead button[aria-pressed="true"]{border-color:var(--ember);background:#ff79331a;color:var(--warm)}
+
+/* --- Atlas Workbench (#atlas) --- */
+.atlasTabs{display:flex;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--cut);padding-bottom:14px;margin-bottom:24px}
+.atlasTabs a{padding:10px 18px;border:1px solid var(--cut);border-radius:4px;background:var(--plate);color:var(--sub);font-size:15px;font-weight:500}
+.atlasTabs a:hover{border-color:var(--warm);color:var(--warm)}
+.atlasTabs a[aria-current="page"]{border-color:var(--ember);background:#ff79331a;color:var(--warm)}
+.atlasSection>.muted{margin-bottom:16px}
+.stagePipeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0}
+.stageBtn{display:flex;flex-direction:column;gap:4px;padding:12px 14px;border:1px solid var(--cut);border-radius:4px;background:var(--plate);color:var(--sub);min-width:0}
+.stageBtn:hover{border-color:var(--warm);color:var(--text)}
+.stageBtn.active{border-color:var(--ember);background:#ff793318;color:#fff}
+.stageBtn .stNum{font:600 12px var(--mono);color:var(--warm)}
+.stageBtn b{font-size:15px;line-height:1.35}
+.stageBtn small{font:12px var(--mono);color:var(--muted)}
+.chainViz svg a:hover rect{stroke:#ff935f}
+.stageDetailHead{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px;margin:28px 0 18px;padding-bottom:14px;border-bottom:1px solid var(--cut)}
+.stageDetailHead h2{font-size:26px;margin-top:6px}
+.stageMeta{font:13px var(--mono);color:var(--sub)}
+.stageGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+.stageCol{background:var(--plate);border:1px solid var(--line);border-radius:4px;padding:18px;min-width:0}
+.stageCol h3{font-size:17px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.stageCol h3 small{font:12px var(--mono);color:#adb6bc}
+.stageCol details{border-top:1px solid var(--line)}
+.stageCol summary{padding:10px 0;font-size:14px;font-weight:600;color:var(--metal);gap:8px}
+.stageCol summary span{font:12px var(--mono);color:var(--warm)}
+.stageListCompact{display:flex;flex-direction:column;gap:2px;max-height:360px;overflow:auto;scrollbar-width:thin;padding-bottom:8px}
+.stageListCompact.routeList{max-height:560px}
+.stageListCompact a{display:flex;align-items:baseline;gap:8px;padding:6px 4px;font-size:13px;color:var(--sub);border-bottom:1px solid #24282a}
+.stageListCompact a:hover{color:var(--warm)}
+.stageListCompact .code{font-size:11px;flex:none}
+.stageMore{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:13px;color:var(--warm)}
+.stageSubBlock+.stageSubBlock{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.stageSubBlock h4{margin:0 0 10px;font-size:14px;color:var(--metal)}
+.stageChips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:5px;padding:5px 9px;border:1px solid var(--cut);border-radius:3px;background:var(--well);font-size:12px;color:var(--sub);line-height:1.35}
+.chip:hover{border-color:var(--warm);color:#fff}
+.chip b{font:600 11px var(--mono);color:var(--warm);margin-left:2px}
+
+/* --- Defect Triage --- */
+.triageFilterBar{display:flex;flex-direction:column;gap:14px;margin:16px 0}
+.triageChips{display:flex;flex-wrap:wrap;gap:8px}
+.tChip{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid var(--cut);border-radius:4px;background:var(--plate);color:var(--sub);font-size:13px}
+.tChip b{font:600 12px var(--mono);color:var(--muted)}
+.tChip:hover{border-color:var(--warm);color:var(--text)}
+.tChip.active{border-color:var(--ember);background:#ff79331a;color:var(--warm)}
+.tChip.active b{color:var(--warm)}
+.triageControls{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.triageControls label{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--sub)}
+.triageControls select{height:40px;padding:0 10px;background:var(--plate);color:var(--text);border:1px solid var(--cut);border-radius:3px;font-size:14px}
+.triageSearch{display:flex;align-items:center;gap:8px;height:40px;padding:0 4px 0 12px;background:#0b0d0eda;border:1px solid var(--cut);border-radius:3px;flex:1;min-width:200px;max-width:380px;color:var(--muted)}
+.triageSearch input{flex:1;min-width:0;border:0;background:transparent;color:var(--text);outline:none;font-size:14px}
+.triageSearch button{height:30px;padding:0 12px;background:var(--ember);color:#1d110c;font-weight:600;border-radius:2px;font-size:13px}
+.triageGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+.triageCard{background:var(--plate);border:1px solid var(--line);border-radius:4px;padding:18px;display:flex;flex-direction:column;gap:9px;min-width:0}
+.triageCard:hover{border-color:var(--cut)}
+.tcTop{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+.tcTop>a{display:flex;align-items:center;gap:8px}
+.tcActs{display:flex;align-items:center;gap:6px;flex:none}
+.tcActs button,.tcActs a{display:inline-flex;align-items:center;justify-content:center;height:28px;padding:0 8px;border:1px solid var(--cut);border-radius:3px;font-size:12px;color:var(--sub)}
+.tcActs button:hover,.tcActs a:hover,.tcActs button[aria-pressed="true"]{border-color:var(--warm);color:var(--warm);background:#ff793314}
+.triageCard h3{font-size:18px;line-height:1.35}
+.triageCard h3 a:hover{color:var(--warm)}
+.triageCard p{font-size:14px;color:var(--sub);line-height:1.65}
+.triageCard p b{color:var(--metal);margin-right:4px}
+.triageCard p.tcSplit b{color:var(--warm)}
+.tcTests{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
+.tcTests a{display:inline-flex;align-items:center;gap:5px;padding:4px 8px;font-size:12px;background:var(--well);border:1px solid var(--line);border-radius:3px;color:var(--sub)}
+.tcTests a:hover{border-color:var(--warm);color:#fff}
+
+/* --- Property Charts --- */
+.propPanels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.propChart{background:var(--plate);border:1px solid var(--line);border-radius:4px;padding:20px;min-width:0}
+.propChart.wide{grid-column:1/-1}
+.pcHead{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin-bottom:8px}
+.pcHead h2{font-size:19px}
+.pcHead span{font:12px var(--mono);color:var(--warm)}
+.propChart>.muted{margin-bottom:12px}
+.barList{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.propBar{display:grid;grid-template-columns:minmax(130px,220px) minmax(0,1fr) auto;gap:10px;align-items:center;font-size:13px}
+.propBar.ssBar{grid-template-columns:minmax(150px,260px) minmax(0,1fr) auto}
+.pbLabel{display:flex;align-items:baseline;gap:7px;color:var(--metal);min-width:0;overflow:hidden}
+.pbLabel span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pbLabel small{display:block;font-size:11px;color:#adb6bc;white-space:normal}
+.pbLabel:hover{color:var(--warm)}
+.pbTrack{height:12px;background:var(--well);border:1px solid var(--line);border-radius:2px;overflow:hidden}
+.pbTrack i{display:block;height:100%;background:var(--ember)}
+.pbTrack.alt i{background:#c7d1d6}
+.pbVal{display:flex;align-items:center;gap:8px;font:13px var(--mono);color:var(--text);white-space:nowrap}
+.pbVal a{font-size:11px;color:var(--warm);border:1px solid #ff84484d;padding:2px 6px;border-radius:2px}
+.pbVal a:hover{background:#ff79331a}
+.pbVal small{font-size:11px;color:#adb6bc}
+.pairList{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+.pairRow{display:grid;grid-template-columns:minmax(160px,260px) minmax(0,1fr);gap:14px;align-items:center;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.pairLabel b{display:block;font-size:14px;color:var(--text)}
+.pairLabel small{font-size:12px;color:#adb6bc}
+.pairBars{display:flex;flex-direction:column;gap:5px}
+.pBar{display:flex;align-items:center;gap:8px;font:12px var(--mono);color:var(--metal)}
+.pBar span{display:block;height:11px;border-radius:2px;min-width:6px}
+.pBar.rp span{background:var(--ember)}
+.pBar.rm span{background:#93a1aa}
+.pBar em{font-style:normal;white-space:nowrap}
+.steelTable th,.steelTable td{padding:10px 12px;font-size:14px}
+
+/* --- Online Engineering Forms (#forms) --- */
+.formsPrivacy{display:flex;align-items:center;gap:10px;padding:12px 16px;margin-bottom:22px;background:#1b1d1f;border:1px solid var(--line);border-left:3px solid var(--ember);font-size:14px;color:var(--sub)}
+.formsPrivacy svg{color:var(--warm)}
+.formsLayout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:32px;align-items:start}
+.formsLayout .toolTabs a{display:flex;flex-direction:column;gap:2px}
+.formsLayout .toolTabs a small{font:11px var(--mono);color:var(--muted)}
+.formEditor{border-top:2px solid var(--cut);padding-top:20px;min-width:0}
+.formHead{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:14px;margin-bottom:18px}
+.formHead h2{font-size:23px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.formHead label{display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--sub);min-width:min(100%,260px)}
+.formHead select{height:42px;padding:0 10px;background:var(--plate);color:var(--text);border:1px solid var(--cut);border-radius:3px;font-size:14px;max-width:340px}
+.formToolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:12px 0;margin-bottom:12px;border-block:1px solid var(--line)}
+.formToolbar .bright{margin:0;min-height:38px;padding:0 14px;font-size:14px}
+.formToolbar>button:not(.bright){display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 11px;border:1px solid var(--cut);border-radius:3px;background:var(--plate);color:var(--sub);font-size:13px}
+.formToolbar>button:not(.bright):hover{border-color:var(--warm);color:var(--warm)}
+.bomOpt{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--sub)}
+.formTableWrap{border:1px solid var(--cut);border-radius:3px;scrollbar-width:thin;scrollbar-color:#687278 var(--well)}
+.formTable th{white-space:nowrap;font-size:13px;padding:10px 10px;position:sticky;top:0}
+.formTable td{padding:4px;min-width:185px;background:var(--well)}
+.formTable td.rowNo{min-width:36px;text-align:center;font:12px var(--mono);color:var(--muted);vertical-align:middle}
+.formTable td input{width:100%;min-width:170px;padding:7px 8px;border:1px solid transparent;background:transparent;color:var(--text);font-size:13px;border-radius:2px}
+.formTable td input:focus{border-color:var(--warm);background:var(--plate);outline:none}
+.delRow{width:30px;height:30px;color:var(--muted);font-size:18px;border-radius:3px}
+.delRow:hover{color:var(--warm);background:#ff79331a}
+.formMD{width:100%;min-height:460px;padding:18px;background:#0e1011;color:var(--text);border:1px solid var(--cut);border-radius:4px;font:14px/1.7 var(--mono);resize:vertical}
+.formMD:focus{border-color:var(--warm);outline:none}
+.formPreview{padding:20px;background:var(--plate);border:1px solid var(--line);border-radius:4px;max-width:none}
+.checkProgress{font-size:14px;color:var(--sub)}.checkProgress b{font-family:var(--mono);color:var(--warm)}
+.checklist{display:flex;flex-direction:column;gap:8px}
+.checkItem{display:flex;align-items:flex-start;gap:12px;padding:13px 16px;background:var(--plate);border:1px solid var(--line);border-radius:4px;cursor:pointer}
+.checkItem input{margin-top:4px;accent-color:var(--ember);width:17px;height:17px;flex:none}
+.checkItem span{flex:1;font-size:15px;color:var(--text);line-height:1.55}
+.checkItem small{font:11px var(--mono);color:var(--warm);flex:none;margin-top:3px}
+.checkItem.done{border-color:#ff713350;background:#1d1917}
+.checkItem.done span{color:var(--sub);text-decoration:line-through}
+
+/* --- Responsive tweaks --- */
+@media(max-width:1050px){
+ .stagePipeline{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .stageGrid,.propPanels,.formsLayout{grid-template-columns:minmax(0,1fr)}
+ .formsLayout .toolTabs{flex-direction:row;flex-wrap:wrap}
+ .formsLayout .toolTabs a{flex-direction:row;align-items:center;gap:6px;padding:8px 10px}
+}
+@media(max-width:720px){
+ .inputs label:has(select){grid-column:1/-1}
+ .scrollHint.mobileOnly{display:flex}
+ .chainViz svg{min-width:700px}
+ .vizBox:not(.chainViz) svg{min-width:440px}
+ .triageGrid{grid-template-columns:minmax(0,1fr)}
+ .triageControls select{padding-right:24px}
+ .propBar,.propBar.ssBar,.pairRow{grid-template-columns:minmax(0,1fr);gap:6px}
+ .pbVal{justify-content:space-between}
+ .stagePipeline{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .atlasTabs{gap:6px}
+ .atlasTabs a{flex:1 1 auto;text-align:center;padding:8px 10px;font-size:13px}
+ .formsLayout .toolTabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ .formsLayout .toolTabs a{flex-direction:column;align-items:flex-start;gap:2px;padding:9px 10px;border:1px solid var(--line);border-radius:3px}
+ .formHead select{max-width:100%}
+ .formToolbar .spacer{display:none}
+ .formToolbar>button:not(.bright){padding:0 9px;font-size:12px}
+}
+@media(max-width:460px){
+ .stagePipeline{grid-template-columns:minmax(0,1fr)}
+ .flowNode{min-width:92px}
+}
+@media print{
+ .atlasTabs,.stagePipeline,.triageFilterBar,.formToolbar,.formsPrivacy,.flowGraph,.presetBar,.tcActs,.pbVal a,.formsLayout .toolTabs{display:none!important}
+ .formsLayout{display:block}
+ .formTable td input{color:#111!important;border:0}
+ .vizBox{break-inside:avoid}
+}

@@ -1,6 +1,6 @@
 # 金属工业图谱　Metal Atlas
 
-**[打开交互图谱](https://felixjiashengfu.github.io/metal-industry-atlas/)**　·　[下载离线网页与空表](https://felixjiashengfu.github.io/metal-industry-atlas/Metal-Atlas-offline.zip)　·　[33 篇专题](guide/README.md)　·　[技术分册](handbook/README.md)　·　[采购与质量表单](templates/README.md)
+**[打开交互图谱](https://felixjiashengfu.github.io/metal-industry-atlas/)**　·　[全链图谱与缺陷分诊](https://felixjiashengfu.github.io/metal-industry-atlas/#atlas)　·　[在线工程表单](https://felixjiashengfu.github.io/metal-industry-atlas/#forms)　·　[下载离线网页与空表](https://felixjiashengfu.github.io/metal-industry-atlas/Metal-Atlas-offline.zip)　·　[33 篇专题](guide/README.md)　·　[技术分册](handbook/README.md)　·　[采购与质量表单](templates/README.md)
 
 <img align="right" width="350" src="docs/assets/train.webp" alt="原创斜齿轮、轴承和阶梯轴教学模型">
 
@@ -36,8 +36,10 @@
 
 ## 实用功能
 
-- 按 **Ctrl / ⌘ + K** 搜索，也可以输入多个词。用 [316L 与 2205 对比](https://felixjiashengfu.github.io/metal-industry-atlas/#compare?ids=M29,M30,M35)、[切割工艺对比](https://felixjiashengfu.github.io/metal-industry-atlas/#compare?ids=P132,P133,P135)或[镀层工艺对比](https://felixjiashengfu.github.io/metal-industry-atlas/#compare?ids=P236,P237,P239)试用。收藏和对比保存在浏览器本地。
-- [9 个工程计算工具](https://felixjiashengfu.github.io/metal-industry-atlas/#tools)覆盖截面估重、成本交点、成材率、折弯展开、孔轴配合、纯锌层换算、涂料用量、过程能力与车削换算。输入值为教学示例，计算均在本地完成。
+- 按 **Ctrl / ⌘ + K** 搜索（支持键盘上下选择与最近浏览），也可以输入多个词。用 [316L 与 2205 对比](https://felixjiashengfu.github.io/metal-industry-atlas/#compare?ids=M29,M30,M35)、[铝合金对比](https://felixjiashengfu.github.io/metal-industry-atlas/#compare?ids=M51,M52,M55)、[切割工艺对比](https://felixjiashengfu.github.io/metal-industry-atlas/#compare?ids=P132,P133,P135)或[焊接裂纹对比](https://felixjiashengfu.github.io/metal-industry-atlas/#compare?ids=D39,D40,D41)试用，支持仅看差异行及导出 Markdown / TSV。收藏与对比保存在浏览器本地。
+- [全链图谱与决策台](https://felixjiashengfu.github.io/metal-industry-atlas/#atlas)汇总 8 阶段工艺路线密度图、覆盖全部 82 条缺陷的[现象分诊台](https://felixjiashengfu.github.io/metal-industry-atlas/#atlas?tab=triage)以及同量纲[材料数值对照](https://felixjiashengfu.github.io/metal-industry-atlas/#atlas?tab=props)。
+- [在线工程表单](https://felixjiashengfu.github.io/metal-industry-atlas/#forms)内置 8 套标准空表，可从任意产品路线或缺陷一键预填 `ITP`、`routing`、`RFQ`、`handover` 与 `NCR`，并在本机直接编辑、勾选及导出 `.tsv` / `.md`。
+- [14 个工程计算与图解工具](https://felixjiashengfu.github.io/metal-industry-atlas/#tools)覆盖截面估重、成本交点、成材率、折弯展开、孔轴配合、纯锌层换算、涂料用量、过程能力、车削换算，以及碳当量 `CE / Pcm`、不锈钢 `PREN`、焊接热输入、铣削参数与 `MRR`、热膨胀与温差配合，配有实时矢量 SVG 图解。输入值为教学示例，计算均在本地完成。
 - 离线包解压后双击 `Metal-Atlas.html`，不需要安装软件或启动服务器。检索、关联、对比、计算、目录和模型均可离线使用。打开外部参考资料需要联网。
 - 表格数据和定量字段说明见[数据字典](data/README.md)。网页与分册从同一数据生成，[构建、测试和维护方法](CONTRIBUTING.md)可复现。
 

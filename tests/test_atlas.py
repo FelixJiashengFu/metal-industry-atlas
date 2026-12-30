@@ -70,11 +70,13 @@ class AtlasTests(unittest.TestCase):
             for dest in re.findall(r'\]\(([^)]+)\)',p.read_text(encoding='utf8')):
                 if dest.startswith(build.SITE+'#'):
                     x=dest.split('#',1)[1].split('?')[0]
-                    self.assertTrue(x in self.by or x in self.t or x in ('tools','compare','all','about','saved'),(p,x))
+                    self.assertTrue(x in self.by or x in self.t or x in ('tools','compare','all','about','saved','atlas','forms'),(p,x))
                 if dest.startswith(('https://','#')): continue
                 self.assertTrue((p.parent/dest).is_file(),(p,dest))
 
     def test_offline_copy(self):
+        templates=build.load_templates()
+        self.assertEqual(set(templates.keys()),{'ITP.tsv','NCR.md','RFQ.md','cost.tsv','handover.md','routing.tsv','substitution.tsv','traceability.tsv'})
         with zipfile.ZipFile(ROOT/'docs'/'Metal-Atlas-offline.zip') as z:
             self.assertIsNone(z.testzip())
             doc=z.read('Metal-Atlas.html')
@@ -83,6 +85,9 @@ class AtlasTests(unittest.TestCase):
             self.assertNotIn(b'href="site.css"',doc)
             self.assertIn(b'window.MODELS=',doc)
             self.assertIn(b'window.ATLAS=',doc)
+            self.assertIn(b'window.atlasPage=',doc)
+            self.assertIn(b'window.formsPage=',doc)
+            self.assertIn(b'"templates":{',doc)
             self.assertEqual(len(z.namelist()),10)
 
 if __name__=='__main__':
