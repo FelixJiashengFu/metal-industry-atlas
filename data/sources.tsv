@@ -234,3 +234,13 @@ U06	worldsteel	November 2026 crude steel production	统计资料	2026 年 12 月
 U07	国家统计局	2026 年 11 月份规模以上工业增加值增长 4.6%	统计资料	2026 年 12 月 15 日发布，查主要产品实物产量的单月和累计列及可比口径说明	https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html
 KEYH	NIST	Keyhole pores reduction in laser powder bed fusion additive manufacturing of nickel alloy 625	技术论文	镍合金 625 实例的钥孔型孔隙及降低方法，不能照搬设备参数	https://www.nist.gov/publications/keyhole-pores-reduction-laser-powder-bed-fusion-additive-manufacturing-nickel-alloy-625
 RIVB	TWI	Riv-bonding	技术资料	涂胶、定位铆接、固化及工艺兼容性	https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-riv-bonding
+BORIDE	Metals 2024, 14, 1072	Wear-resistant boronizing for 17-4PH components of a fluid pump	技术论文	流体泵局部耐磨的渗硼实例，材料对照与耐蚀边界另核	https://www.mdpi.com/2075-4701/14/9/1072
+NAIL	American Galvanizers Association	Methods used to coat nails with zinc	行业资料	钢钉锌层、不同镀覆方案与外观	https://galvanizeit.org/knowledgebase/article/methods-used-to-coat-nails-with-zinc
+BRUSH	SIFCO ASC · 公开镜像	Electric motors and generators	厂商案例	选择性电镀维修的部位与范围示例	https://www.dokor.com/reference/plated-business/2-3_Electric_Motors%26Generators.pdf
+EBMTIAL	Avio Aero	The silent revolution	厂商案例	电子束粉床制造钛铝金属间化合物低压涡轮叶片	https://www.avioaero.com/news/articles/the-silent-revolution
+FINEX	Primetals Technologies	FINEX	厂商资料	矿粉还原及熔融气化的特定工业路线	https://www.primetals.com/en/portfolio/solutions/ironmaking/direct-reduction/finex/
+ESW	TWI	Electroslag welding	技术资料	厚板立向电渣焊的热源特点及限制	https://www.twi-global.com/technical-knowledge/faqs/electroslag-welding
+QPSTEEL	WorldAutoSteel	Case studies in alloy selection	行业资料	汽车高强钢选型，结合成形及试验结果看候选牌号	https://ahssinsights.org/metallurgy/steel-grades/case-studies-in-alloy-selection/
+USM	Journal of Alloys and Compounds · 2025	Ultrasonic vibration assisted milling of high-volume-fraction SiCp/Al	技术论文	超声辅助铣削力学模型和实验，摘要支持原理与对照，未移用加工参数	https://doi.org/10.1016/j.jallcom.2025.178870
+ESWJ	Japan Iron and Steel Federation	Development of ESW for Steel Building Structures in Japan	行业资料	箱形钢柱内隔板电渣焊的发展与项目约束	https://www.jisf.or.jp/en/activity/sctt/documents/SCTT75.pdf
+MCSD	USGS	Mineral Commodity Summaries 2026 Data Release	统计资料	可按商品复查世界产量与美国统计的独立数据发布入口	https://www.usgs.gov/data/mineral-commodity-summaries-2026-data-release

@@ -38,3 +38,33 @@
 试验风险取决于介质可压缩性、受压体积、储存能量和可能的失效路径。堵头、软管、临时法兰、夹具和接头都可能成为抛射物或造成高压喷射。由胜任人员依据适用规范批准试验方案，确认试验边界、工装适用性、仪表状态、隔离防护、远程观察和失效应急安排。[[PRESS]] [[Q40]] [[Q41]]
 
 发生异常时，人员进入、紧固或拆卸必须等待现场程序规定的安全状态得到确认。最终记录应同时保留试验结果和安全解除确认。本文用于风险评审，各地法规、设备要求和现场批准程序决定具体控制措施。
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [MELT · Safety hazards in the molten metal industries](https://www.hse.gov.uk/moltenmetals/safety-topics.htm)
+- [P008 · 废钢验收与分选](https://felixjiashengfu.github.io/metal-industry-atlas/#P008)
+- [P009 · 有色废料分选](https://felixjiashengfu.github.io/metal-industry-atlas/#P009)
+- [P016 · 电弧炉炼钢](https://felixjiashengfu.github.io/metal-industry-atlas/#P016)
+- [P031 · 再生铝重熔与保温](https://felixjiashengfu.github.io/metal-industry-atlas/#P031)
+- [R030 · 镀锌栏杆与户外扶手](https://felixjiashengfu.github.io/metal-industry-atlas/#R030)
+- [P236 · 整件热浸镀锌](https://felixjiashengfu.github.io/metal-industry-atlas/#P236)
+- [VENT · Hollow Structures](https://galvanizeit.org/designing-for-hot-dip-galvanizing/design-fabrication/venting-drainage/hollow-structures)
+- [GDES · Design of products to be hot-dip galvanized after fabrication](https://galvanizeit.org/uploads/publications/Design_Guide_Galvanized_Steel_Structures.pdf)
+- [DUST · Combustible Dust](https://www.osha.gov/combustible-dust/)
+- [M103 · 金属粉末与增材原料](https://felixjiashengfu.github.io/metal-industry-atlas/#M103)
+- [P269 · 粉末筛分、复用与配批](https://felixjiashengfu.github.io/metal-industry-atlas/#P269)
+- [FUME · Welding · Fumes and gases](https://www.ccohs.ca/oshanswers/safety_haz/welding/fumes.html)
+- [CR6 · Hexavalent Chromium](https://www.osha.gov/hexavalent-chromium)
+- [LEAD · Battery manufacturing · Hazards](https://www.osha.gov/battery-manufacturing/hazards)
+- [BE · Beryllium · Exposure evaluation and controls](https://www.osha.gov/beryllium/exposure-evaluation-controls)
+- [M70 · 铍铜](https://felixjiashengfu.github.io/metal-industry-atlas/#M70)
+- [M77 · 铅钙与铅锑合金](https://felixjiashengfu.github.io/metal-industry-atlas/#M77)
+- [GUARD · Machine guarding · Hazardous motions and actions](https://www.osha.gov/etools/machine-guarding/introduction/hazardous-motions-actions)
+- [P067 · 板带热轧](https://felixjiashengfu.github.io/metal-industry-atlas/#P067)
+- [P112 · 连续模与传递模冲压](https://felixjiashengfu.github.io/metal-industry-atlas/#P112)
+- [LOCK · Control of hazardous energy](https://www.osha.gov/control-hazardous-energy)
+- [PRESS · GS4 · Safety requirements for pressure testing](https://www.hse.gov.uk/pubns/gs4.pdf)
+- [Q40 · 泄漏与密封试验](https://felixjiashengfu.github.io/metal-industry-atlas/#Q40)
+- [Q41 · 承压完整性验证](https://felixjiashengfu.github.io/metal-industry-atlas/#Q41)

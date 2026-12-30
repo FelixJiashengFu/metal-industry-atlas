@@ -39,3 +39,35 @@
 | 同批型材强度离散 | 合金批次、出口温度、在线冷却与时效装载 | 厚薄壁分别测硬度，并按产品要求做拉伸 |
 
 以车用吸能型材为例，除尺寸和静态强度外，实际压溃中出现的纵裂、折叠顺序和载荷曲线都应纳入试制评审。一般工业型材标准可帮助确定交付条件，具体吸能要求需要由产品设计和验证计划另行给出。[[P091]] [[R089]] [[G6892]] [[CRASH]]
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [BULK · ASM Handbook 14A · Metalworking: Bulk Forming](https://dl.asminternational.org/handbooks/edited-volume/31/Metalworking-Bulk-Forming)
+- [R006 · 曲轴与偏心轴](https://felixjiashengfu.github.io/metal-industry-atlas/#R006)
+- [R018 · 热轧 H 型钢与槽角钢](https://felixjiashengfu.github.io/metal-industry-atlas/#R018)
+- [R082 · 铝挤压散热器](https://felixjiashengfu.github.io/metal-industry-atlas/#R082)
+- [P076 · 自由锻](https://felixjiashengfu.github.io/metal-industry-atlas/#P076)
+- [P077 · 闭式及飞边模锻](https://felixjiashengfu.github.io/metal-industry-atlas/#P077)
+- [R007 · 连杆与小头衬套](https://felixjiashengfu.github.io/metal-industry-atlas/#R007)
+- [R174 · 阶梯花键轴与半轴](https://felixjiashengfu.github.io/metal-industry-atlas/#R174)
+- [Q12 · 金相与晶粒度](https://felixjiashengfu.github.io/metal-industry-atlas/#Q12)
+- [Q25 · 疲劳与裂纹扩展](https://felixjiashengfu.github.io/metal-industry-atlas/#Q25)
+- [P080 · 环形轧制](https://felixjiashengfu.github.io/metal-industry-atlas/#P080)
+- [R058 · 重型开式锻造法兰与环件](https://felixjiashengfu.github.io/metal-industry-atlas/#R058)
+- [Q04 · 圆度、圆柱度与跳动](https://felixjiashengfu.github.io/metal-industry-atlas/#Q04)
+- [P067 · 板带热轧](https://felixjiashengfu.github.io/metal-industry-atlas/#P067)
+- [P068 · 热机械控制轧制与冷却](https://felixjiashengfu.github.io/metal-industry-atlas/#P068)
+- [R014 · 热机械轧制中厚板](https://felixjiashengfu.github.io/metal-industry-atlas/#R014)
+- [FM · Ferrous Metals Processing · JRC131649](https://doi.org/10.2760/196475)
+- [P069 · 冷轧减薄](https://felixjiashengfu.github.io/metal-industry-atlas/#P069)
+- [P075 · 辊式与拉伸矫直](https://felixjiashengfu.github.io/metal-industry-atlas/#P075)
+- [R015 · 冷轧深冲板卷](https://felixjiashengfu.github.io/metal-industry-atlas/#R015)
+- [P089 · 分流组合模空心挤压](https://felixjiashengfu.github.io/metal-industry-atlas/#P089)
+- [P090 · 芯棒挤压无缝管](https://felixjiashengfu.github.io/metal-industry-atlas/#P090)
+- [EXT · Aluminum Extrusion Process Basics](https://aec.org/aluminum-extrusion-process)
+- [P091 · 在线淬冷与拉伸校直](https://felixjiashengfu.github.io/metal-industry-atlas/#P091)
+- [R089 · 铝合金保险杠梁与吸能盒](https://felixjiashengfu.github.io/metal-industry-atlas/#R089)
+- [G6892 · 一般工业用铝及铝合金挤压型材](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=58108BA2613BD94536712DC11197ECD8)
+- [CRASH · Automotive manual · Crash management systems](https://european-aluminium.eu/wp-content/uploads/2022/11/4_aam_crash-management-systems1.pdf)

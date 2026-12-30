@@ -42,3 +42,24 @@
 ## 离厂前把结论写到订单上
 
 每条发现记录工单号、看到的证据、缺口、影响范围、责任人、完成日期和复核方式。将批准范围限定到产品族、工序和地点。例如“允许甲厂按 B 版图纸试制，乙厂完成喷粉。待提交同批件温曲线并复验膜厚后再决定量产”。若更换厂址、关键工装或外协方，按约定重新确认受影响的项目。[[P248]] [[Q43]]
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [G19001 · 质量管理体系 要求](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8211B23BE58F6076946628F7E83CB1BC)
+- [G18253 · 钢及钢产品 检验文件的类型](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=75BDFF36F3E78F0AD38F6D9AD55D0240)
+- [I10474 · 钢和钢产品检验文件](https://www.iso.org/standard/53736.html)
+- [EN10204 · 金属产品检验文件的类型](https://webstore.ansi.org/standards/bsi/BSEN102042004)
+- [Q01 · 材证、标识与批次核对](https://felixjiashengfu.github.io/metal-industry-atlas/#Q01)
+- [P292 · 机器人、在线反馈与数字追溯](https://felixjiashengfu.github.io/metal-industry-atlas/#P292)
+- [P107 · 横剪开平与定尺](https://felixjiashengfu.github.io/metal-industry-atlas/#P107)
+- [P295 · 批次隔离、返工与偏差放行](https://felixjiashengfu.github.io/metal-industry-atlas/#P295)
+- [R044 · 户外电气机柜与配电箱](https://felixjiashengfu.github.io/metal-industry-atlas/#R044)
+- [P293 · 试产、首件与控制计划](https://felixjiashengfu.github.io/metal-industry-atlas/#P293)
+- [Q55 · 测量系统与过程能力](https://felixjiashengfu.github.io/metal-industry-atlas/#Q55)
+- [CPK · 6.1.6 · What is Process Capability?](https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm)
+- [CERT · Validating certification](https://www.cwbgroup.org/services/public-safety/validating-certification)
+- [I17025 · 检测和校准实验室能力](https://www.iso.org/standard/17025)
+- [P248 · 静电粉末喷涂](https://felixjiashengfu.github.io/metal-industry-atlas/#P248)
+- [Q43 · 镀层和干膜测厚](https://felixjiashengfu.github.io/metal-industry-atlas/#Q43)

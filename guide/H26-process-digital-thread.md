@@ -45,3 +45,27 @@
 将原机台与新机台、旧程序与新程序列成对照矩阵，只比较已经过安全和适用性评审的组合。先离线核对坐标原点、单位、刀补方向、夹具干涉和程序输出，再按受控试制方案验证代表性零件。若机台和程序同时变更且无法交叉验证，应把结论限定为新组合的表现。[[P290]] [[P291]] [[P293]]
 
 新组合放行前复核关键槽深、位置、最小壁厚和检漏，并覆盖不同模腔、升温阶段及刀具寿命后段。若数据绑定异常或验证失败，暂停受影响产品放行，从最后一个可信记录向后排查。恢复旧程序后仍须确认工装、补偿和测量版本相容，已加工的零件单独处置。[[P295]]
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [R046 · 压铸铝电机端盖与泵壳](https://felixjiashengfu.github.io/metal-industry-atlas/#R046)
+- [P289 · 铸造成形与热处理仿真](https://felixjiashengfu.github.io/metal-industry-atlas/#P289)
+- [MODEL · ASM Handbook 22A · Fundamentals of Modeling for Metals Processing](https://dl.asminternational.org/handbooks/edited-volume/57/Fundamentals-of-Modeling-for-Metals-Processing)
+- [SIM · ASM Handbook 22B · Metals Process Simulation](https://dl.asminternational.org/handbooks/edited-volume/58/Metals-Process-Simulation)
+- [HPDC · Detection of Porosity in Impregnated Die-Cast Aluminum Alloy Piece by Metallography and Computer Tomography](https://www.mdpi.com/2073-4352/13/7/1014)
+- [Q37 · 工业计算机层析](https://felixjiashengfu.github.io/metal-industry-atlas/#Q37)
+- [Q40 · 泄漏与密封试验](https://felixjiashengfu.github.io/metal-industry-atlas/#Q40)
+- [P292 · 机器人、在线反馈与数字追溯](https://felixjiashengfu.github.io/metal-industry-atlas/#P292)
+- [DT · Digital twin implementation based on ISO 23247](https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.400-2.pdf)
+- [Q01 · 材证、标识与批次核对](https://felixjiashengfu.github.io/metal-industry-atlas/#Q01)
+- [G19001 · 质量管理体系 要求](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8211B23BE58F6076946628F7E83CB1BC)
+- [Q55 · 测量系统与过程能力](https://felixjiashengfu.github.io/metal-industry-atlas/#Q55)
+- [STAT · e-Handbook of Statistical Methods](https://www.itl.nist.gov/div898/handbook/)
+- [P294 · 统计过程控制与异常反应](https://felixjiashengfu.github.io/metal-industry-atlas/#P294)
+- [I14253 · 几何量测合格与不合格判定规则](https://www.iso.org/standard/70137.html)
+- [P290 · 排样、套裁与数控编程](https://felixjiashengfu.github.io/metal-industry-atlas/#P290)
+- [P291 · 工装、定位与夹紧](https://felixjiashengfu.github.io/metal-industry-atlas/#P291)
+- [P293 · 试产、首件与控制计划](https://felixjiashengfu.github.io/metal-industry-atlas/#P293)
+- [P295 · 批次隔离、返工与偏差放行](https://felixjiashengfu.github.io/metal-industry-atlas/#P295)

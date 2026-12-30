@@ -44,3 +44,37 @@
 终加工后复查配合、表面纹理、跳动、硬度及有效层厚。旋转部件按适用要求验证平衡、振动和温升，建立可重复比较的初始记录。若原失效涉及偏载或污染，还要验证支承找正、密封和润滑系统的整改效果。[[Q06]] [[Q23]] [[Q29]] [[I21940]]
 
 剩余寿命判断应列明允许载荷、转速和环境，记录已知循环历史、未确定的损伤和检测能力。由设计责任方或适用规范确定复查时点、触发提前检查的异常及停用条件。缺少关键历史或承载证据时，不承诺恢复原设计寿命。每次再制造都沿用原件身份，并新增修复批次和批准记录。[[P295]]
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [P265 · 修复前鉴定与再制造放行](https://felixjiashengfu.github.io/metal-industry-atlas/#P265)
+- [LOCK · Control of hazardous energy](https://www.osha.gov/control-hazardous-energy)
+- [R168 · 旧钢管评估与钢材循环](https://felixjiashengfu.github.io/metal-industry-atlas/#R168)
+- [FAIL · ASM Handbook 11 · Failure Analysis and Prevention](https://dl.asminternational.org/handbooks/edited-volume/139/Failure-Analysis-and-Prevention)
+- [SKF · Bearing damage analysis · ISO 15243](https://evolution.skf.com/bearing-damage-analysis-iso-15243-is-here-to-help-you/)
+- [TRIB · ASM Handbook 18 · Friction, Lubrication, and Wear Technology](https://dl.asminternational.org/handbooks/edited-volume/50/Friction-Lubrication-and-Wear-Technology)
+- [Q15 · 扫描电镜与微区能谱](https://felixjiashengfu.github.io/metal-industry-atlas/#Q15)
+- [Q53 · 动平衡与振动诊断](https://felixjiashengfu.github.io/metal-industry-atlas/#Q53)
+- [Q04 · 圆度、圆柱度与跳动](https://felixjiashengfu.github.io/metal-industry-atlas/#Q04)
+- [R125 · 轴颈修复与耐磨辊再生](https://felixjiashengfu.github.io/metal-industry-atlas/#R125)
+- [FRAC · ASM Handbook 19 · Fatigue and Fracture](https://dl.asminternational.org/handbooks/edited-volume/34/Fatigue-and-Fracture)
+- [Q24 · 断裂韧度](https://felixjiashengfu.github.io/metal-industry-atlas/#Q24)
+- [Q25 · 疲劳与裂纹扩展](https://felixjiashengfu.github.io/metal-industry-atlas/#Q25)
+- [SPRAY · Differences between thermal spray processes](https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-the-difference-between-the-thermal-spray-processes)
+- [TSA · Thermal spray processes and application examples](https://dl.asminternational.org/technical-books/edited-volume/181/chapter/3673014/Thermal-Spray-Processes-and-Application-Examples)
+- [P255 · 超音速火焰喷涂](https://felixjiashengfu.github.io/metal-industry-atlas/#P255)
+- [P261 · 激光熔覆](https://felixjiashengfu.github.io/metal-industry-atlas/#P261)
+- [P262 · 堆焊与耐蚀覆焊](https://felixjiashengfu.github.io/metal-industry-atlas/#P262)
+- [R057 · 轧机工作辊与再制造辊](https://felixjiashengfu.github.io/metal-industry-atlas/#R057)
+- [R198 · 高价值辊面激光再制造](https://felixjiashengfu.github.io/metal-industry-atlas/#R198)
+- [ND · ASM Handbook 17 · Nondestructive Evaluation of Materials](https://dl.asminternational.org/handbooks/edited-volume/55/Nondestructive-Evaluation-of-Materials)
+- [Q32 · 液体渗透检测](https://felixjiashengfu.github.io/metal-industry-atlas/#Q32)
+- [Q33 · 磁粉检测](https://felixjiashengfu.github.io/metal-industry-atlas/#Q33)
+- [Q34 · 常规超声探伤与测厚](https://felixjiashengfu.github.io/metal-industry-atlas/#Q34)
+- [Q06 · 表面粗糙度与纹理](https://felixjiashengfu.github.io/metal-industry-atlas/#Q06)
+- [Q23 · 硬化层、化合物层与脱碳](https://felixjiashengfu.github.io/metal-industry-atlas/#Q23)
+- [Q29 · 摩擦、磨耗与咬合](https://felixjiashengfu.github.io/metal-industry-atlas/#Q29)
+- [I21940 · 具有刚性特性的转子平衡](https://www.iso.org/standard/54074.html)
+- [P295 · 批次隔离、返工与偏差放行](https://felixjiashengfu.github.io/metal-industry-atlas/#P295)

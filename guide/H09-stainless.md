@@ -12,7 +12,7 @@
 6. 是否接触其他金属，接触面积比与电解质通路如何。不能只看两种金属的名称。
 7. 腐蚀后果是可清洁外观、局部穿孔，还是承压泄漏。可接受的维护成本和停机时间是什么。[[COR]] [[CORT]] [[Q46]]
 
-## 三条候选支路
+## 三种常用选择与升级条件
 
 | 候选 | 先考虑它的理由 | 必须一起解决的问题 |
 | --- | --- | --- |
@@ -45,3 +45,35 @@
 ## 把卫生管订单写完整
 
 给出钢种、产品标准、管径和壁厚口径，明确内焊道要求、内外表面分区、可接受样板及粗糙度方法。粗糙度注明参数、方向、滤波和测位，内弯与焊缝不能被直管外表面代替。把焊根内窥、颗粒与化学残留、末端封口、清洗相容性和追溯列入交付。卫生管材合格仍需确认接头、坡度、排液及整个系统用途。[[R026]] [[A270]] [[Q06]] [[Q54]] [[FOOD]]
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [COR · ASM Handbook 13A · Corrosion: Fundamentals, Testing, and Protection](https://dl.asminternational.org/handbooks/edited-volume/46/Corrosion-Fundamentals-Testing-and-Protection)
+- [CORT · Forms of corrosion](https://dl.asminternational.org/handbooks/edited-volume/139/chapter-abstract/2489038/Forms-of-Corrosion?redirectedFrom=fulltext)
+- [Q46 · 晶间、点蚀与缝隙腐蚀评价](https://felixjiashengfu.github.io/metal-industry-atlas/#Q46)
+- [M29 · 通用奥氏体不锈钢](https://felixjiashengfu.github.io/metal-industry-atlas/#M29)
+- [M30 · 含钼奥氏体不锈钢](https://felixjiashengfu.github.io/metal-industry-atlas/#M30)
+- [M35 · 双相不锈钢](https://felixjiashengfu.github.io/metal-industry-atlas/#M35)
+- [M36 · 超级双相及高合金奥氏体钢](https://felixjiashengfu.github.io/metal-industry-atlas/#M36)
+- [M78 · 工业纯钛](https://felixjiashengfu.github.io/metal-industry-atlas/#M78)
+- [M84 · 镍铬钼耐蚀合金](https://felixjiashengfu.github.io/metal-industry-atlas/#M84)
+- [SS3 · Forta range datasheet](https://www.outokumpu.com/-/media/files/products/forta/outokumpu-forta-range-datasheet.pdf?hash=7B45A6772A1C9FEFB2A94D694F888912&modified=20251117111938&revision=a7abe2a9-7ebb-45aa-88bf-ce0e9d4aca12)
+- [G20878 · 不锈钢 牌号及化学成分](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8B23C177DDD1CF1F010206D48DAAC71D)
+- [A240 · 承压及一般用不锈钢板带](https://store.astm.org/a0240_a0240m-26.html)
+- [PMI · PMI · XRF, LIBS and OES](https://www.thermofisher.com/blog/metals/pmi-technologies-whats-the-difference-between-xrf-libs-and-oes/)
+- [Q07 · 手持 X 射线荧光筛查](https://felixjiashengfu.github.io/metal-industry-atlas/#Q07)
+- [Q08 · 火花直读光谱](https://felixjiashengfu.github.io/metal-industry-atlas/#Q08)
+- [Q09 · 燃烧红外碳硫分析](https://felixjiashengfu.github.io/metal-industry-atlas/#Q09)
+- [SS · Categories, grades and product forms](https://worldstainless.org/about-stainless/what-are-stainless-steels/categories-grades-and-product-forms/)
+- [M32 · 铁素体不锈钢](https://felixjiashengfu.github.io/metal-industry-atlas/#M32)
+- [SSP · Pickling and Passivating Stainless Steel](https://worldstainless.org/wp-content/uploads/2025/02/Passivating_Pickling_EN.pdf)
+- [A380 · 不锈钢清洁、除鳞、酸洗与钝化](https://store.astm.org/a0380_a0380m-25.html)
+- [A967 · 不锈钢零件化学钝化处理](https://store.astm.org/a0967_a0967m-25.html)
+- [R031 · 室内外不锈钢栏杆](https://felixjiashengfu.github.io/metal-industry-atlas/#R031)
+- [R026 · 不锈钢焊管与卫生管](https://felixjiashengfu.github.io/metal-industry-atlas/#R026)
+- [A270 · 卫生用途不锈钢管](https://store.astm.org/a0270_a0270m-24.html)
+- [Q06 · 表面粗糙度与纹理](https://felixjiashengfu.github.io/metal-industry-atlas/#Q06)
+- [Q54 · 颗粒清洁度与残留物](https://felixjiashengfu.github.io/metal-industry-atlas/#Q54)
+- [FOOD · Food and beverage industry](https://worldstainless.org/applications/industrial-applications/food-and-beverage-industry/)

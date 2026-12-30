@@ -35,3 +35,38 @@
 ## 加拿大订单单独核一次用途
 
 CSA G164:26 的公开范围重点针对电力及通信系统所用不规则制件，涵盖热浸与热扩散路线，另列连续镀制品等排除项。普通建筑栏杆不要仅因目的地为加拿大就指定该文件。让客户或项目工程师在图样、采购条件中确认实际采用的标准、版次和补充要求。[[CSAG164]] [[A123]] [[W59]]
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [G2518 · 连续热镀锌和锌合金镀层钢板及钢带](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8CF827D58C84C167F29E0DDBFC809FAB)
+- [A653 · 连续镀锌或锌铁合金钢板](https://store.astm.org/a0653_a0653m-25a.html)
+- [G13912 · 金属覆盖层 钢铁制件热浸镀锌层 技术要求及试验方法](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=9190F0DFA59976C6E3F22DB390393F4D)
+- [I1461 · 钢铁制件热浸锌层](https://www.iso.org/standard/81435.html)
+- [A123 · 钢铁制件热浸锌层](https://store.astm.org/a0123_a0123m-24.html)
+- [I10684 · 紧固件热浸镀锌层](https://www.iso.org/standard/36897.html)
+- [I4042 · 紧固件电镀层体系](https://www.iso.org/standard/77913.html)
+- [I10683 · 非电解锌片涂层体系](https://www.iso.org/standard/70609.html)
+- [P251 · 热浸锌加有机涂层](https://felixjiashengfu.github.io/metal-industry-atlas/#P251)
+- [DUP · Preparing HDG for powder coat](https://galvanizeit.org/specification-and-inspection/specifying-duplex-systems/preparing-hdg-for-powder-coating)
+- [R030 · 镀锌栏杆与户外扶手](https://felixjiashengfu.github.io/metal-industry-atlas/#R030)
+- [R036 · 轻钢龙骨与冷弯檩条](https://felixjiashengfu.github.io/metal-industry-atlas/#R036)
+- [R043 · 装配式支架与槽钢连接件](https://felixjiashengfu.github.io/metal-industry-atlas/#R043)
+- [GAUGE · Coating thickness measurements](https://galvanizeit.org/knowledgebase/article/inspection-of-products-coating-thickness-measurements)
+- [Q43 · 镀层和干膜测厚](https://felixjiashengfu.github.io/metal-industry-atlas/#Q43)
+- [P237 · 连续带钢热浸镀](https://felixjiashengfu.github.io/metal-industry-atlas/#P237)
+- [VENT · Hollow Structures](https://galvanizeit.org/designing-for-hot-dip-galvanizing/design-fabrication/venting-drainage/hollow-structures)
+- [RAIL · Tubular fabrications](https://galvanizeit.org/design-and-fabrication/design-considerations/venting-and-drainage/tubular-fabrications)
+- [I14713 · 钢铁制件热浸镀锌设计建议](https://www.iso.org/standard/71136.html)
+- [MELT · Safety hazards in the molten metal industries](https://www.hse.gov.uk/moltenmetals/safety-topics.htm)
+- [GDES · Design of products to be hot-dip galvanized after fabrication](https://galvanizeit.org/uploads/publications/Design_Guide_Galvanized_Steel_Structures.pdf)
+- [P236 · 整件热浸镀锌](https://felixjiashengfu.github.io/metal-industry-atlas/#P236)
+- [Q31 · 目视、焊缝量规与内窥](https://felixjiashengfu.github.io/metal-industry-atlas/#Q31)
+- [P296 · 防锈、干燥与分隔包装](https://felixjiashengfu.github.io/metal-industry-atlas/#P296)
+- [WET · Finish and appearance · Wet storage stain](https://galvanizeit.org/inspection-course/types-of-inspection/finish-appearance/finish-visual-defects/u-z)
+- [I2178 · 磁性基材上的非磁性层测厚](https://www.iso.org/standard/63004.html)
+- [I19840 · 粗糙钢面干膜厚度的测量与判定](https://www.iso.org/standard/59523.html)
+- [Q44 · 涂膜划格与拉开](https://felixjiashengfu.github.io/metal-industry-atlas/#Q44)
+- [CSAG164 · 不规则形状制件的镀锌](https://webstore.ansi.org/standards/csa/csag1642026)
+- [W59 · 钢结构焊接施工](https://webstore.ansi.org/standards/csa/CSAW592024)

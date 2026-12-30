@@ -41,3 +41,23 @@ ASI 产销监管链指南允许一定条件下的质量平衡核算。内部循�
 生命周期评价（LCA）给出模型、清单和影响计算，环境产品声明（EPD）依产品种类规则（PCR）披露结果。比较两份建筑产品声明时，先对齐规格、声明单位、PCR 版本、数据期、工厂范围和全球变暖潜势指标，再查原料、运输和制造组成的 A1—A3。系统边界外的 D 模块单列，避免从出厂排放中再次扣除未来回收收益。[[LCA]] [[I14067]]
 
 对铝材还要问电耗表止于哪里。国际铝业协会的电解交流电耗包含整流和正常辅助设施，止于出铝，排除铸造及炭素厂。用这个值乘电力因子，只覆盖其中一部分，不能代表一根挤压型材的全流程碳足迹。[[IAI]]
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [RAW · Raw materials](https://worldsteel.org/about-steel/raw-materials/)
+- [P008 · 废钢验收与分选](https://felixjiashengfu.github.io/metal-industry-atlas/#P008)
+- [P009 · 有色废料分选](https://felixjiashengfu.github.io/metal-industry-atlas/#P009)
+- [U05 · Scrap Specifications Circular 2024](https://www.isrispecs.org/wp-content/uploads/2024/04/isri-specs2024final.pdf)
+- [M53 · 装饰及薄壁挤压铝](https://felixjiashengfu.github.io/metal-industry-atlas/#M53)
+- [M58 · 压铸铝硅铜](https://felixjiashengfu.github.io/metal-industry-atlas/#M58)
+- [Q07 · 手持 X 射线荧光筛查](https://felixjiashengfu.github.io/metal-industry-atlas/#Q07)
+- [Q08 · 火花直读光谱](https://felixjiashengfu.github.io/metal-industry-atlas/#Q08)
+- [P031 · 再生铝重熔与保温](https://felixjiashengfu.github.io/metal-industry-atlas/#P031)
+- [P032 · 铝熔体精炼与过滤](https://felixjiashengfu.github.io/metal-industry-atlas/#P032)
+- [R159 · 再生铝合金锭与铸轧带坯](https://felixjiashengfu.github.io/metal-industry-atlas/#R159)
+- [CHAIN · Chain of Custody · Guidance 2.1](https://aluminium-stewardship.org/wp-content/uploads/2023/04/ASI-Chain-of-Custody-Standard-Guidance-V2.1-April-2023.pdf)
+- [LCA · Criteria for Product Category Rules](https://www.epa.gov/system/files/documents/2024-08/final-pcr-criteria_8-7-24_508.pdf)
+- [I14067 · 产品碳足迹量化](https://www.iso.org/standard/71206.html)
+- [IAI · Primary Aluminium Smelting Energy Intensity](https://international-aluminium.org/statistics/primary-aluminium-smelting-energy-intensity/)

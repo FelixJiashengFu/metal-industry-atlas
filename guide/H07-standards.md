@@ -34,3 +34,41 @@
 ## 可以直接写进询价函的一段话
 
 请按附图及指定版产品文件报价。注明钢厂、成形方法、牌号、交货态、壁厚口径、内焊道及定尺公差。分列材料、定尺、机加工、涂覆、检验、包装和运费。首批交付前提供同类材证样例、实际截面量测方案、焊缝检测范围及子批追溯方式。任何代用、返修或委外路线变更，请在投料前提交书面差异和验证计划。
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [R021 · 冷弯方管与矩形空心型钢](https://felixjiashengfu.github.io/metal-industry-atlas/#R021)
+- [R022 · 低压流体焊接钢管](https://felixjiashengfu.github.io/metal-industry-atlas/#R022)
+- [R023 · 结构用无缝钢管](https://felixjiashengfu.github.io/metal-industry-atlas/#R023)
+- [P097 · 高频电阻与感应焊管](https://felixjiashengfu.github.io/metal-industry-atlas/#P097)
+- [P101 · 辊弯成型与方矩管定型](https://felixjiashengfu.github.io/metal-industry-atlas/#P101)
+- [G6728 · 结构用冷弯型钢](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2862F3B35CBDC75C7262BEAEE5B47FD)
+- [A500 · 冷成形碳钢结构管](https://store.astm.org/a0500_a0500m-23.html)
+- [CSA40 · 轧制或焊接结构用钢与结构级钢](https://webstore.ansi.org/standards/csa/csag4020201321r2023)
+- [G3094 · 冷拔异型钢管](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=1C28896352B9D37A1DD2897E8A2E6A07)
+- [G3091 · 低压流体输送用焊接钢管](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=B905BB84FD17C2E1ECFD90AFDD97DA3D)
+- [A53 · 黑管及热浸镀锌钢管](https://store.astm.org/a0053_a0053m-24.html)
+- [G20878 · 不锈钢 牌号及化学成分](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8B23C177DDD1CF1F010206D48DAAC71D)
+- [A554 · 焊接不锈钢机械管](https://store.astm.org/a0554-26.html)
+- [A269 · 一般用途奥氏体不锈钢管](https://store.astm.org/a0269_a0269m-25.html)
+- [A270 · 卫生用途不锈钢管](https://store.astm.org/a0270_a0270m-24.html)
+- [A312 · 奥氏体不锈钢管](https://store.astm.org/a0312_a0312m-25.html)
+- [G8162 · 结构用无缝钢管](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=09C5862DBA6CDD8D5E388C4516F5D579)
+- [CSAS16 · 钢结构设计与施工](https://webstore.ansi.org/standards/csa/CSAS162024)
+- [BP8 · 压力容器建造规则第 1 分册](https://www.asme.org/codes-standards/find-codes-standards/bpvc-viii-1-bpvc-section-viii-rules-construction-pressure-vessels-division-1/2025)
+- [B313 · 工艺管道](https://www.asme.org/codes-standards/find-codes-standards/b31-3-process-piping)
+- [G3280 · 不锈钢冷轧钢板和钢带](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D70887EA9D2E0DEDA308A4177EE4B81C)
+- [A240 · 承压及一般用不锈钢板带](https://store.astm.org/a0240_a0240m-26.html)
+- [W471 · 钢熔焊企业认证](https://www.cwbgroup.org/services/certification/company-certification/csa-w471-fusion-welding-of-steel)
+- [W472 · 铝熔焊企业认证](https://www.cwbgroup.org/services/certification/company-certification/csa-w472-fusion-welding-of-aluminum)
+- [I15614 · 焊接工艺试验 第1部分](https://www.iso.org/standard/51792.html)
+- [G2975 · 钢及钢产品 力学性能试验取样位置及试样制备](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2687DA56E2AC937347FC99A8AA067CBA)
+- [G228X1 · 金属材料 拉伸试验 第1部分:室温试验方法](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=199802936CD7F87F7E148344384BD6EE)
+- [EN10204 · 金属产品检验文件的类型](https://webstore.ansi.org/standards/bsi/BSEN102042004)
+- [G18253 · 钢及钢产品 检验文件的类型](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=75BDFF36F3E78F0AD38F6D9AD55D0240)
+- [I10474 · 钢和钢产品检验文件](https://www.iso.org/standard/53736.html)
+- [P295 · 批次隔离、返工与偏差放行](https://felixjiashengfu.github.io/metal-industry-atlas/#P295)
+- [STDN · Structural steel sections and plates · EPD](https://steelconstruction.info/upload/Wiki-Files/6/64/Bauforumstahl_EPD_2018.pdf)
+- [Q02 · 常规尺寸与壁厚](https://felixjiashengfu.github.io/metal-industry-atlas/#Q02)

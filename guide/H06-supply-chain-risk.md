@@ -36,3 +36,20 @@
 记录每个生产地点、上游厂址、运输通道、证据日期和最近一次交货批量。报价单只能证明对方提出过条件，需进一步核合同、批次材证、放行记录、运输单据和到货周期。对不能披露的上游关系，分别按来源独立和完全共用两种假设测算。[[Q01]]
 
 替代料先复核成分、状态及产品标准，再完成小批验证和客户批准。将排产、运输、检验和认证所需时间计入恢复周期，待检库存与在途订单单列。本章用于生产连续性评估，不提供金属价格或投资建议。
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [IEA · Global Critical Minerals Outlook 2026](https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary)
+- [MCS · Mineral Commodity Summaries 2026](https://pubs.usgs.gov/publication/mcs2026)
+- [NRC · Aluminum facts](https://natural-resources.canada.ca/minerals-mining/mining-data-statistics-analysis/minerals-metals-facts/aluminum-facts)
+- [R073 · 导电铜排与配电母线](https://felixjiashengfu.github.io/metal-industry-atlas/#R073)
+- [R167 · 含镍原料至高温合金粉末](https://felixjiashengfu.github.io/metal-industry-atlas/#R167)
+- [R158 · 原铝与挤压圆铸棒](https://felixjiashengfu.github.io/metal-industry-atlas/#R158)
+- [R081 · 烧结永磁体与转子磁钢](https://felixjiashengfu.github.io/metal-industry-atlas/#R081)
+- [NF · Non-Ferrous Metals Industries · JRC107041](https://doi.org/10.2760/8224)
+- [M95 · 高纯靶材及电子级金属](https://felixjiashengfu.github.io/metal-industry-atlas/#M95)
+- [Q11 · 等离子体元素分析](https://felixjiashengfu.github.io/metal-industry-atlas/#Q11)
+- [P036 · 浸出、萃取与电积](https://felixjiashengfu.github.io/metal-industry-atlas/#P036)
+- [Q01 · 材证、标识与批次核对](https://felixjiashengfu.github.io/metal-industry-atlas/#Q01)

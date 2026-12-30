@@ -39,3 +39,31 @@ Zhang 和 Thomas 的综述记录过一次联合改进。中间包塞棒气体保
 对异常段、前后稳定段和同浇次其他流做配对取样。用未浸蚀抛光面按约定方法评级，保留各类型、粗细系列、观察面积和最差视场照片。显微评级受适用产品和变形状态限制，不能将铸态低倍疏松直接换成轧材夹杂等级。[[I4967]] [[Q12]]
 
 再用扫描电镜和能谱检查异常颗粒与水口沉积物、耐材及渣样的成分相似性，结合事件时间判断来源。成分相似只能支持假设，不足以证明来源唯一。对大截面棒材，可另设经对比试块验证的超声检查，报告近表面盲区和最低可检能力。最终按合同分别处置异常段、邻接段和无关流，保留隔离图、复验结果和批准记录。[[Q15]] [[Q34]] [[P295]]
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [R156 · 洁净轴承钢棒与锻环坯](https://felixjiashengfu.github.io/metal-industry-atlas/#R156)
+- [R015 · 冷轧深冲板卷](https://felixjiashengfu.github.io/metal-industry-atlas/#R015)
+- [M12 · 易切削钢](https://felixjiashengfu.github.io/metal-industry-atlas/#M12)
+- [G18254 · 高碳铬轴承钢](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=CC6194B7634E1747D91421F6616C3AE3)
+- [Q10 · 惰性气体熔融及热提取](https://felixjiashengfu.github.io/metal-industry-atlas/#Q10)
+- [Q13 · 夹杂物与洁净度评级](https://felixjiashengfu.github.io/metal-industry-atlas/#Q13)
+- [CLEAN · State of the Art in Evaluation and Control of Steel Cleanliness](https://ccc.mines.edu/PDF%20Files/Publications/03_ISIJ_Zhang_CleanlinessReview_post.pdf)
+- [P015 · 氧气转炉炼钢](https://felixjiashengfu.github.io/metal-industry-atlas/#P015)
+- [P016 · 电弧炉炼钢](https://felixjiashengfu.github.io/metal-industry-atlas/#P016)
+- [P017 · 钢包炉精炼](https://felixjiashengfu.github.io/metal-industry-atlas/#P017)
+- [P018 · 真空脱气与循环精炼](https://felixjiashengfu.github.io/metal-industry-atlas/#P018)
+- [BF · Iron and Steel Production · JRC69967](https://doi.org/10.2791/97469)
+- [P020 · 脱氧与夹杂变性](https://felixjiashengfu.github.io/metal-industry-atlas/#P020)
+- [P025 · 钢水连续铸造](https://felixjiashengfu.github.io/metal-industry-atlas/#P025)
+- [R153 · 高炉转炉热轧板坯](https://felixjiashengfu.github.io/metal-industry-atlas/#R153)
+- [Q08 · 火花直读光谱](https://felixjiashengfu.github.io/metal-industry-atlas/#Q08)
+- [Q09 · 燃烧红外碳硫分析](https://felixjiashengfu.github.io/metal-industry-atlas/#Q09)
+- [MODEL · ASM Handbook 22A · Fundamentals of Modeling for Metals Processing](https://dl.asminternational.org/handbooks/edited-volume/57/Fundamentals-of-Modeling-for-Metals-Processing)
+- [I4967 · 钢中非金属夹杂物显微评定](https://www.iso.org/standard/86687.html)
+- [Q12 · 金相与晶粒度](https://felixjiashengfu.github.io/metal-industry-atlas/#Q12)
+- [Q15 · 扫描电镜与微区能谱](https://felixjiashengfu.github.io/metal-industry-atlas/#Q15)
+- [Q34 · 常规超声探伤与测厚](https://felixjiashengfu.github.io/metal-industry-atlas/#Q34)
+- [P295 · 批次隔离、返工与偏差放行](https://felixjiashengfu.github.io/metal-industry-atlas/#P295)

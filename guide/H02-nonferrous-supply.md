@@ -4,7 +4,7 @@
 
 ## 统一单位，保留每种产品的计量基础
 
-下表取自美国地质调查局《Mineral Commodity Summaries 2026》各品种第二页的世界生产表，统一换成万吨。2025 年为估计值，2024 年取各表对照列，含修订和估算。USGS 出版目录记载 2026 年 5 月已修订至第 1.3 版，复查时要同时留存版本、章名及表下注释。[[MCS]]
+下表取自美国地质调查局《Mineral Commodity Summaries 2026》各品种第二页的世界生产表，统一换成万吨。2025 年为估计值，2024 年取各表对照列，含修订和估算。USGS 出版目录记载 2026 年 5 月已修订至第 1.3 版，下表据可查的各品种公开表格核对，未对第 1.3 版全文逐页比对。复查时同时留存版本、章名及表下注释，并与独立数据发布核对。[[MCS]] [[MCSD]]
 
 同一本书也会换单位。镍章原表按公吨计，3,900,000 公吨除以 10,000 得 390 万吨。铜、铅、锌章按千公吨计，例如矿山铜的 23,000 除以 10 得 2,300 万吨。各国及全球值分别取整，不能从显示位数推断微小的同比变化。
 
@@ -40,3 +40,27 @@ USGS 给出的粗略工艺关系是约 4 吨干铝土矿制 2 吨氧化铝，再
 假设到货铜精矿湿重 1,000 吨，湿基含水率 8%，干基铜品位 25%。干重为 920 吨，含铜 230 吨。若整个后续流程的铜回收率假设为 97%，理论可回收铜为 223.1 吨。合同应付金属量还受取样、扣减和结算条款影响，不能直接用 223.1 吨代替。[[P004]] [[P034]] [[Q11]]
 
 镍铁、镍锍和湿法中间品应分别记录含镍量、伴生元素及可接收的下游产线。镀锌厂则要查精炼锌锭成分和适用镀浴，矿山锌吨位无法回答这个问题。[[P040]] [[R163]] [[P038]] [[R162]]
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [MCS · Mineral Commodity Summaries 2026](https://pubs.usgs.gov/publication/mcs2026)
+- [MCSD · Mineral Commodity Summaries 2026 Data Release](https://www.usgs.gov/data/mineral-commodity-summaries-2026-data-release)
+- [P029 · 拜耳法氧化铝](https://felixjiashengfu.github.io/metal-industry-atlas/#P029)
+- [P030 · 霍尔–埃鲁法电解铝](https://felixjiashengfu.github.io/metal-industry-atlas/#P030)
+- [AL · Aluminum Production and Processing](https://www.aluminum.org/aluminum-production-and-processing)
+- [R158 · 原铝与挤压圆铸棒](https://felixjiashengfu.github.io/metal-industry-atlas/#R158)
+- [R159 · 再生铝合金锭与铸轧带坯](https://felixjiashengfu.github.io/metal-industry-atlas/#R159)
+- [NRC · Aluminum facts](https://natural-resources.canada.ca/minerals-mining/mining-data-statistics-analysis/minerals-metals-facts/aluminum-facts)
+- [CUL · Copper Environmental Profile](https://copperalliance.org/wp-content/uploads/2023/05/ICA-LCI-GlobalSummary-202305-F.pdf)
+- [R160 · 火法铜冶炼阴极铜与线杆](https://felixjiashengfu.github.io/metal-industry-atlas/#R160)
+- [R161 · 湿法电积铜与再生铜料](https://felixjiashengfu.github.io/metal-industry-atlas/#R161)
+- [NBS · 2025 年国民经济和社会发展统计公报](https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html)
+- [P004 · 浓密、过滤与脱水](https://felixjiashengfu.github.io/metal-industry-atlas/#P004)
+- [P034 · 铜精矿熔炼与吹炼](https://felixjiashengfu.github.io/metal-industry-atlas/#P034)
+- [Q11 · 等离子体元素分析](https://felixjiashengfu.github.io/metal-industry-atlas/#Q11)
+- [P040 · 镍锍、镍铁与湿法中间品](https://felixjiashengfu.github.io/metal-industry-atlas/#P040)
+- [R163 · 镍铁、铬铁与不锈钢合金化炉料](https://felixjiashengfu.github.io/metal-industry-atlas/#R163)
+- [P038 · 锌焙烧、浸出、净化与电积](https://felixjiashengfu.github.io/metal-industry-atlas/#P038)
+- [R162 · 镀锌用锌锭与锌合金料](https://felixjiashengfu.github.io/metal-industry-atlas/#R162)

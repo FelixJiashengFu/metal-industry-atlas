@@ -41,3 +41,19 @@
 要求供应商列出基准与交货产品的工厂、时间段、产品形态、系统边界、分配规则以及电力凭证的覆盖量和注销记录。先按同一方法比较，再单列地区电网因子下的敏感性结果。每吨粗钢和每吨镀锌成品卷之间还差轧制收得率、热处理与镀层。[[R016]] [[I14067]] [[LCA]]
 
 世界钢协 2026 年版中列出的 2.18 吨 CO₂e 和 1.92 吨 CO₂ 每吨粗钢，均在 2024 年可持续发展指标下，气体范围也不同。两数之差不能当成某家工厂的年度减排量。[[WS26]]
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [IEAS · The Breakthrough Agenda Report 2026](https://www.iea.org/files/db5f570c-e35a-4535-8358-ca8f79b1400f/BreakthroughAgendaReport2026.pdf)
+- [WS26 · World Steel in Figures 2026](https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/)
+- [P012 · 直接还原与热压块](https://felixjiashengfu.github.io/metal-industry-atlas/#P012)
+- [GREEN · Breakthrough technologies](https://worldsteel.org/climate-action/breakthrough-technologies/)
+- [RAW · Raw materials](https://worldsteel.org/about-steel/raw-materials/)
+- [P006 · 造球与焙烧](https://felixjiashengfu.github.io/metal-industry-atlas/#P006)
+- [P016 · 电弧炉炼钢](https://felixjiashengfu.github.io/metal-industry-atlas/#P016)
+- [R154 · 直接还原铁与电炉钢方坯](https://felixjiashengfu.github.io/metal-industry-atlas/#R154)
+- [R016 · 热镀锌卷、镀铝锌类及彩涂板](https://felixjiashengfu.github.io/metal-industry-atlas/#R016)
+- [I14067 · 产品碳足迹量化](https://www.iso.org/standard/71206.html)
+- [LCA · Criteria for Product Category Rules](https://www.epa.gov/system/files/documents/2024-08/final-pcr-criteria_8-7-24_508.pdf)

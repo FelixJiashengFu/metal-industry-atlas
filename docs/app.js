@@ -79,6 +79,7 @@ function find(q,pool=all){
       if(norm(r.id)===exact)rank+=300;
       if(norm(r.code||'')===exact||norm(r.name)===exact)rank+=100;
       if(norm(r.name).includes(exact))rank+=30;
+      if(r.type==="g"&&r.name.includes(q.trim()))rank+=9;
       if(r.grades&&norm(r.grades).includes(exact))rank+=45;
       if(heading.includes(exact))rank+=9;
       out.push([rank,r]);
@@ -105,12 +106,12 @@ function actions(r,full=false){
 }
 function mast(active){
    $('#mast').innerHTML=`<div class="wrap mast">${logo}<nav id="nav" aria-label="主要栏目">${tabs.filter(([k])=>!T[k]||T[k].length).map(([k,l])=>`<a class="${active===k?'active':''}" ${active===k?'aria-current="page"':''} href="#${k}">${l}</a>`).join('')}
-     <a class="mobile" href="#tools">工程计算</a><a class="mobile" href="#saved">收藏</a><a class="mobile" href="#n">材料数值</a><a class="mobile" href="#b">参考来源</a><a class="mobile" href="#about">使用说明</a></nav>
+     <a class="mobile" href="#tools">工程计算</a><a class="mobile" href="#saved">收藏</a><a class="mobile" href="#n">材料数值</a><a class="mobile" href="#b">参考来源</a><a class="mobile" href="#about">使用说明</a>${window.MODELS?'':'<a class="mobile" href="Metal-Atlas-offline.zip" download>下载离线版</a>'}</nav>
      <div class="utilities">${active==='home'?'':`<button data-do="search" title="全库检索（Ctrl K）" aria-label="检索">${icon('search')}</button>`}
      <a href="#tools" class="toolicon" aria-label="工程计算" title="工程计算">${icon('calc')}<span>计算</span></a><a href="#saved" class="favicon" aria-label="收藏" title="我的收藏">${icon('save')}</a>
      <a href="#compare" aria-label="查看对比" title="查看对比">${icon('compare')}<span>对比</span><strong class="compCount"></strong></a>
      <button class="mobile" data-do="menu" aria-controls="nav" aria-expanded="false" aria-label="导航菜单">${icon('menu',23)}</button></div></div>`;
-   $('#foot').innerHTML=`<div class="wrap footer"><div>${logo}<p>公开资料与工程分析 · 核对基准 ${A.date}</p></div><div><a href="#about">使用说明</a><a href="#b">参考来源</a><a href="#saved">收藏</a>${external(A.repo,'GitHub')}${external(A.repo+'/tree/main/templates','空白模板')}</div></div>`;
+   $('#foot').innerHTML=`<div class="wrap footer"><div>${logo}<p>公开资料与工程分析 · 核对基准 ${A.date}</p></div><div><a href="#about">使用说明</a>${window.MODELS?external(A.site,'在线更新'):'<a class="offline" href="Metal-Atlas-offline.zip" download>下载离线版 ↓</a>'}<a href="#b">参考来源</a><a href="#saved">收藏</a>${external(A.repo,'GitHub')}${external(A.repo+'/tree/main/templates','空白模板')}</div></div>`;
 }
 
 
@@ -136,7 +137,7 @@ function home(){
     <a class="leader lg" href="#R001"><span>斜齿轮</span></a><a class="leader lb" href="#R003"><span>滚动轴承</span></a><a class="leader ls" href="#R002"><span>阶梯轴</span></a>
     <div class="fig"><i></i> FIG. 01　/　传动组件</div></div>
   </div></section>
-  <div class="statbar"><div class="wrap stats">${[['r','产品路线'],['m','材料条目'],['p','工艺方法'],['q','检验方法'],['s','标准与认证'],['b','资料来源']].map(([k,n])=>`<a href="#${k}"><b>${T[k].length}</b><span>${n}</span></a>`).join('')}</div></div>
+  <div class="statbar"><div class="wrap stats">${[['r','产品路线'],['m','材料条目'],['p','工艺方法'],['q','检验方法'],['d','缺陷排查'],['s','标准与认证']].map(([k,n])=>`<a href="#${k}"><b>${T[k].length}</b><span>${n}</span></a>`).join('')}</div></div>
   <div class="wrap homebody">
    ${section('01','产品路线','PRODUCT ROUTES','r','全部路线')}
    <div class="shelf">${shelf.map(([id,name,img,en])=>`<a href="#${id}" class="sCard"><div class="sCardTop">${sym(id)}${icon('ext',17)}</div><img src="${pic(img)}" width="280" height="204" alt=""><div><h3>${name}</h3><small>${en}</small></div></a>`).join('')}</div>
@@ -145,10 +146,10 @@ function home(){
       <div class="stageList">${stages.map(([name,...links],i)=>`<div><b>${format(i+1)}</b><strong>${name}</strong><span>${links.map(id=>`<a href="#${id}">${esc(by(id).name.split(/[与、，及]/)[0])}</a>`).join('')}</span></div>`).join('')}</div>
     </div>
     <div>${section('03','工程工具','TOOLS','tools','全部工具')}
-      <div class="asideList">${[['tools?tool=mass','理论重量计算','板、棒、管与卷材估重'],['tools?tool=cost','工艺成本比较','模具费、材料利用率与批量'],['n','材料数值表','按牌号、厚度和状态查证'],['compare?ids=M29,M30,M35','对比 304、316L 与 2205','查看腐蚀风险及验证条件'],['b','资料与标准出处','核对数据来源与适用范围']].map(([id,t,d])=>`<a href="#${id}"><div>${t}<small>${d}</small></div>${icon('ext',17)}</a>`).join('')}</div>
+      <div class="asideList">${[['tools?tool=mass','理论重量计算','板、棒、管与卷材估重'],['tools?tool=cost','工艺成本比较','模具费、材料利用率与批量'],['n','材料数值表','按牌号、厚度和状态查证'],['compare?ids=M29,M30,M35','对比 304、316L 与 2205','查看腐蚀风险及验证条件'],['b','资料与标准出处',T.b.length+' 份资料，按来源类型查找']].map(([id,t,d])=>`<a href="#${id}"><div>${t}<small>${d}</small></div>${icon('ext',17)}</a>`).join('')}</div>
     </div>
    </div>
-   ${T.g.length?section('04','工程手册','HANDBOOK','g','全部专题')+`<div class="chapterGrid">${T.g.slice(0,6).map(g=>`<a href="#${g.id}">${sym(g.id)}<h3>${esc(g.name)}</h3><p>${esc(g.intro)}</p>${icon('arrow',18)}</a>`).join('')}</div>`:''}
+   ${T.g.length?section('04','工程手册','HANDBOOK','g','全部专题')+`<div class="chapterGrid">${["H01","H08","H13","H16","H21","H30"].map(by).filter(Boolean).map(g=>`<a href="#${g.id}">${sym(g.id)}<h3>${esc(g.name)}</h3><p>${esc(g.intro)}</p>${icon('arrow',18)}</a>`).join('')}</div>`:''}
   </div>`;
 }
 function pagehead(type,titleText,note=''){
@@ -174,10 +175,82 @@ function line(r,context=false){
     ${actions(r)}</div>`;
 }
 const empty=(a,b,k='home',s='回到首页')=>`<div class="empty">${icon('target',38)}<h2>${a}</h2><p>${b}</p>${jump(s,k)}</div>`;
+
+const facetSpecs={
+ r:[['materials','m','候选材料'],['path','p','代表工序'],['tests','q','检验方法']],
+ d:[['applies','p','相关工序'],['applies','r','对应产品'],['tests','q','区分方法']],
+ s:[['region','','标准体系']],
+ n:[['material','m','关联材料']]
+};
+function getFacets(k,p){
+ const facets={},specs=facetSpecs[k]||[];
+ for(const [field,t] of specs){
+  const key='in'+(t||field),v=p.get(key);
+  if(v&&(t?by(v)?.type===t:T.s.some(x=>x.region===v)))facets[key]=v;
+ }
+ return facets
+}
+function filterFacets(k,values,pool,omit){
+ return (facetSpecs[k]||[]).reduce((arr,[f,t])=>{
+   const key='in'+(t||f),v=values[key];
+   return key===omit||!v?arr:arr.filter(r=>t?ids(r[f]).includes(v):r[f]===v)
+ },pool)
+}
+function facetControl(k,values,pool){
+ const specs=facetSpecs[k]||[];
+ if(!specs.length)return '';
+ return `<div class="facets">${specs.map(([f,t,what])=>{
+   const key='in'+(t||f), chosen=values[key];
+   const viable=filterFacets(k,values,pool,key);
+   const counts=new Map();
+   for(const x of viable)for(const id of new Set(t?ids(x[f]):[x[f]]))counts.set(id,(counts.get(id)||0)+1);
+   if(chosen&&!counts.has(chosen))counts.set(chosen,0);
+   const groups=new Map();
+   const idsHere=[...counts.keys()].filter(id=>!t||by(id)?.type===t).sort((a,b)=>a.localeCompare(b,'zh-CN',{numeric:true}));
+   for(const id of idsHere){
+      const g=t?by(id).group:'文件体系';
+      if(!groups.has(g))groups.set(g,[]);
+      groups.get(g).push(id)
+   }
+   return `<label>${what}<select data-facet="${key}" aria-label="按${what}筛选"><option value="">全部${what}</option>${[...groups].map(([g,items])=>`<optgroup label="${esc(g)}">${items.map(id=>`<option value="${esc(id)}" ${chosen===id?'selected':''}>${t?esc(id+' '+by(id).name):esc(id)} · ${counts.get(id)}</option>`).join('')}</optgroup>`).join('')}</select></label>`
+ }).join('')}</div>`;
+}
+function guideMenu(r){
+  const items=r.body.split(/\n\s*\n/).filter(p=>p.startsWith('## ')).map(p=>p.slice(3));
+  return `<div class="toc"><div class="eyebrow"><i></i> 本篇目录</div>${items.map((s,i)=>`<button data-jump="${i}"><span>${format(i+1)}</span>${esc(s)}</button>`).join('')}<button data-jump="refs"><span>↗</span>资料与标准</button></div>`;
+}
+function steelView(){
+ const numbers=[['全球',69.4,30.3,.3],['中国 *',89.4,10.6,0],['加拿大',55.1,44.9,0]];
+ return `<figure class="shares"><figcaption><b>2025 年粗钢生产方式</b><span>占本地粗钢产量的比例</span></figcaption>
+ <div class="legend"><span>氧气转炉</span><span>电炉</span><span>其他</span></div>
+ ${numbers.map(([a,b,c,d])=>`<div class="shareRow"><b>${a}</b><div role="img" aria-label="${a} 转炉 ${b}%，电炉 ${c}%，其他 ${d}%"><span style="width:${b}%">${b}%</span><span style="width:${c}%">${c}%</span><span style="width:${d}%"></span></div></div>`).join('')}
+ <p>* 中国工艺比例是估算。全球另有 0.3% 其他工艺。<a href="#WS26">核对原表 ↗</a></p></figure>`
+}
+function mapLinks(r){
+ if(!'mpq'.includes(r.type))return '';
+ const links=[['r','按此项筛产品'],['d','查相关缺陷']].filter(([k])=>(reverse.get(r.id)||[]).some(x=>x.type===k)&&facetSpecs[k].some(s=>s[1]===r.type));
+ return links.map(([k,label])=>navLink(link(k,{['in'+r.type]:r.id}).slice(1),label)).join('')
+}
+document.addEventListener('change',e=>{
+ const control=e.target.closest('[data-facet]');
+ if(!control)return;
+ const [k,p]=loc(), field=control.dataset.facet;
+ if(control.value)p.set(field,control.value);else p.delete(field);
+ p.delete('page');go(link(k,Object.fromEntries(p)));
+
+});
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-jump]');
+ if(!b)return;
+ const a=b.dataset.jump==='refs'?$('.reading .refs h2'):$$('.prose h2')[Number(b.dataset.jump)];
+ if(a){a.tabIndex=-1;a.focus({preventScroll:true});a.scrollIntoView({block:'start'})}
+});
+
 function catalog(k,params){
   let q=params.get('q')||'', group=params.get('group')||'', type=params.get('type')||'';
   const mix=['all','saved'].includes(k);
-  const pool=find(q,k==='all'?all:k==='saved'?saved.map(by).filter(Boolean):T[k]);
+  const before=find(q,k==='all'?all:k==='saved'?saved.map(by).filter(Boolean):T[k]);
+  const facets=getFacets(k,params),pool=filterFacets(k,facets,before);
   let filt=mix?type:group, key=mix?'type':'group';
   const counts=new Map();
   if(mix)for(const t of types)if(T[t].length)counts.set(t,0);
@@ -187,10 +260,10 @@ function catalog(k,params){
   const filtered=pool.filter(r=>!filt||r[key]===filt);
   const per=24, max=Math.max(1,Math.ceil(filtered.length/per)), page=Math.min(max,Math.max(1,parseInt(params.get('page'))||1));
   const side=[['',pool.length],...[...counts].filter(([x,n])=>n||x===filt)];
-  const options=side.map(([v,n])=>`<a class="${v===filt?'here':''}" href="${link(k,{q,[key]:v})}"><span>${!v?'全部':esc(mix?labels[v]:v)}</span><b>${n}</b></a>`).join('');
+  const options=side.map(([v,n])=>`<a class="${v===filt?'here':''}" href="${link(k,{q,[key]:v,...facets})}"><span>${!v?'全部':esc(mix?labels[v]:v)}</span><b>${n}</b></a>`).join('');
   const results=filtered.slice((page-1)*per,page*per).map(r=>line(r,mix)).join('');
   const alt={q:'d',d:'q',s:'b',b:'s',m:'n',n:'m'}[k];
-  const href=n=>link(k,{q,[key]:filt,page:n});
+  const href=n=>link(k,{q,[key]:filt,page:n,...facets});
   const pages=Array.from({length:max},(_,i)=>i+1).filter(i=>i===1||i===max||Math.abs(i-page)<3);
   const pagination=max>1?`<nav class="pagination" aria-label="分页">${page>1?`<a aria-label="上一页" href="${href(page-1)}">${icon('prev',16)}</a>`:''}
   ${pages.map((n,i)=>(i&&pages[i-1]<n-1?'<span>…</span>':'')+`<a href="${href(n)}" ${n===page?'aria-current="page"':''}>${n}</a>`).join('')}
@@ -198,8 +271,8 @@ function catalog(k,params){
   return `<div class="wrap page"><div class="kheader">${pagehead(k,groupNames[k],hints[k]||'搜索中文名称、牌号、编号或英文术语，空格分隔多个条件。结果也包含直接关联的材料和工序。')}
      ${alt&&T[alt]?.length?navLink(alt):''}</div>
      <div class="catalog"><aside><div class="sidecap">${mix?'资料类型':'按分类浏览'}</div><div class="groupLinks">${options}</div></aside>
-     <div class="listing">${searchBar(q,true)}
-      <div class="reshead"><b>${filtered.length} 条结果</b>${q||filt?`<a href="#${k}">重置筛选 ×</a>`:''}${q&&!mix?`<a href="${link('all',{q})}">全库检索</a>`:''}
+     <div class="listing">${searchBar(q,true)}${facetControl(k,facets,before.filter(x=>!filt||x.group===filt))}
+      <div class="reshead"><b>${filtered.length} 条结果</b>${q||filt||Object.keys(facets).length?`<a href="#${k}">重置筛选 ×</a>`:''}${q&&!mix?`<a href="${link('all',{q})}">全库检索</a>`:''}
       <span class="spacer"></span><a href="#compare">对比 <span class="compCount"></span></a></div>
       ${results||((k==='saved'&&!saved.length)?empty('这里还没有收藏','浏览时点书签图标即可留存常用条目。','r','浏览产品路线'):empty('未找到匹配条目','可试用更短的牌号、去掉状态后缀或清除分类。',k,'清除筛选'))}${pagination}
      </div></div></div>`;
@@ -261,7 +334,7 @@ function detail(r){
  const notes={m:'牌号列举用于查找。化学、产品形态、交货状态与适用标准全部核准后才能决定代用。',
   r:'候选材料可能对应不同支路。这里仅给代表性主线，具体验收与施工按受控图样、工艺和合同执行。',
   s:'这是适用范围的查找入口。版次、修订件、管辖地与项目采标记录优先核对。',
-  b:'外部站点可能需要订阅或机构权限。根据标题、发布机构和编号可在原始目录继续检索。',
+  b:'外部站点可能有地区、网络、订阅或机构权限限制。根据标题、发布机构和编号可在原始目录继续检索。',
   p:'此处是工艺选择与验证线索。设备参数和安全措施须按材料、设备和现场条件评定。',
   q:'方法标准与验收标准须配套。确定取样、仪器、覆盖范围及判定规则后再放行。',
   n:'将数值与材料状态及原始来源一起使用。不可跨牌号、厚度区间或产品形态外推。',
@@ -273,7 +346,7 @@ function detail(r){
    <div class="detailhead"><div><div class="eyebrow"><i></i> ${r.id}　 /　${typeEnglish[r.type].toUpperCase()}</div>
      <h1>${title(r)}</h1>${r.en?`<p>${esc(r.en)}</p>`:''}</div>${actions(r,true)}</div>
    <div class="reading">
-    <article>${r.type==='g'?`<div class="prose"><p class="deck">${esc(r.intro)}</p>${article(r.body)}</div>`:
+    <article>${r.type==='g'?`<div class="prose"><p class="deck">${esc(r.intro)}</p>${r.id==="H01"?steelView():""}${article(r.body)}</div>`:
     `${r.url?external(r.url,'打开原始资料','bright'):''}${r.value?`<div class="value">${esc(r.value)} <small>${esc(r.unit)}</small></div>`:''}
      ${keys.map(k=>k==='path'?flow(r):`<section class="field ${['risk','caution','blind'].includes(k)?'warn':''}">
        <h2>${fields[k]}</h2><div>${valBlock(r,k)}</div></section>`).join('')}
@@ -283,8 +356,8 @@ function detail(r){
     </article>
     <aside>${assetIds[r.id]?`<div class="cutaway"><img width="360" height="270" alt="${esc(r.name)}示意" src="${pic(assetIds[r.id])}"></div>`:''}
     ${notes[r.type]?`<div class="caution">${icon('target',19)}<p>${notes[r.type]}</p></div>`:''}
-    ${connections(r)}
-    <div class="further">${navLink('tools','打开工程计算')}${navLink('b','查阅资料出处')}${navLink('compare')}</div></aside>
+    ${r.type==="g"?guideMenu(r):""}${connections(r)}
+    <div class="further">${mapLinks(r)}${navLink('tools','打开工程计算')}${navLink('b','查阅资料出处')}${navLink('compare')}</div></aside>
    </div></div>`;
 }
 function comparison(params){
@@ -292,7 +365,7 @@ function comparison(params){
  if(selected.length&&selected.every(x=>by(x).type===by(selected[0]).type)){compare=[...new Set(selected)].slice(0,3);persist()}
  let items=compare.map(by).filter(Boolean), k=items[0]?.type;
  const choices=[['M29,M30,M35','304、316L 与 2205'],['P132,P133,P135','激光、等离子与水射流'],['P236,P237,P239','整件热镀、连续热镀与电镀'],['R018,R029','热轧与组焊 H 型钢'],['Q32,Q33,Q34','渗透、磁粉与超声']];
- let content=items.length?`<div class="compareHead"><a href="#${k}">选择更多${labels[k]} ${icon('plus',15)}</a><button data-do="share">${icon('copy',16)} 复制对比链接</button><button data-do="clear">清空</button></div>
+ let content=items.length?`<div class="compareHead"><a href="#${k}">${({m:'再选材料',r:'再选产品',n:'再选数值',s:'再选标准',p:'再选工艺',q:'再选检验',d:'再选缺陷'})[k]} ${icon('plus',15)}</a><button data-do="share">${icon('copy',16)} 复制对比链接</button><button data-do="clear">清空</button></div>
    ${items.length===1?'<p class="muted">已选一项。请在同一个栏目中再点一个对比按钮。</p>':''}
    <div class="scroll"><table class="cmp"><thead><tr><th>比较项</th>${items.map(r=>`<th><button data-remove="${r.id}" aria-label="移除 ${esc(short(r))}">${icon('close',17)}</button><a href="#${r.id}">${sym(r.id)}<br>${title(r)}</a></th>`).join('')}</tr></thead>
    <tbody>${(k==='n'?['value',...showFields[k]]:showFields[k]).map(f=>`<tr><th>${fields[f]||'数据'}</th>${items.map(r=>`<td>${f==='value'?esc(r.value+' '+r.unit):valBlock(r,f)}</td>`).join('')}</tr>`).join('')}
@@ -389,7 +462,7 @@ document.addEventListener('submit',e=>{
  let q=e.target.elements.q.value.trim(), local=e.target.dataset.filter==='true';
  const [k,p]=loc(),type=local?k:'all';
  if(q&&by(q.toUpperCase())&&!local)go('#'+q.toUpperCase());
- else go(link(type,{q,type:local?p.get('type'):'',group:local?p.get('group'):''}));
+ else go(link(type,{q,type:local?p.get('type'):'',group:local?p.get('group'):'',...(local?getFacets(k,p):{})}));
 });
 document.addEventListener('input',e=>{
  if(!e.target.closest('#searchBox')||!e.target.matches('input'))return;

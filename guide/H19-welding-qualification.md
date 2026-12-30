@@ -43,3 +43,38 @@
 若在坐标 385 mm 出现指向坡口侧壁的反射，先核对声程、几何回波和校准，再由合格人员按批准程序从其他方向复核。对超标指示记录深度、长度、位置和处置依据。端部未覆盖段另行安排经认可的补充检测，不能把已扫部位未发现超标指示写成整条焊缝合格。[[WF]]
 
 返修记录应保留原指示、清除范围、清除后确认、返修工艺和复检报告。对有氢致延迟开裂风险的接头，最终检验时间按适用规范和工艺确定。加拿大钢结构项目还应分别核实制造企业的认证范围和施工检验要求，铝结构另查相应体系。[[HCR]] [[W471]] [[W59]] [[W472]] [[W592]] [[CERT]]
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [M02 · 低合金高强结构钢](https://felixjiashengfu.github.io/metal-industry-atlas/#M02)
+- [R029 · 焊接 H 型钢与变截面梁](https://felixjiashengfu.github.io/metal-industry-atlas/#R029)
+- [P167 · 焊接工艺评定与组对](https://felixjiashengfu.github.io/metal-industry-atlas/#P167)
+- [WPS · Welder and weld procedure approval](https://www.twi-global.com/technical-knowledge/faqs/faq-what-are-the-differences-between-welder-approval-and-weld-procedure-approval)
+- [I15614 · 焊接工艺试验 第1部分](https://www.iso.org/standard/51792.html)
+- [I9606 · 钢熔焊焊工资格考试](https://www.iso.org/standard/54936.html)
+- [P170 · 钨极惰性气体保护焊](https://felixjiashengfu.github.io/metal-industry-atlas/#P170)
+- [P169 · 熔化极气体保护焊](https://felixjiashengfu.github.io/metal-industry-atlas/#P169)
+- [I3834 · 金属熔焊完整质量要求](https://www.iso.org/standard/81651.html)
+- [Q19 · 夏比摆锤冲击](https://felixjiashengfu.github.io/metal-industry-atlas/#Q19)
+- [P211 · 去应力与焊后热处理](https://felixjiashengfu.github.io/metal-industry-atlas/#P211)
+- [Q17 · 室温拉伸](https://felixjiashengfu.github.io/metal-industry-atlas/#Q17)
+- [Q18 · 弯曲、压扁、扩口与反弯](https://felixjiashengfu.github.io/metal-industry-atlas/#Q18)
+- [I9015 · 电弧焊接头硬度试验](https://www.iso.org/standard/32821.html)
+- [I17635 · 金属材料焊缝无损检测通则](https://www.iso.org/standard/85705.html)
+- [I5817 · 熔焊接头缺欠质量等级](https://www.iso.org/standard/80209.html)
+- [I17637 · 熔焊接头目视检测](https://www.iso.org/standard/67259.html)
+- [I17640 · 焊缝超声检测技术、等级和评定](https://www.iso.org/standard/75737.html)
+- [I17636 · 金属焊缝数字射线检测](https://www.iso.org/standard/78320.html)
+- [I9712 · 无损检测人员资格鉴定与认证](https://www.iso.org/standard/75614.html)
+- [Q34 · 常规超声探伤与测厚](https://felixjiashengfu.github.io/metal-industry-atlas/#Q34)
+- [Q35 · 相控阵超声与衍射时差法](https://felixjiashengfu.github.io/metal-industry-atlas/#Q35)
+- [UT · Ultrasonic testing · PAUT, TOFD](https://www.asnt.org/what-is-nondestructive-testing/methods/ultrasonic-testing)
+- [WF · Lack of sidewall and inter-run fusion](https://www.twi-global.com/technical-knowledge/job-knowledge/weld-defects-imperfections-in-welds-lack-of-sidewall-and-inter-run-fusion-041)
+- [HCR · Hydrogen cracks in steels · Identification](https://www.twi-global.com/technical-knowledge/job-knowledge/defects-hydrogen-cracks-in-steels-identification-045?vAction=swpTextOnly)
+- [W471 · 钢熔焊企业认证](https://www.cwbgroup.org/services/certification/company-certification/csa-w471-fusion-welding-of-steel)
+- [W59 · 钢结构焊接施工](https://webstore.ansi.org/standards/csa/CSAW592024)
+- [W472 · 铝熔焊企业认证](https://www.cwbgroup.org/services/certification/company-certification/csa-w472-fusion-welding-of-aluminum)
+- [W592 · 铝结构焊接施工](https://webstore.ansi.org/standards/csa/csaw592024-2524362)
+- [CERT · Validating certification](https://www.cwbgroup.org/services/public-safety/validating-certification)

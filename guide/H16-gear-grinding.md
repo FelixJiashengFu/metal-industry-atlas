@@ -39,3 +39,32 @@
 处理批量异常时，按齿号和齿宽位置对齐磨前余量图、功率峰值及烧伤指示。经验证的表面浸蚀或巴克豪森噪声检测可用于筛查，后者须用匹配材质、组织和几何的对照件建立判读依据。对疑点和正常区成对取样，复核微硬度、金相和残余应力，另用磁粉检查适用的表面裂纹。[[Q12]] [[Q14]] [[Q33]]
 
 返磨前重新核算剩余齿厚、层深和修形余量。最终记录左右齿面的齿廓、螺旋线、齿距偏差、烧伤检查与最薄层位置。几何偏差等级只能回答齿面制造精度，噪声和寿命还需要相应的啮合、载荷谱与耐久验证。[[Q52]] [[I1328]] [[Q25]]
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [R001 · 渗碳磨齿斜齿轮](https://felixjiashengfu.github.io/metal-industry-atlas/#R001)
+- [P138 · 外圆、端面与内孔车削](https://felixjiashengfu.github.io/metal-industry-atlas/#P138)
+- [P148 · 滚齿](https://felixjiashengfu.github.io/metal-industry-atlas/#P148)
+- [Q04 · 圆度、圆柱度与跳动](https://felixjiashengfu.github.io/metal-industry-atlas/#Q04)
+- [P149 · 插齿与强力刮齿](https://felixjiashengfu.github.io/metal-industry-atlas/#P149)
+- [P152 · 成形磨齿与展成磨齿](https://felixjiashengfu.github.io/metal-industry-atlas/#P152)
+- [GEAR · Grinding Guidelines for Superior Surfaces](https://gearsolutions.com/features/grinding-guidelines-for-superior-surfaces/)
+- [CUT · Formulas and definitions for turning · Metric](https://cdn.sandvik.coromant.com/files/sitecollectiondocuments/services/metal-cutting-e-learning/formulas-and-definitions/formulas-and-deinitions-for-turning-metric-enu.pdf)
+- [MACH · ASM Handbook 16 · Machining](https://dl.asminternational.org/handbooks/edited-volume/33/Machining)
+- [Q06 · 表面粗糙度与纹理](https://felixjiashengfu.github.io/metal-industry-atlas/#Q06)
+- [I21920 · 轮廓法表面结构参数](https://www.iso.org/standard/72226.html)
+- [M08 · 渗碳齿轮钢](https://felixjiashengfu.github.io/metal-industry-atlas/#M08)
+- [P218 · 气体渗碳、低压渗碳与淬火](https://felixjiashengfu.github.io/metal-industry-atlas/#P218)
+- [Q23 · 硬化层、化合物层与脱碳](https://felixjiashengfu.github.io/metal-industry-atlas/#Q23)
+- [I18203 · 钢表面硬化层厚度](https://www.iso.org/standard/89021.html)
+- [I6507 · 维氏硬度](https://www.iso.org/standard/83898.html)
+- [Q22 · 维氏与显微硬度](https://felixjiashengfu.github.io/metal-industry-atlas/#Q22)
+- [BURN · Towards Understanding Subsurface Characteristics in Burn Process of Gear Profile Grinding](https://www.mdpi.com/1996-1944/16/6/2493)
+- [Q12 · 金相与晶粒度](https://felixjiashengfu.github.io/metal-industry-atlas/#Q12)
+- [Q14 · X 射线衍射与残余应力](https://felixjiashengfu.github.io/metal-industry-atlas/#Q14)
+- [Q33 · 磁粉检测](https://felixjiashengfu.github.io/metal-industry-atlas/#Q33)
+- [Q52 · 齿轮几何与啮合](https://felixjiashengfu.github.io/metal-industry-atlas/#Q52)
+- [I1328 · 圆柱齿轮齿面偏差分类](https://www.iso.org/standard/45309.html)
+- [Q25 · 疲劳与裂纹扩展](https://felixjiashengfu.github.io/metal-industry-atlas/#Q25)

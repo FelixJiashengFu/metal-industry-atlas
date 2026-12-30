@@ -39,3 +39,40 @@
 Hydro 依据 EN 755-2:2016 列出的 EN AW-6063 挤压型材样本中，壁厚不超过 10 mm 时，T5 的规定塑性延伸强度 Rp0.2 下限为 130 MPa，T6 为 170 MPa。壁厚大于 10 mm 且不超过 25 mm 时，T6 的对应值为 160 MPa。同一截面跨多个壁厚档时还须读取样本脚注。表中典型硬度不能替代拉伸验收值。[[AL6]] [[N051]] [[N055]] [[N057]]
 
 若时效后硬度偏低，先对照挤压出口、淬冷、等待时间与时效炉装载，再按厚薄壁分区取样。淬冷阶段已析出粗大颗粒、时效不足和过时效都可能出现低硬度，追加时效的结果却不相同。可用硬度和电导率做同合金同状态的对照筛查，最终按实际产品标准核验拉伸、尺寸和外观。[[M53]] [[Q48]] [[Q17]] [[G6892]]
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [G3077 · 合金结构钢](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=78606D953D9BCAE203395F3FDF2991C6)
+- [Q01 · 材证、标识与批次核对](https://felixjiashengfu.github.io/metal-industry-atlas/#Q01)
+- [HT · ASM Handbook 4A · Steel Heat Treating Fundamentals and Processes](https://dl.asminternational.org/handbooks/edited-volume/18/Steel-Heat-Treating-Fundamentals-and-Processes)
+- [P223 · 感应淬火](https://felixjiashengfu.github.io/metal-industry-atlas/#P223)
+- [CASE · Case hardening with subsequent hardening](https://www.bodycote.com/what-we-do/precision-heat-treatment/case-hardening-atmosphere-vacuum/)
+- [NIT · Case hardening without subsequent hardening](https://www.bodycote.com/what-we-do/precision-heat-treatment/case-hardening-without-subsequent-%20hardening-operation/)
+- [I18203 · 钢表面硬化层厚度](https://www.iso.org/standard/89021.html)
+- [P206 · 淬火](https://felixjiashengfu.github.io/metal-industry-atlas/#P206)
+- [P207 · 回火与调质](https://felixjiashengfu.github.io/metal-industry-atlas/#P207)
+- [P216 · 真空热处理与气淬](https://felixjiashengfu.github.io/metal-industry-atlas/#P216)
+- [HTF · Carbon steel heat treating problems](https://dl.asminternational.org/failure-analysis/edited-volume/85/chapter-abstract/1871632/Carbon-Steel-Heat-Treating-Problems)
+- [R002 · 阶梯轴与传动轴](https://felixjiashengfu.github.io/metal-industry-atlas/#R002)
+- [G2975 · 钢及钢产品 力学性能试验取样位置及试样制备](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2687DA56E2AC937347FC99A8AA067CBA)
+- [G229 · 金属材料 夏比摆锤冲击试验方法](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4543A15DFB5A36C29DE387EEB62BFB8F)
+- [Q12 · 金相与晶粒度](https://felixjiashengfu.github.io/metal-industry-atlas/#Q12)
+- [Q22 · 维氏与显微硬度](https://felixjiashengfu.github.io/metal-industry-atlas/#Q22)
+- [I643 · 钢的显微表观晶粒度](https://www.iso.org/standard/82221.html)
+- [Q13 · 夹杂物与洁净度评级](https://felixjiashengfu.github.io/metal-industry-atlas/#Q13)
+- [Q19 · 夏比摆锤冲击](https://felixjiashengfu.github.io/metal-industry-atlas/#Q19)
+- [Q33 · 磁粉检测](https://felixjiashengfu.github.io/metal-industry-atlas/#Q33)
+- [P295 · 批次隔离、返工与偏差放行](https://felixjiashengfu.github.io/metal-industry-atlas/#P295)
+- [P213 · 有色金属固溶处理与淬冷](https://felixjiashengfu.github.io/metal-industry-atlas/#P213)
+- [P214 · 自然、人工与过时效](https://felixjiashengfu.github.io/metal-industry-atlas/#P214)
+- [HTN · ASM Handbook 4E · Heat Treating of Nonferrous Alloys](https://dl.asminternational.org/handbooks/edited-volume/10/Heat-Treating-of-Nonferrous-Alloys)
+- [AL6 · EN AW-6063 · Extruded products](https://www.hydro.com/globalassets/08-about-hydro/hydro-worldwide/germany/extrusion-germany/alloy-data-sheets/hydro-en-aw-6063.pdf)
+- [N051 · EN AW-6063 T5 · Rp0.2 下限](https://felixjiashengfu.github.io/metal-industry-atlas/#N051)
+- [N055 · EN AW-6063 T6 · Rp0.2 下限](https://felixjiashengfu.github.io/metal-industry-atlas/#N055)
+- [N057 · EN AW-6063 T6 · Rp0.2 下限](https://felixjiashengfu.github.io/metal-industry-atlas/#N057)
+- [M53 · 装饰及薄壁挤压铝](https://felixjiashengfu.github.io/metal-industry-atlas/#M53)
+- [Q48 · 电导率、电阻率与接触电阻](https://felixjiashengfu.github.io/metal-industry-atlas/#Q48)
+- [Q17 · 室温拉伸](https://felixjiashengfu.github.io/metal-industry-atlas/#Q17)
+- [G6892 · 一般工业用铝及铝合金挤压型材](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=58108BA2613BD94536712DC11197ECD8)

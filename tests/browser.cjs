@@ -46,6 +46,31 @@ const url=target.startsWith('https://')?target:pathToFileURL(path.resolve(target
   assert.match(await p.locator('.answer').innerText(),/两倍壁厚/);
   await p.fill('[name=t]','');assert.match(await p.locator('.answer').innerText(),/检查/);
   await p.fill('[name=t]','-1');assert.match(await p.locator('.answer').innerText(),/检查/);
+  await go('r');await p.waitForSelector('[data-facet=inm]');
+  await p.selectOption('[data-facet=inm]','M08');
+  await p.waitForFunction(()=>location.hash.includes('inm=M08')&&document.querySelector('.reshead').textContent.includes('重置'));
+  await p.selectOption('[data-facet=inp]','P218');
+  await p.waitForFunction(()=>document.querySelector('[data-facet=inp]').value==='P218'&&location.hash.includes('inp=P218'));
+  await p.selectOption('[data-facet=inq]','Q23');
+  await p.waitForFunction(()=>location.hash.includes('inq=Q23')&&document.querySelectorAll('a.mainline').length===3);
+  assert.deepEqual(await p.locator('.mainline').evaluateAll(list=>list.map(a=>a.hash)),['#R001','#R008','#R187']);
+  await go('d?inp=P236');await p.waitForSelector('.mainline[href="#D48"]');
+  assert((await p.locator('.mainline').count())<10);
+  await go('s?inregion='+encodeURIComponent('加拿大'));await p.waitForSelector('.mainline[href="#CSAG164"]');
+  await go('H01');await p.waitForSelector('.toc');
+  await p.locator('.toc button').nth(1).click();
+  assert.match(await p.evaluate(()=>document.activeElement.textContent),/完整年度/);
+  await p.locator('.shares a').click();await p.waitForSelector('.detailhead h1:text("World Steel")');
+  await go('H13');await p.waitForSelector('.prose');
+  await p.locator('.prose a[href="#HPDC"]').first().click();await p.waitForSelector('.detailhead h1:text("Detection of Porosity")');
+  await go('R001');await p.waitForSelector('.flow');
+  assert((await p.locator('.relist a[href="#D29"]').count())===1);
+  await go('n?inm=M53');await p.waitForSelector('.mainline');
+  assert((await p.locator('.mainline').count())>=8);
+  await go('b');await p.waitForSelector('.pagination');
+  await p.locator('.pagination [aria-label="下一页"]').click();
+  await p.waitForSelector('.pagination a[aria-current="page"]:text-is("2")');
+  await go('tools?tool=mass');await p.waitForSelector('#calc');
   const calc=await p.evaluate(()=>{
     const outputs={};
     for(const [k,t] of Object.entries(mathTools)){
@@ -69,6 +94,7 @@ const url=target.startsWith('https://')?target:pathToFileURL(path.resolve(target
    const bad=[],count={};
    for(const r of all){
      const html=detail(r).replace(/data:image\/webp;base64,[^"]+/g,'model');
+     if(r.type==='g'&&/\[\[\w+\]\]/.test(html))bad.push(r.id+' guide markup');
      if(html.includes('undefined')||html.includes('NaN')||!html.includes(r.id))bad.push(r.id);
      count[r.type]=(count[r.type]||0)+1;
    }

@@ -41,3 +41,23 @@
 估算用电时，先区分电力与综合能耗。世界钢协原料页对废钢电弧炉路线给出的平均电力投入是每吨粗钢 2.3 GJ。按 1 MWh = 3.6 GJ 换算，约为 0.639 MWh，即 639 千瓦时。这个路线示例不能替代某厂电表数据，也不能和协会 2024 年全行业每吨粗钢 20.95 GJ 的能源强度直接相减。[[RAW]] [[WS26]]
 
 加拿大成品表观用量 12.6 Mt 与本国粗钢 11.5 Mt 的差值不能代表净进口量。应按相同加工阶段核对成品交货和进出口，再根据研究目的调整库存。评估一个实际订单还要把总量缩小到所需钢种、板宽、厚度、交货状态及已获客户认可的产线。[[WS]] [[Q01]]
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [U06 · November 2026 crude steel production](https://worldsteel.org/media/press-releases/2026/november-2026-crude-steel-production/)
+- [U07 · 2026 年 11 月份规模以上工业增加值增长 4.6%](https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html)
+- [WS26 · World Steel in Figures 2026](https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/)
+- [P025 · 钢水连续铸造](https://felixjiashengfu.github.io/metal-industry-atlas/#P025)
+- [RAW · Raw materials](https://worldsteel.org/about-steel/raw-materials/)
+- [P015 · 氧气转炉炼钢](https://felixjiashengfu.github.io/metal-industry-atlas/#P015)
+- [P016 · 电弧炉炼钢](https://felixjiashengfu.github.io/metal-industry-atlas/#P016)
+- [R154 · 直接还原铁与电炉钢方坯](https://felixjiashengfu.github.io/metal-industry-atlas/#R154)
+- [R155 · 废钢电炉薄板卷](https://felixjiashengfu.github.io/metal-industry-atlas/#R155)
+- [NBS · 2025 年国民经济和社会发展统计公报](https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html)
+- [R013 · 热轧卷与开平板](https://felixjiashengfu.github.io/metal-industry-atlas/#R013)
+- [R015 · 冷轧深冲板卷](https://felixjiashengfu.github.io/metal-industry-atlas/#R015)
+- [R016 · 热镀锌卷、镀铝锌类及彩涂板](https://felixjiashengfu.github.io/metal-industry-atlas/#R016)
+- [WS · The steelmaking process](https://worldsteel.org/about-steel/steelmaking-process/)
+- [Q01 · 材证、标识与批次核对](https://felixjiashengfu.github.io/metal-industry-atlas/#Q01)

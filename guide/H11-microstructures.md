@@ -38,3 +38,35 @@
 假设车架纵梁换用相同抗拉强度级别的新卷，裂纹只沿冲孔出口侧扩展。保留旧卷与新卷，分别用现行冲孔和精加工孔做交叉对照，固定取样方向、孔径和翻边几何。若两批精加工孔表现接近而新卷冲孔明显变差，优先查刃口、间隙、剪切硬化区和毛刺方向。若两种孔都变差，再查硬相连通性、带状偏析和夹杂。[[R090]] [[P121]] [[Q28]]
 
 双相钢利用软基体与硬岛共同承载，含亚稳残余奥氏体的钢还可在变形中逐步形成马氏体，维持加工硬化。两者的均匀伸长、弯曲极限和切边扩张能力应分别评价。放行时保留量产边缘条件下的成形结果，并按约定位置和方向报告拉伸及必要的冲击试验。[[AH]] [[M25]] [[G2975]] [[G229]]
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [MET · ASM Handbook 9 · Metallography and Microstructures](https://dl.asminternational.org/handbooks/edited-volume/38/Metallography-and-Microstructures)
+- [Q12 · 金相与晶粒度](https://felixjiashengfu.github.io/metal-industry-atlas/#Q12)
+- [Q15 · 扫描电镜与微区能谱](https://felixjiashengfu.github.io/metal-industry-atlas/#Q15)
+- [FE · ASM Handbook 1 · Properties and Selection: Irons, Steels, and High-Performance Alloys](https://dl.asminternational.org/handbooks/edited-volume/16/Properties-and-Selection-Irons-Steels-and-High)
+- [M24 · 双相钢](https://felixjiashengfu.github.io/metal-industry-atlas/#M24)
+- [EDGE · AHSS Edge Stretching Limits](https://ahssinsights.org/news/ahss-edge-stretching-limits/)
+- [HT · ASM Handbook 4A · Steel Heat Treating Fundamentals and Processes](https://dl.asminternational.org/handbooks/edited-volume/18/Steel-Heat-Treating-Fundamentals-and-Processes)
+- [Q16 · 相变与热分析](https://felixjiashengfu.github.io/metal-industry-atlas/#Q16)
+- [P206 · 淬火](https://felixjiashengfu.github.io/metal-industry-atlas/#P206)
+- [P207 · 回火与调质](https://felixjiashengfu.github.io/metal-industry-atlas/#P207)
+- [M06 · 中碳机械用钢](https://felixjiashengfu.github.io/metal-industry-atlas/#M06)
+- [M07 · 合金调质钢](https://felixjiashengfu.github.io/metal-industry-atlas/#M07)
+- [M62 · 电解韧铜与无氧铜](https://felixjiashengfu.github.io/metal-industry-atlas/#M62)
+- [M71 · 铬锆铜](https://felixjiashengfu.github.io/metal-industry-atlas/#M71)
+- [M52 · 通用热处理铝合金](https://felixjiashengfu.github.io/metal-industry-atlas/#M52)
+- [Q48 · 电导率、电阻率与接触电阻](https://felixjiashengfu.github.io/metal-industry-atlas/#Q48)
+- [HTN · ASM Handbook 4E · Heat Treating of Nonferrous Alloys](https://dl.asminternational.org/handbooks/edited-volume/10/Heat-Treating-of-Nonferrous-Alloys)
+- [P068 · 热机械控制轧制与冷却](https://felixjiashengfu.github.io/metal-industry-atlas/#P068)
+- [I643 · 钢的显微表观晶粒度](https://www.iso.org/standard/82221.html)
+- [G228X1 · 金属材料 拉伸试验 第1部分:室温试验方法](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=199802936CD7F87F7E148344384BD6EE)
+- [R090 · 高强钢车架与纵梁](https://felixjiashengfu.github.io/metal-industry-atlas/#R090)
+- [P121 · 孔翻边与扩孔](https://felixjiashengfu.github.io/metal-industry-atlas/#P121)
+- [Q28 · 板料成形性与扩孔](https://felixjiashengfu.github.io/metal-industry-atlas/#Q28)
+- [AH · AHSS Guidelines · Defining Steels](https://ahssinsights.org/metallurgy/defining-steels/)
+- [M25 · 相变诱发塑性钢](https://felixjiashengfu.github.io/metal-industry-atlas/#M25)
+- [G2975 · 钢及钢产品 力学性能试验取样位置及试样制备](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2687DA56E2AC937347FC99A8AA067CBA)
+- [G229 · 金属材料 夏比摆锤冲击试验方法](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4543A15DFB5A36C29DE387EEB62BFB8F)

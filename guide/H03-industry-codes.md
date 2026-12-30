@@ -36,3 +36,24 @@
 假设订单为 100 张公称 6 × 1,500 × 6,000 毫米的普通钢板。取示例密度 7,850 千克每立方米，理论总重为 100 × 0.006 × 1.5 × 6 × 7,850 = 42,390 千克。若扣除包装后实重 41,900 千克，比理论值低约 1.16%。这项差异只能触发核对，不能单凭总重判定厚度超差。[[STDN]] [[Q02]]
 
 对账时分别列出约定结算方式、实际张数、地磅毛重与皮重、逐批尺寸、炉卷号和未放行重量。若其中 900 千克待复验，且其余均合格，则可投产量只有 41,000 千克。若再切割成 36,900 千克合格毛坯，这段成材率为 90%。跨环节比较时，分母都要限定在同一批实际投入。[[Q01]] [[G1591]]
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [U01 · 国民经济行业分类与注释 · 2017 年版按第 1 号修改单修订](https://www.stats.gov.cn/sj/tjbz/gmjjhyfl/)
+- [U02 · North American Industry Classification System · United States 2022](https://www.census.gov/naics/reference_files_tools/2022_NAICS_Manual.pdf)
+- [U03 · NAICS Canada 2022 Version 1.0 · 3315 Foundries](https://www23.statcan.gc.ca/imdb/p3VD.pl?CLV=3&CPV=3315&CST=27012022&CVD=1369949&Function=getVD&MLV=5&TVD=1369825)
+- [R018 · 热轧 H 型钢与槽角钢](https://felixjiashengfu.github.io/metal-industry-atlas/#R018)
+- [R022 · 低压流体焊接钢管](https://felixjiashengfu.github.io/metal-industry-atlas/#R022)
+- [R029 · 焊接 H 型钢与变截面梁](https://felixjiashengfu.github.io/metal-industry-atlas/#R029)
+- [FAB · Fabrication](https://steelconstruction.info/topics/fabrication/)
+- [U04 · Customs Tariff T2026 · Chapter 72 Iron and steel](https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/00/ch72-eng.html)
+- [R013 · 热轧卷与开平板](https://felixjiashengfu.github.io/metal-industry-atlas/#R013)
+- [R015 · 冷轧深冲板卷](https://felixjiashengfu.github.io/metal-industry-atlas/#R015)
+- [R016 · 热镀锌卷、镀铝锌类及彩涂板](https://felixjiashengfu.github.io/metal-industry-atlas/#R016)
+- [R017 · 不锈钢冷轧板与拉丝板](https://felixjiashengfu.github.io/metal-industry-atlas/#R017)
+- [STDN · Structural steel sections and plates · EPD](https://steelconstruction.info/upload/Wiki-Files/6/64/Bauforumstahl_EPD_2018.pdf)
+- [Q02 · 常规尺寸与壁厚](https://felixjiashengfu.github.io/metal-industry-atlas/#Q02)
+- [Q01 · 材证、标识与批次核对](https://felixjiashengfu.github.io/metal-industry-atlas/#Q01)
+- [G1591 · 低合金高强度结构钢](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D03B384873BCBA464E179A11EE14A89E)

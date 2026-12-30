@@ -45,3 +45,27 @@
 用内夹角记录同批试片。加载到 87.0° 后卸载为 90.6°，另一片加载到 86.0° 后卸载为 89.4°。若目标自由内夹角为 90.0°，在两点间线性插值得下一次加载内夹角约为 86.5°。这只是试弯目标，机床行程还取决于模口、冲头、挠度及控制器角度定义。[[SPR]] [[P115]]
 
 确认角度后复测两腿、弯曲线两端与中部角度、内半径及孔到折边距离。长边两端与中间偏差明显时先查挠度和模具对中。角度稳定而腿长偏移时再核对后挡料、基准和展开表。将材料批次、轧向、厚度、模具编号、实测角度及扣除量一起存档，换批时用同一测量基准复验。[[R044]] [[Q03]]
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [P118 · 拉深与再拉深](https://felixjiashengfu.github.io/metal-industry-atlas/#P118)
+- [P119 · 胀形与拉伸成形](https://felixjiashengfu.github.io/metal-industry-atlas/#P119)
+- [R108 · 不锈钢厨房水槽](https://felixjiashengfu.github.io/metal-industry-atlas/#R108)
+- [DRAW · Drawing](https://ahssinsights.org/forming/forming-modes/drawing/)
+- [M04 · 深冲与超深冲低碳板](https://felixjiashengfu.github.io/metal-industry-atlas/#M04)
+- [Q17 · 室温拉伸](https://felixjiashengfu.github.io/metal-industry-atlas/#Q17)
+- [SHEET · ASM Handbook 14B · Metalworking: Sheet Forming](https://dl.asminternational.org/handbooks/edited-volume/35/Metalworking-Sheet-Forming)
+- [P293 · 试产、首件与控制计划](https://felixjiashengfu.github.io/metal-industry-atlas/#P293)
+- [Q28 · 板料成形性与扩孔](https://felixjiashengfu.github.io/metal-industry-atlas/#Q28)
+- [EDGE · AHSS Edge Stretching Limits](https://ahssinsights.org/news/ahss-edge-stretching-limits/)
+- [P110 · 冲孔与落料](https://felixjiashengfu.github.io/metal-industry-atlas/#P110)
+- [P121 · 孔翻边与扩孔](https://felixjiashengfu.github.io/metal-industry-atlas/#P121)
+- [P114 · 空气折弯](https://felixjiashengfu.github.io/metal-industry-atlas/#P114)
+- [KF · K-Factor](https://help.solidworks.com/2025/english/SolidWorks/sldworks/c_K_Factor.htm?id=25.5.2)
+- [BEND · Press brake · Workpiece recommendations](https://www.ssab.com/en/support/how-to-process/how-to-bend/how-to-press-brake/how-to-set-up-the-work-piece/recommendations)
+- [SPR · Correcting Springback](https://ahssinsights.org/forming/springback/correcting-springback/)
+- [P115 · 压底、校正弯曲与压印](https://felixjiashengfu.github.io/metal-industry-atlas/#P115)
+- [R044 · 户外电气机柜与配电箱](https://felixjiashengfu.github.io/metal-industry-atlas/#R044)
+- [Q03 · 三坐标与三维光学扫描](https://felixjiashengfu.github.io/metal-industry-atlas/#Q03)

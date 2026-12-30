@@ -1,15 +1,15 @@
 """Compile UTF-8 TSV and original guides to a browser data file. Python 3.10+."""
 from pathlib import Path
-import argparse, base64, csv, json, re
+import argparse, base64, csv, io, json, re, zipfile
 from collections import Counter, defaultdict
 from urllib.parse import urlparse
-from html import escape
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / 'docs'
 REPO = 'https://github.com/FelixJiashengFu/metal-industry-atlas'
 SITE = 'https://felixjiashengfu.github.io/metal-industry-atlas/'
 ASOF = '2026-12-29'
+GENERATED = '<!-- ATLAS-AUTO-LINKS -->'
 LABELS = dict(r='产品路线',m='材料库',p='工艺库',q='检验方法',d='缺陷排查',n='材料数值',s='标准索引',b='参考来源',g='工程手册')
 SCHEMA = {
     'r':('routes-*', 'id group name en materials path choice control risk tests deliver refs'),
@@ -57,7 +57,7 @@ def load():
     entries['g']=[]
     for f in sorted((ROOT/'guide').glob('*.md')):
         if f.name=='README.md': continue
-        doc=f.read_text(encoding='utf-8').strip()
+        doc=f.read_text(encoding='utf-8').partition(GENERATED)[0].strip()
         title,desc,body=doc.split('\n\n',2)
         code,group,name,en=title.removeprefix('# ').split(' | ')
         entries['g'].append(dict(type='g',id=code,group=group,name=name,en=en,
@@ -89,6 +89,19 @@ def validate(entries):
             errors.append(f'{code} route too short')
         if r['type']=='g' and not r['refs']:
             errors.append(f'{code} guide lacks references')
+    for typ, width in [('r',3),('m',2),('p',3),('d',2),('q',2),('n',3),('g',2)]:
+        prefix='H' if typ=='g' else typ.upper()
+        expected={prefix+str(i).zfill(width) for i in range(1,len(entries[typ])+1)}
+        missing=expected-{r['id'] for r in entries[typ]}
+        if missing:errors.append(f'Check numbering: {sorted(missing)}')
+    for typ,field in [('p','path'),('m','materials'),('q','tests')]:
+        used={x for r in entries['r'] for x in r[field].split()}
+        missing={r['id'] for r in entries[typ]}-used
+        if missing: errors.append(f'Orphan {field} records: {sorted(missing)}')
+    for g in entries['g']:
+        for block in g['body'].split('\n\n'):
+            if block.startswith('|') and len({line.count('|') for line in block.splitlines()})!=1:
+                errors.append(g['id']+' unbalanced table')
     if errors: raise ValueError('\n'.join(errors))
     print(' | '.join(f"{k} {len(v)}" for k,v in entries.items()), f"| {len(rows)} records, {links} links")
     return index
@@ -145,13 +158,25 @@ def handbooks(entries, index):
                 lines+=[f"[在网页查看关联条目]({SITE}#{r['id']})",'','---','']
             content[folder/fn]='\n'.join(lines).rstrip()+'\n'
     content[folder/'README.md']='\n'.join(header)+'\n'
+    nav=['# 工程手册与产业专题','',f'[网页目录]({SITE}#g) · [数据分册](../handbook/README.md) · [采购与质量表单](../templates/README.md)','']
+    for r in entries['g']:
+        f=ROOT/'guide'/r['file']
+        plain=f.read_text(encoding='utf8').partition(GENERATED)[0].strip()
+        targets=[]
+        for id_ in r['refs'].split():
+            x=index[id_]
+            dest=x.get('url',SITE+'#'+id_)
+            targets.append(f"- [{id_} · {x['name']}]({dest})")
+        content[f]=plain+'\n\n'+GENERATED+'\n\n## 关联条目与出处\n\n'+'\n'.join(targets)+'\n'
+        nav.extend([f"### [{r['id']} · {r['name']}]({r['file']})",'',r['intro'],''])
+    content[ROOT/'guide'/'README.md']='\n'.join(nav).rstrip()+'\n'
     return content
 
 def compile_site(entries):
     data=dict(date=ASOF, labels=LABELS, fields=FIELDS, site=SITE, repo=REPO, tables=entries)
     return 'window.ATLAS='+json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')+';\n'
 
-def standalone(output):
+def standalone():
     page=(DOCS/'index.html').read_text(encoding='utf8')
     css=(DOCS/'site.css').read_text(encoding='utf8')
     page=page.replace('<link rel="stylesheet" href="site.css">','<style>'+css+'</style>')
@@ -162,9 +187,17 @@ def standalone(output):
         src=(DOCS/name).read_text(encoding='utf8').replace('</script','<\\/script')
         page=page.replace(f'<script defer src="{name}"></script>','')
         page=page.replace('</body>', '<script>'+src+'</script></body>')
-    output=Path(output)
-    output.parent.mkdir(parents=True,exist_ok=True)
-    output.write_text(page,encoding='utf8',newline='\n')
+    return page.encode('utf8')
+
+def zip_offline(page):
+    buf=io.BytesIO()
+    with zipfile.ZipFile(buf,mode='w') as z:
+        for name,data in [('Metal-Atlas.html',page)]+[
+            ('templates/'+p.name,p.read_bytes()) for p in sorted((ROOT/'templates').glob('*')) if p.is_file()]:
+            info=zipfile.ZipInfo(name,(2026,12,29,0,0,0))
+            info.create_system=3
+            z.writestr(info,data,compress_type=zipfile.ZIP_DEFLATED,compresslevel=9)
+    return buf.getvalue()
 
 def main():
     cli=argparse.ArgumentParser(description=__doc__)
@@ -181,5 +214,16 @@ def main():
         for p,t in artifacts.items():
             p.parent.mkdir(parents=True,exist_ok=True)
             p.write_text(t,encoding='utf8',newline='\n')
-    if args.offline: standalone(args.offline)
+    page=standalone()
+    offline_zip=DOCS/'Metal-Atlas-offline.zip'
+    expected=zip_offline(page)
+    if args.check:
+        with zipfile.ZipFile(offline_zip) as actual,zipfile.ZipFile(io.BytesIO(expected)) as desired:
+            if actual.namelist()!=desired.namelist() or any(actual.read(k)!=desired.read(k) for k in desired.namelist()):
+                raise SystemExit('Rebuild stale offline download')
+    else:
+        offline_zip.write_bytes(expected)
+    if args.offline:
+        args.offline.parent.mkdir(parents=True,exist_ok=True)
+        args.offline.write_bytes(page)
 if __name__=='__main__':main()

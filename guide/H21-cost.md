@@ -44,3 +44,21 @@
 - 将最初假设、报价日期、汇率、含税状态和运输边界与结果一起归档。用实际首批净耗、返工时数和终检报废更新下一批。[[P295]]
 
 网页的“工程计算”提供同一套线性交点、几何估重和备料模型。入口在页面顶部，填写固定费用时先分清本批应承担的部分。
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [P287 · 材料与制造联合选型](https://felixjiashengfu.github.io/metal-industry-atlas/#P287)
+- [P288 · 面向制造与装配设计](https://felixjiashengfu.github.io/metal-industry-atlas/#P288)
+- [ECON · Design for cost optimization](https://european-aluminium.eu/wp-content/uploads/2022/11/aam-design-4-design-for-cost-optimization.pdf)
+- [P290 · 排样、套裁与数控编程](https://felixjiashengfu.github.io/metal-industry-atlas/#P290)
+- [P297 · 工厂回料闭环](https://felixjiashengfu.github.io/metal-industry-atlas/#P297)
+- [P293 · 试产、首件与控制计划](https://felixjiashengfu.github.io/metal-industry-atlas/#P293)
+- [Q55 · 测量系统与过程能力](https://felixjiashengfu.github.io/metal-industry-atlas/#Q55)
+- [P132 · 激光切割](https://felixjiashengfu.github.io/metal-industry-atlas/#P132)
+- [P114 · 空气折弯](https://felixjiashengfu.github.io/metal-industry-atlas/#P114)
+- [P112 · 连续模与传递模冲压](https://felixjiashengfu.github.io/metal-industry-atlas/#P112)
+- [P110 · 冲孔与落料](https://felixjiashengfu.github.io/metal-industry-atlas/#P110)
+- [P294 · 统计过程控制与异常反应](https://felixjiashengfu.github.io/metal-industry-atlas/#P294)
+- [P295 · 批次隔离、返工与偏差放行](https://felixjiashengfu.github.io/metal-industry-atlas/#P295)

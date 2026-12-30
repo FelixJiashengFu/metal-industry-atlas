@@ -45,3 +45,32 @@
 | 直接张力指示器 | 安装方向、初始间隙及终拧后的规定量规检查 |
 
 仅凭一张断尾照片无法证明整组螺栓曾按要求贴紧。发现记录缺失时，先按节点编号、连接副批次、班组和工具划出受影响范围，由项目责任方按采用规范安排检查或更换。事后随意测一个启动力矩，无法还原安装时的轴力。最终交付应能从每个节点反查焊缝检测、孔群实测、隐蔽摩擦面、连接副证明、安装验证与偏差处置。[[RC]] [[Q01]] [[P295]]
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [R018 · 热轧 H 型钢与槽角钢](https://felixjiashengfu.github.io/metal-industry-atlas/#R018)
+- [R029 · 焊接 H 型钢与变截面梁](https://felixjiashengfu.github.io/metal-industry-atlas/#R029)
+- [FAB · Fabrication](https://steelconstruction.info/topics/fabrication/)
+- [CSAS16 · 钢结构设计与施工](https://webstore.ansi.org/standards/csa/CSAS162024)
+- [W59 · 钢结构焊接施工](https://webstore.ansi.org/standards/csa/CSAW592024)
+- [W471 · 钢熔焊企业认证](https://www.cwbgroup.org/services/certification/company-certification/csa-w471-fusion-welding-of-steel)
+- [AWS11 · 钢结构焊接规范](https://www.aws.org/standards-and-publications/codes-and-standards/d1-1/)
+- [RC · Specification for Structural Joints Using High-Strength Bolts · 2020](https://boltcouncil.org/files/2020RCSCSpecification.pdf)
+- [P172 · 埋弧焊](https://felixjiashengfu.github.io/metal-industry-atlas/#P172)
+- [DIST · Distortion control by fabrication techniques](https://www.twi-global.com/technical-knowledge/job-knowledge/distortion-control-prevention-by-fabrication-techniques-036)
+- [LAM · Lamellar tearing](https://www.twi-global.com/pdfs/files-public/bplamtear.pdf)
+- [Q34 · 常规超声探伤与测厚](https://felixjiashengfu.github.io/metal-industry-atlas/#Q34)
+- [Q03 · 三坐标与三维光学扫描](https://felixjiashengfu.github.io/metal-industry-atlas/#Q03)
+- [P075 · 辊式与拉伸矫直](https://felixjiashengfu.github.io/metal-industry-atlas/#P075)
+- [P190 · 螺栓预紧连接](https://felixjiashengfu.github.io/metal-industry-atlas/#P190)
+- [I16047 · 紧固件扭矩与夹紧力试验](https://www.iso.org/standard/27788.html)
+- [Q27 · 紧固件保证载荷与扭矩轴力](https://felixjiashengfu.github.io/metal-industry-atlas/#Q27)
+- [P228 · 喷砂、抛丸与扫砂](https://felixjiashengfu.github.io/metal-industry-atlas/#P228)
+- [P247 · 液体涂装](https://felixjiashengfu.github.io/metal-industry-atlas/#P247)
+- [Q43 · 镀层和干膜测厚](https://felixjiashengfu.github.io/metal-industry-atlas/#Q43)
+- [R103 · 结构用高强螺栓套件](https://felixjiashengfu.github.io/metal-industry-atlas/#R103)
+- [F3125 · 高强结构螺栓和组件](https://store.astm.org/f3125_f3125m-26.html)
+- [Q01 · 材证、标识与批次核对](https://felixjiashengfu.github.io/metal-industry-atlas/#Q01)
+- [P295 · 批次隔离、返工与偏差放行](https://felixjiashengfu.github.io/metal-industry-atlas/#P295)

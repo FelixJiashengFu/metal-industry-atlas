@@ -38,3 +38,42 @@
 3. 对各支路分别在规定介质和温度下测流量与压降。总流量合格可能只是其他支路分流增多。颗粒清洁度、支路畅通及外泄漏分开验收，并记录取样空白和回收效率。[[Q50]] [[Q54]] [[Q40]]
 
 粉末处理须先按材料和设备评估燃爆、吸入和缺氧风险，采用相容的专用系统及批准程序。更换粉末来源、设备、摆放方向、关键软件或后处理路线时，记录受影响的质量特性，并按评定范围决定补充验证项目。场所和过程具备资格后，仍须保存具体构建批次与成品检验的对应关系。[[DUST]] [[I52920]] [[I52900]]
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [PM · Introducing Powder Metallurgy](https://www.mpif.org/IntrotoPM.aspx)
+- [POW · ASM Handbook 7 · Powder Metallurgy](https://dl.asminternational.org/handbooks/edited-volume/22/Powder-Metallurgy)
+- [R010 · 自润滑烧结轴套](https://felixjiashengfu.github.io/metal-industry-atlas/#R010)
+- [R115 · 粉末冶金小齿轮](https://felixjiashengfu.github.io/metal-industry-atlas/#R115)
+- [P276 · 烧结后整形、浸油与熔渗](https://felixjiashengfu.github.io/metal-industry-atlas/#P276)
+- [P275 · 金属注射成形](https://felixjiashengfu.github.io/metal-industry-atlas/#P275)
+- [P283 · 金属黏结剂喷射](https://felixjiashengfu.github.io/metal-industry-atlas/#P283)
+- [MIM · Metal injection molding tutorial](https://www.mpif.org/Events/PowderMet2024/Program2024/EducationalOpportunities/MetalInjectionMoldingTutorial.aspx)
+- [R116 · 金属注射成形微型铰链](https://felixjiashengfu.github.io/metal-industry-atlas/#R116)
+- [R121 · 黏结剂喷射异形零件](https://felixjiashengfu.github.io/metal-industry-atlas/#R121)
+- [Q03 · 三坐标与三维光学扫描](https://felixjiashengfu.github.io/metal-industry-atlas/#Q03)
+- [I52907 · 金属粉末原料表征](https://www.iso.org/standard/73565.html)
+- [P269 · 粉末筛分、复用与配批](https://felixjiashengfu.github.io/metal-industry-atlas/#P269)
+- [Q51 · 粉体粒度、形貌与流动](https://felixjiashengfu.github.io/metal-industry-atlas/#Q51)
+- [P279 · 激光粉末床熔融](https://felixjiashengfu.github.io/metal-industry-atlas/#P279)
+- [LAS · FLaMI powder bed fusion testbed](https://www.nist.gov/publications/design-and-calibration-fundamentals-laser-matter-interaction-flami-powder-bed-fusion)
+- [AMQ · High-consequence additive manufacturing · Strategy](https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.600-10.pdf)
+- [P274 · 热等静压](https://felixjiashengfu.github.io/metal-industry-atlas/#P274)
+- [P286 · 增材后处理与零件鉴定](https://felixjiashengfu.github.io/metal-industry-atlas/#P286)
+- [R118 · 增材轻量钛支架](https://felixjiashengfu.github.io/metal-industry-atlas/#R118)
+- [AMF · Damage tolerant design of additively manufactured metallic components](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=930229)
+- [DEPOW · Assessment of trapped powder removal and inspection strategies for powder bed fusion techniques](https://link.springer.com/article/10.1007/s00170-020-04930-w)
+- [P280 · 电子束粉末床熔融](https://felixjiashengfu.github.io/metal-industry-atlas/#P280)
+- [Q37 · 工业计算机层析](https://felixjiashengfu.github.io/metal-industry-atlas/#Q37)
+- [R119 · 增材一体化歧管](https://felixjiashengfu.github.io/metal-industry-atlas/#R119)
+- [P278 · 增材设计、切片与支撑](https://felixjiashengfu.github.io/metal-industry-atlas/#P278)
+- [Q31 · 目视、焊缝量规与内窥](https://felixjiashengfu.github.io/metal-industry-atlas/#Q31)
+- [CT · Evaluating CT for metrology](https://www.nist.gov/publications/evaluating-ct-metrology-influence-material-thickness-measurements)
+- [Q50 · 密度、孔隙与流量压降](https://felixjiashengfu.github.io/metal-industry-atlas/#Q50)
+- [Q54 · 颗粒清洁度与残留物](https://felixjiashengfu.github.io/metal-industry-atlas/#Q54)
+- [Q40 · 泄漏与密封试验](https://felixjiashengfu.github.io/metal-industry-atlas/#Q40)
+- [DUST · Combustible Dust](https://www.osha.gov/combustible-dust/)
+- [I52920 · 工业增材制造过程与生产场所资格原则](https://www.iso.org/standard/76911.html)
+- [I52900 · 增材制造基础和术语](https://www.iso.org/standard/74514.html)

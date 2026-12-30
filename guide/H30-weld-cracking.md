@@ -20,7 +20,7 @@
 
 ## 把超声位置带到截面上
 
-由合格人员在可达面复核 A 的磁化方向与表面状态。对 B 先从翼缘背面用直探头绘出台阶各段的平面范围，再用经验证的斜入射扫查核查端部与熔合线的空间关系。复用焊前底图时，先把母板坐标换算到切割后的零件上，核对扫查覆盖和灵敏度。缺少可比底图时，原始分层仍须保留为候选。[[Q34]] [[Q35]] [[D35]] [[UT]]
+由合格人员在可达面复核 A 的磁化方向与表面状态。对 B 先从翼缘背面用直探头绘制各处反射的位置和深度图，再用经验证的斜入射扫查核查端部与熔合线的空间关系。复用焊前底图时，先把母板坐标换算到切割后的零件上，核对扫查覆盖和灵敏度。缺少可比底图时，原始分层仍须保留为候选。[[Q34]] [[Q35]] [[D35]] [[UT]]
 
 假设经批准从报废节点取样。截面 A 显示裂纹从焊趾进入粗晶热影响区，跨接头硬度测线在裂纹附近出现高值。焊材领用记录有缺口，预热记录只有起焊点。此时可把氢致开裂列为优先调查方向，仍需核查焊材暴露、坡口水分和实际热循环。记录缺失无法证明焊材受潮，迟取样测得的总氢也不能还原施焊时的扩散氢。[[Q12]] [[Q22]] [[I9015]] [[Q10]]
 
@@ -31,3 +31,31 @@
 A 沿同一焊材保管时段、设备和热控制记录追查，B 沿同一母板排版及相同受拘束节点追查。两份清单取并集，逐件写明待查部位、检测覆盖和解除隔离依据。发现同类指示或追溯断点时再扩大范围。[[P167]] [[P295]]
 
 由设计和焊接责任方分别评审氢源控制、接头厚向传力与换板需要。允许返修时，先确认缺陷清除范围，采用已批准的返修工艺。按适用规范从相应返修完成时点重新核算等待期，复查焊趾、返修两端和翼缘内部，保留新旧指示叠图。即使 A 已消失，B 仍需单独取得处置结论。[[WPS]] [[I17635]] [[Q33]] [[Q34]]
+
+<!-- ATLAS-AUTO-LINKS -->
+
+## 关联条目与出处
+
+- [R029 · 焊接 H 型钢与变截面梁](https://felixjiashengfu.github.io/metal-industry-atlas/#R029)
+- [M02 · 低合金高强结构钢](https://felixjiashengfu.github.io/metal-industry-atlas/#M02)
+- [Q31 · 目视、焊缝量规与内窥](https://felixjiashengfu.github.io/metal-industry-atlas/#Q31)
+- [Q33 · 磁粉检测](https://felixjiashengfu.github.io/metal-industry-atlas/#Q33)
+- [Q01 · 材证、标识与批次核对](https://felixjiashengfu.github.io/metal-industry-atlas/#Q01)
+- [P295 · 批次隔离、返工与偏差放行](https://felixjiashengfu.github.io/metal-industry-atlas/#P295)
+- [D40 · 钢焊接接头延迟氢裂纹](https://felixjiashengfu.github.io/metal-industry-atlas/#D40)
+- [HCR · Hydrogen cracks in steels · Identification](https://www.twi-global.com/technical-knowledge/job-knowledge/defects-hydrogen-cracks-in-steels-identification-045?vAction=swpTextOnly)
+- [Q34 · 常规超声探伤与测厚](https://felixjiashengfu.github.io/metal-industry-atlas/#Q34)
+- [Q35 · 相控阵超声与衍射时差法](https://felixjiashengfu.github.io/metal-industry-atlas/#Q35)
+- [D35 · 坡口侧壁与层间未熔合](https://felixjiashengfu.github.io/metal-industry-atlas/#D35)
+- [UT · Ultrasonic testing · PAUT, TOFD](https://www.asnt.org/what-is-nondestructive-testing/methods/ultrasonic-testing)
+- [Q12 · 金相与晶粒度](https://felixjiashengfu.github.io/metal-industry-atlas/#Q12)
+- [Q22 · 维氏与显微硬度](https://felixjiashengfu.github.io/metal-industry-atlas/#Q22)
+- [I9015 · 电弧焊接头硬度试验](https://www.iso.org/standard/32821.html)
+- [Q10 · 惰性气体熔融及热提取](https://felixjiashengfu.github.io/metal-industry-atlas/#Q10)
+- [D41 · 厚板焊接层状撕裂](https://felixjiashengfu.github.io/metal-industry-atlas/#D41)
+- [LAM · Lamellar tearing](https://www.twi-global.com/pdfs/files-public/bplamtear.pdf)
+- [Q13 · 夹杂物与洁净度评级](https://felixjiashengfu.github.io/metal-industry-atlas/#Q13)
+- [Q17 · 室温拉伸](https://felixjiashengfu.github.io/metal-industry-atlas/#Q17)
+- [P167 · 焊接工艺评定与组对](https://felixjiashengfu.github.io/metal-industry-atlas/#P167)
+- [WPS · Welder and weld procedure approval](https://www.twi-global.com/technical-knowledge/faqs/faq-what-are-the-differences-between-welder-approval-and-weld-procedure-approval)
+- [I17635 · 金属材料焊缝无损检测通则](https://www.iso.org/standard/85705.html)
