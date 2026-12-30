@@ -15,7 +15,7 @@ const typeEnglish={r:'Product routes',p:'Processes',m:'Materials',q:'Inspection'
 const showFields={
  r:['choice','materials','path','control','risk','tests','deliver'],m:['grades','stock','mechanism','use','risk','check'],
  p:['principle','fit','variables','risk','check'],q:['principle','setup','blind','record'],
- d:['symptom','causes','split','action','tests'],n:['material','condition','note'],s:['region','since','use','caution'],b:['org','kind','note'],g:['intro']
+ d:['symptom','causes','split','action','tests','applies'],n:['material','condition','note'],s:['region','since','use','caution'],b:['org','kind','note'],g:['intro']
 };
 const paths={
  search:'<circle cx="10" cy="10" r="7.2"/><path d="m15.5 15.5 5.5 5.5"/>',
@@ -50,13 +50,13 @@ const index=new Map(), props=new Map(), reverse=new Map();
 const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[\s·/\\,.\-–—()_、：:]/g,'');
 for(const r of all){
   if(r.material)props.set(r.material,[...(props.get(r.material)||[]),r]);
-  for(const f of ['materials','path','tests','refs','material']){
+  for(const f of ['materials','path','tests','refs','material','applies']){
     for(const id of new Set(ids(r[f])))reverse.set(id,[...(reverse.get(id)||[]),r])
   }
 }
 const alias={M01:'A36 Q235',M02:'Q355 S355',M29:'SUS304 304L 06Cr19Ni10',M30:'SUS316L 022Cr17Ni12Mo2',M35:'双相钢',M52:'铝合金 铝型材',M53:'铝合金 铝型材 6063-T5 6063-T6 6063-T66',M62:'紫铜 红铜 无氧铜 T2',M63:'紫铜 铜管',M78:'钛材',M79:'Ti64',P097:'高频焊管 直缝焊管',P114:'钣金 折弯机',P118:'深冲',P132:'激光下料',P138:'CNC 数控机加工',P140:'CNC 数控机加工',P141:'五轴 CNC 数控',P169:'气保焊 二保焊',P170:'氩弧焊 钨极氩弧焊',P184:'摩擦搅拌焊',P218:'渗碳淬火',P230:'不锈钢酸洗钝化',P236:'热镀锌 热浸锌 后镀锌 冷热镀锌',P239:'冷镀锌 电镀锌',P248:'喷粉 喷塑 粉末涂装',P279:'金属3D打印 SLM 激光选区熔化',P280:'EBM 金属3D打印',P282:'电弧增材 WAAM',Q07:'光谱仪 材质鉴别',Q34:'探伤 超声波',Q37:'探伤 CT',Q45:'NSS SST 盐雾',R021:'方矩管 方钢管 矩形管 HSS',R030:'护栏 栏杆 扶手 热镀锌',R032:'钢格板 格栅板 踏步板',R044:'钣金外壳 电控箱',G42124X3:'GB/T 6414-2017 铸件公差'};
 for(const r of all){
-  const rel=['materials','path','tests','refs','material'].flatMap(f=>list(r[f]));
+  const rel=['materials','path','tests','refs','material','applies'].flatMap(f=>list(r[f]));
   const heading=norm([r.name,r.en||'',r.code||'',r.id,r.grades||'',alias[r.id]||''].join(' '));
   const body=norm(Object.values(r).join(' '));
   const extra=norm(rel.map(t=>[t.name,t.code||'',t.grades||'',alias[t.id]||''].join(' ')).join(' ')+' '+(props.get(r.id)||[]).map(t=>t.name).join(' '));
@@ -227,7 +227,7 @@ function article(s){
 }
 function valBlock(r,k){
   if(k==='path')return list(r[k]).map((x,i)=>`<a href="#${x.id}" class="ministep">${format(i+1)}. ${esc(x.name)}</a>`).join('');
-  if(['materials','tests','material'].includes(k))return `<div class="rels">${refGroup(r[k])}</div>`;
+  if(['materials','tests','material','applies'].includes(k))return `<div class="rels">${refGroup(r[k])}</div>`;
   return esc(r[k]);
 }
 function flow(r){

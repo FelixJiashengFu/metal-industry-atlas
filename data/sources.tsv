@@ -183,3 +183,42 @@ CAP	TDK Electronics	Aluminum electrolytic capacitors	厂商资料	电极箔结�
 BFOIL	Hydro	Battery foil solution	厂商案例	电池用铝箔和涂布界面实例	https://www.hydro.com/en/global/media/news/2016/award-for-hydro-battery-foil-solution/
 RC	Research Council on Structural Connections	Specification for Structural Joints Using High-Strength Bolts · 2020	行业规范	高强螺栓连接、安装与检验，工程采用版本另核	https://boltcouncil.org/files/2020RCSCSpecification.pdf
 TERM	Kobe Steel	High strength and high formability copper alloy	厂商案例	端子带材成形、弹性与导电率的平衡	https://www.kobelco.co.jp/english/products/advanced-materials/copperplate/cac60.html
+TAIL	WorldAutoSteel	PHS tailored products	行业手册	分区热成形、拼焊及局部性能设计	https://ahssinsights.org/forming/press-hardened-steels/phs-tailored-products/
+TWB	WorldAutoSteel	Tailored products	行业手册	拼焊与差厚材料的工艺选择	https://ahssinsights.org/forming/tailored-products/tailored-products/
+CRASH	European Aluminium	Automotive manual · Crash management systems	行业手册	保险杠、挤压梁和吸能盒的架构实例	https://european-aluminium.eu/wp-content/uploads/2022/11/4_aam_crash-management-systems1.pdf
+WIND	worldsteel	Steel solutions · Wind turbines	行业资料	风电塔筒和基础结构用钢，作工艺背景	https://worldsteel.org/wp-content/uploads/Steel-solutions-in-the-green-economy-Wind-turbines.pdf
+MONO	Fraunhofer IGP	Annual Activity Report 2024	研究报告	厚板焊接和大型钢结构制造的研究例子	https://www.igp.fraunhofer.de/content/dam/agp/en/documents/annualReport/IGP-Annual%20Activity%20Report%202024-komprimiert.pdf
+FAA	Federal Aviation Administration	AC 33.15-3 · Powder bed fusion	监管资料	特定美国民机发动机零件粉床熔融工艺的合规指导边界，勿跨行业泛化	https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1041938
+FOOD	worldstainless	Food and beverage industry	行业资料	食品饮料设备中的不锈钢应用	https://worldstainless.org/applications/industrial-applications/food-and-beverage-industry/
+PMAPP	MPIF	The powder metallurgy industry	行业资料	烧结结构件、多孔轴承和过滤件应用	https://www.mpif.org/IntrotoPM/ThePMIndustry.aspx
+TSA	ASM International	Thermal spray processes and application examples	手册摘要	工业喷涂与冷喷沉积实例	https://dl.asminternational.org/technical-books/edited-volume/181/chapter/3673014/Thermal-Spray-Processes-and-Application-Examples
+BRIDGE	SCI	Bridge steelwork guidance · P185	行业手册	耐候钢桥梁细部、排水和构件制造	https://steelconstruction.info/upload/Wiki-Files/1/10/SCI_P185.pdf
+AMTOOL	NIST MEP	How smaller manufacturers can take advantage of AM	技术资料	增材在工装和制造业导入条件	https://www.nist.gov/blogs/manufacturing-innovation-blog/how-smaller-manufacturers-can-take-advantage-additive
+KITCHEN	ISSF / worldstainless	Commercial food equipment	行业资料	厨房及食品设备的铁素体不锈钢应用	https://worldstainless.org/wp-content/uploads/2025/02/ISSF_Commercial_food_equipment_The_Ferritic_Solution.pdf
+TACAP	KYOCERA AVX	Low ESR tantalum capacitors	厂商资料	钽电容元件构成及电性能	https://www.kyocera-avx.com/docs/techinfo/Tantalum-NiobiumCapacitors/low-esr-tantalum-capacitors-in-circuit-design.pdf
+HEATER	Kanthal	Metallic heating elements	厂商资料	炉用金属电热元件形态和材料	https://www.kanthal.com/products/furnace-products-and-heating-systems/electric-heating-elements/metallic-heating-elements/
+THERMO	Heraeus	Thermocouple wires	厂商资料	铂铑合金和热电偶丝材应用	https://www.heraeus.com/media/media/hpm/doc_hpm/electrical_contacts_1/Thermocouple_Wires.pdf
+SEAL	SCHOTT	Electronic packaging materials and design	厂商资料	匹配封接、压缩封接与材料膨胀系数	https://www.schott.com/en-us/expertise/electronic-packaging/materials-and-design
+DSS	ISSF	Duplex stainless steels	行业手册	双相不锈钢行业应用与耐蚀性能	https://worldstainless.org/wp-content/uploads/2025/02/ISSF_Duplex_Stainless_Steels.pdf
+HIGH	Atlas Steels / worldstainless	Stainless steel grade sheets	厂商资料	高温不锈钢与各牌号应用限制	https://worldstainless.org/wp-content/uploads/2025/02/stainless-steel-grade-sheets.pdf
+ZR	Alleima	Zr 702 · Tube and pipe	厂商样本	工业锆管的状态与使用条件	https://www.alleima.com/contentassets/ea4eec0e89444637aef473241ce6717b/datasheet-alleima-zr-702-en-v2025-05-09-0638-version-1.pdf/download
+MALLE	ASM International	Malleable irons	手册摘要	可锻铸铁的组织与制备	https://dl.asminternational.org/technical-books/monograph/120/chapter-abstract/2265977/Malleable-Irons?redirectedFrom=PDF
+ECON	European Aluminium	Design for cost optimization	行业手册	批量、设计及料重对加工路线的影响	https://european-aluminium.eu/wp-content/uploads/2022/11/aam-design-4-design-for-cost-optimization.pdf
+LFW	TWI	Linear friction welding	技术资料	非回转几何和整体叶盘的固相接合	https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-linear-friction-welding
+CS	ASM International	Steel castings	手册摘要	碳钢与低合金铸钢件分类和制造	https://dl.asminternational.org/handbooks/edited-volume/16/chapter-abstract/245784/Steel-Castings
+SCST	ASM International	Spray casting	手册摘要	雾化熔滴沉积形成坯料，区分雾化制粉和薄涂层	https://dl.asminternational.org/handbooks/edited-volume/27/chapter-abstract/367746/Spray-Casting
+WP	TWI	Weld porosity	技术资料	气孔的分布、污染与气体保护	https://www.twi-global.com/technical-knowledge/job-knowledge/defects-imperfections-in-welds-porosity-042
+HOT	TWI	Solidification cracking	技术资料	熔焊凝固开裂、凝固末端与几何	https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-hot-cracking-solidification-cracking
+LAM	TWI	Lamellar tearing	技术资料	厚板夹杂取向与厚向收缩拘束	https://www.twi-global.com/pdfs/files-public/bplamtear.pdf
+DIST	TWI	Distortion control by fabrication techniques	技术资料	工装、焊序与变形控制	https://www.twi-global.com/technical-knowledge/job-knowledge/distortion-control-prevention-by-fabrication-techniques-036
+CD	ASM International	Common defects in various casting processes	手册摘要	铸造方法与缺陷分类	https://dl.asminternational.org/handbooks/edited-volume/27/chapter-abstract/372716/Common-Defects-in-Various-Casting-Processes?redirectedFrom=PDF
+WET	American Galvanizers Association	Finish and appearance · Wet storage stain	行业手册	湿储存白色产物、通风和检查	https://galvanizeit.org/inspection-course/types-of-inspection/finish-appearance/finish-visual-defects/u-z
+SKF	SKF Evolution	Bearing damage analysis · ISO 15243	技术资料	滚动轴承损伤分类与外观辨析	https://evolution.skf.com/bearing-damage-analysis-iso-15243-is-here-to-help-you/
+AMF	NIST	Damage tolerant design of additively manufactured metallic components	技术论文	金属增材缺陷与损伤容限的分析边界	https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=930229
+CORT	ASM International	Forms of corrosion	手册摘要	点蚀、缝隙腐蚀、应力腐蚀等失效模式	https://dl.asminternational.org/handbooks/edited-volume/139/chapter-abstract/2489038/Forms-of-Corrosion?redirectedFrom=fulltext
+HE	ASM International	Hydrogen embrittlement failure of cap screws	案例摘要	特定高强紧固件氢损伤调查，不作为通用判定	https://dl.asminternational.org/failure-analysis/edited-volume/75/chapter-abstract/1852815/Hydrogen-Embrittlement-Failure-of-Cap-Screws
+HTF	ASM International	Carbon steel heat treating problems	案例摘要	热处理异常的金相、硬度和断口证据	https://dl.asminternational.org/failure-analysis/edited-volume/85/chapter-abstract/1871632/Carbon-Steel-Heat-Treating-Problems
+CLEAN	Zhang & Thomas · ISIJ International, 2003	State of the Art in Evaluation and Control of Steel Cleanliness	技术综述	夹杂物直接与间接评价、取样代表性及钢液洁净度	https://ccc.mines.edu/PDF%20Files/Publications/03_ISIJ_Zhang_CleanlinessReview_post.pdf
+HPDC	Crystals 2023, 13, 1014	Detection of Porosity in Impregnated Die-Cast Aluminum Alloy Piece by Metallography and Computer Tomography	技术论文	浸渗压铸件的金相与 CT 孔隙检测案例，不能外推其他产品合格率	https://www.mdpi.com/2073-4352/13/7/1014
+BURN	Materials 2023, 16, 2493	Towards Understanding Subsurface Characteristics in Burn Process of Gear Profile Grinding	技术论文	磨齿烧伤的微观组织与亚表层影响实例	https://www.mdpi.com/1996-1944/16/6/2493
+DEPOW	International Journal of Advanced Manufacturing Technology	Assessment of trapped powder removal and inspection strategies for powder bed fusion techniques	技术论文	粉床工艺困粉清理与检测策略，复杂通道的验证边界	https://link.springer.com/article/10.1007/s00170-020-04930-w

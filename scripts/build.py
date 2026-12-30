@@ -16,7 +16,7 @@ SCHEMA = {
     'm':('materials-*','id group name en grades stock mechanism use risk check refs'),
     'p':('process-*','id group name en principle fit variables risk check refs'),
     'q':('testing-*','id group name en principle setup blind record refs'),
-    'd':('defects-*','id group name en symptom causes split action tests refs'),
+    'd':('defects-*','id group name en symptom causes split action tests applies refs'),
     'n':('properties','id material group name value unit condition note refs'),
     's':('standards','id region group code name since use caution url'),
     'b':('sources','id org title kind note url'),
@@ -25,7 +25,7 @@ FIELDS = dict(grades='牌号举例',stock='产品形态与状态',mechanism='组
     check='验证要点',principle='工作原理',fit='何时选用',variables='设备与工艺变量',setup='取样与实施',
     blind='检测盲区',record='报告要素',choice='选材与路线取舍',control='关键控制点',deliver='交付证据',
     symptom='现场特征',causes='候选原因',split='如何区分',action='处置与复验',caution='容易误用的地方',
-    materials='候选材料',path='典型工序',tests='检验线索',material='对应材料',refs='资料与标准',since='实施日期或版本提示',
+    applies='相关产品与工序',materials='候选材料',path='典型工序',tests='检验线索',material='对应材料',refs='资料与标准',since='实施日期或版本提示',
     org='机构',kind='来源类型',region='体系',condition='条件与出处',note='阅读提示')
 
 def number(r):
@@ -77,7 +77,7 @@ def validate(entries):
         if not re.fullmatch(r'[A-Z][A-Z0-9]+',code): errors.append(f'Bad id {code}')
         if r['type'] in 'rmpqdn' and not re.fullmatch(r['type'].upper()+r'\d{2,}',code):
             errors.append(f'Bad prefix {code}')
-        for field, ok in [('refs','bs' if r['type']!='g' else 'rmpqdnsb'),('materials','m'),('path','p'),('tests','q'),('material','m')]:
+        for field, ok in [('refs','bs' if r['type']!='g' else 'rmpqdnsb'),('materials','m'),('path','p'),('tests','q'),('material','m'),('applies','rmp')]:
             ids=r.get(field,'').split()
             if field!='path' and len(set(ids))!=len(ids):
                 errors.append(f'{code} duplicate {field} {ids}')
@@ -132,7 +132,7 @@ def handbooks(entries, index):
                 for field in r:
                     if field not in FIELDS or field=='refs': continue
                     val=r[field]
-                    if field in ['materials','tests','material','path']:
+                    if field in ['materials','tests','material','path','applies']:
                         val=refs(val,' → ' if field=='path' else ' · ')
                     lines+=[f"**{FIELDS[field]}**　{val}",'']
                 if typ=='m':
