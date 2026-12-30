@@ -72,8 +72,8 @@ MODEL	ASM International	ASM Handbook 22A · Fundamentals of Modeling for Metals 
 SIM	ASM International	ASM Handbook 22B · Metals Process Simulation	手册目录	工艺模拟与实验校验	https://dl.asminternational.org/handbooks/edited-volume/58/Metals-Process-Simulation
 TEAL	Aluminum Association	Teal Sheets · December 2025	注册目录	按四位号检索变形铝成分上下限。注意单值、余量和注释	https://www.aluminum.org/sites/default/files/2026-01/Teal%20Sheets%20December%202025.pdf
 PINK	Aluminum Association	Pink Sheets · 2025	注册目录	铸件及铸锭的铝合金编号、成分说明与脚注	https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
-AL6	Hydro	EN AW-6063 · Extruded products	厂商样本	核型材状态和壁厚分档，读表底注释	https://www.hydro.com/Document/Doc/Hydro%20EN%20AW%206063.PDF?docId=7823
-AL8	Hydro	EN AW-6082 · Extruded products	厂商样本	挤压型材机械性能、状态与厚度范围	https://www.hydro.com/globalassets/08-about-hydro/hydro-worldwide/germany/extrusion-germany/alloy-data-sheets/hydro-en-aw-6082.pdf
+AL6	Hydro	EN AW-6063 · Extruded products	厂商样本	核型材状态和壁厚分档，读表底注释	https://www.hydro.com/globalassets/08-about-hydro/hydro-worldwide/germany/extrusion-germany/alloy-data-sheets/hydro-en-aw-6063.pdf
+AL8	Hydro	EN AW-6082 · Extruded products	厂商样本	挤压型材机械性能、状态与厚度范围	https://www.hydro.com/Document/Index?id=7824&name=Hydro+EN+AW+6082.PDF
 SS1	Outokumpu	Core range datasheet	厂商样本	304、304L 等产品典型化学成分及性能表	https://www.outokumpu.com/en/products/product-ranges/-/media/files/products/core/outokumpu-core-range-datasheet.pdf?modified=20251117111909&revision=025e9931-a1d5-4c8f-8ff5-f881d38916da
 SS2	Outokumpu	Supra range datasheet	厂商样本	含钼奥氏体不锈钢的典型成分、耐蚀性和加工	https://www.outokumpu.com/-/media/files/products/supra/outokumpu-supra-range-datasheet.pdf?modified=20251117111951&revision=7a909396-d1f3-4d36-9c1c-99606be41fd2
 SS3	Outokumpu	Forta range datasheet	厂商样本	双相钢产品成分、强度与应用	https://www.outokumpu.com/-/media/files/products/forta/outokumpu-forta-range-datasheet.pdf?hash=7B45A6772A1C9FEFB2A94D694F888912&modified=20251117111938&revision=a7abe2a9-7ebb-45aa-88bf-ce0e9d4aca12
@@ -110,7 +110,7 @@ PGM	Heraeus	Palladium · Contact materials	厂商样本	贵金属触点材料的
 RE	U.S. DOE	Rare Earth Permanent Magnets · Supply chain	研究报告	永磁体的原材料、加工与供应链	https://www.energy.gov/sites/default/files/2024-12/Neodymium%2520Magnets%2520Supply%2520Chain%2520Report%2520-%2520Final%5B1%5D.pdf
 HIP	Bodycote	What we do	厂商资料	热处理与热等静压工业服务类别	https://www.bodycote.com/investors/our-business/what-we-do/?lang=en
 ION	Bodycote	Ion implantation	厂商资料	表面离子注入的作用、对象与工艺限制	https://www.bodycote.com/wp-content/uploads/2024/06/FICHE_implantation_ionique_2016-EN-2.pdf
-REC	Heraeus	Precious metal recycling	厂商资料	贵金属物料循环、精炼与质量管理	https://www.heraeus.com/media/media/hpm/doc_hpm/products_and_solutions_12/hydrogen_systems_4/precious-metal-recycling.pdf
+REC	Heraeus	Recycling precious metal scrap from industry	厂商资料	贵金属物料循环、取样、加工与回收	https://www.heraeus-precious-metals.com/en/precious-metal-recycling/precious-metal-scrap/
 CRM	U.S. DOE	Critical Materials Assessment 2023	研究报告	电工材料、磁体及能源系统用金属	https://www.energy.gov/sites/default/files/2023-07/doe-critical-material-assessment_07312023.pdf
 CLAD	TWI	What is roll bonding?	技术资料	复合板带轧制结合原理与典型层合应用	https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-roll-bonding
 DT	NIST	Digital twin implementation based on ISO 23247	研究报告	以具体制造用例确定数字孪生的数据接口	https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.400-2.pdf
@@ -161,8 +161,8 @@ BALL	NSK	Identifying Ball Screw Quality	厂商资料	滚珠丝杠精度、制造
 COIL	ASM International	Steel Springs	手册摘要	弹簧材料与生产路线，注意成形和使用条件	https://dl.asminternational.org/handbooks/edited-volume/16/chapter-abstract/246785/Steel-Springs
 SHOT	ASM International	Shot Peening	手册摘要	喷丸强化、压应力与疲劳应用	https://dl.asminternational.org/handbooks/edited-volume/20/chapter-abstract/296268/Shot-Peening
 CAN	Aluminum Association	Life cycle assessment of aluminium cans §3.2.3	行业研究	制罐工艺、罐身和盖料的工序边界	https://www.aluminum.org/sites/default/files/2021-10/2021AluminumCanLCAReportFullVersion.pdf
-MESH	Telas Wire Cloth	Wire cloth	厂商资料	编织网用语、开孔及丝径	https://www.wirecloth.org/wire_cloth/wire_cloth.html
-EXPAND	Expanded Metal Company	What is expanded metal?	厂商资料	切缝和拉伸形成整体钢板网	https://www.expandedmetalcompany.com/media/brochures/EMC%20Architectural%20Brochure.pdf
+MESH	Haver & Boecker	Types of weave and apertures	厂商资料	编织网的织法、开口和用途区别	https://www.haverboecker.com/en/products/wire-mesh-products/metal-wire-mesh/types-of-weave-and-apertures/
+EXPAND	Expanded Metal Company	Standard Mesh Product Guide	厂商资料	切缝和拉伸形成整体钢板网，明确方向与尺寸定义	https://www.expandedmetalcompany.com/media/productattach/e/x/expanded_metal_company_standard_product_guide_portrait_standard_resolution_.pdf
 ROPE	Mazzella	Parts of a wire rope	厂商资料	钢丝、股、绳芯和润滑的作用	https://www.mazzellacompanies.com/learning-center/what-are-the-parts-of-a-wire-rope/
 SINK	Hydro	Heat sinks for machining	厂商资料	铝挤压与机加工形成散热件	https://www.hydro.com/gb/global/aluminium/products/extruded-profiles/aluminium-extrusions-in-use/heat-sinks-for-machining/
 AUST	IMOA / worldstainless	Practical guidelines for the fabrication of austenitic stainless steels	行业手册	奥氏体不锈钢的成形、焊接和制造实践	https://worldstainless.org/wp-content/uploads/2025/03/Austenitics.pdf
@@ -172,7 +172,7 @@ REBAR	Concrete Reinforcing Steel Institute	Reinforcing steel	行业资料	钢筋
 RSTEEL	voestalpine Railway Systems	Heat-treated premium rail	厂商样本	轨头热处理、耐磨及接触疲劳用途示例	https://www.voestalpine.com/railway-systems/en/products/350-ht-hsh-rail/
 TIN	U.S. Steel	Tin mill products	厂商资料	镀锡和无锡包装钢材的产品形式	https://www.ussteel.com/es/customers/products/tin
 RBSS	worldstainless	Stainless rebar properties	行业资料	不锈钢筋的耐蚀选择和产品特征	https://worldstainless.org/applications/architecture-building-and-construction-applications/stainless-steel-rebar/stainless-properties/
-KF	SOLIDWORKS	K-Factor	技术资料	单个折弯的中性层展开长度计算，K 需与实际工艺校核	https://help.solidworks.com/2013/english/SolidWorks/sldworks/c_K_Factor.htm
+KF	SOLIDWORKS	K-Factor	技术资料	单个折弯的中性层展开长度计算，K 需与实际工艺校核	https://help.solidworks.com/2025/english/SolidWorks/sldworks/c_K_Factor.htm?id=25.5.2
 STDN	bauforumstahl	Structural steel sections and plates · EPD	行业样本	普通结构钢示例密度，估重时按采购材料复核	https://steelconstruction.info/upload/Wiki-Files/6/64/Bauforumstahl_EPD_2018.pdf
 PAINT	Hempel	Explanatory notes to product datasheets	厂商资料	体积固体分、干膜厚度和理论涂布率的关系	https://www.hempel.com/-/media/Files/Global/PDF/Technical-Guidelines/Explanatory-notes-to-product-datasheets-2023.pdf
 GAUGE	American Galvanizers Association	Coating thickness measurements	行业手册	锌层质量和厚度的转换口径与测量方法	https://galvanizeit.org/knowledgebase/article/inspection-of-products-coating-thickness-measurements
@@ -222,3 +222,15 @@ CLEAN	Zhang & Thomas · ISIJ International, 2003	State of the Art in Evaluation 
 HPDC	Crystals 2023, 13, 1014	Detection of Porosity in Impregnated Die-Cast Aluminum Alloy Piece by Metallography and Computer Tomography	技术论文	浸渗压铸件的金相与 CT 孔隙检测案例，不能外推其他产品合格率	https://www.mdpi.com/2073-4352/13/7/1014
 BURN	Materials 2023, 16, 2493	Towards Understanding Subsurface Characteristics in Burn Process of Gear Profile Grinding	技术论文	磨齿烧伤的微观组织与亚表层影响实例	https://www.mdpi.com/1996-1944/16/6/2493
 DEPOW	International Journal of Advanced Manufacturing Technology	Assessment of trapped powder removal and inspection strategies for powder bed fusion techniques	技术论文	粉床工艺困粉清理与检测策略，复杂通道的验证边界	https://link.springer.com/article/10.1007/s00170-020-04930-w
+CERT	CWB Group	Validating certification	机构目录	核查认证公司、地点、工作范围及人员资格的入口	https://www.cwbgroup.org/services/public-safety/validating-certification
+SPOT	TWI	Minimising weld splash for resistance spot welding	技术资料	电阻点焊飞溅与焊接窗口的控制	https://www.twi-global.com/technical-knowledge/faqs/faq-how-can-i-minimise-weld-splash-for-resistance-spot-weld-quality-and-safety-reasons
+FSWF	TWI	Phased array inspection and fatigue performance of FSW joints	技术论文	搅拌摩擦焊的相控阵响应和疲劳样件相关，不能直接给所有接头判级	https://www.twi-global.com/technical-knowledge/published-papers/correlation-of-phased-array-inspection-and-fatigue-performance-of-fsw-joints-june-2007
+U01	国家统计局	国民经济行业分类与注释 · 2017 年版按第 1 号修改单修订	统计分类	按主要经济活动查分类及注释。留意黑色和有色金属铸造在大类 33	https://www.stats.gov.cn/sj/tjbz/gmjjhyfl/
+U02	US Census Bureau	North American Industry Classification System · United States 2022	统计分类	第 331 和 332 分部门。核钢厂与外购钢加工、铸造和结构件制造的区别	https://www.census.gov/naics/reference_files_tools/2022_NAICS_Manual.pdf
+U03	Statistics Canada	NAICS Canada 2022 Version 1.0 · 3315 Foundries	统计分类	加拿大铸造业分组及黑色、有色铸造子类，可沿父级追溯	https://www23.statcan.gc.ca/imdb/p3VD.pl?CLV=3&CPV=3315&CST=27012022&CVD=1369949&Function=getVD&MLV=5&TVD=1369825
+U04	Canada Border Services Agency	Customs Tariff T2026 · Chapter 72 Iron and steel	商品分类	加拿大 T2026 初版品目及章注示例，申报时另查生效版本、完整税号及裁定	https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/00/ch72-eng.html
+U05	ISRI	Scrap Specifications Circular 2024	行业规范	有色金属挤压废铝与黑色废钢交易规格示例，采用版本和偏差按买卖约定核实	https://www.isrispecs.org/wp-content/uploads/2024/04/isri-specs2024final.pdf
+U06	worldsteel	November 2026 crude steel production	统计资料	2026 年 12 月 22 日发布，70 个报告国的 11 月单月及年初至 11 月累计数据	https://worldsteel.org/media/press-releases/2026/november-2026-crude-steel-production/
+U07	国家统计局	2026 年 11 月份规模以上工业增加值增长 4.6%	统计资料	2026 年 12 月 15 日发布，查主要产品实物产量的单月和累计列及可比口径说明	https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html
+KEYH	NIST	Keyhole pores reduction in laser powder bed fusion additive manufacturing of nickel alloy 625	技术论文	镍合金 625 实例的钥孔型孔隙及降低方法，不能照搬设备参数	https://www.nist.gov/publications/keyhole-pores-reduction-laser-powder-bed-fusion-additive-manufacturing-nickel-alloy-625
+RIVB	TWI	Riv-bonding	技术资料	涂胶、定位铆接、固化及工艺兼容性	https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-riv-bonding

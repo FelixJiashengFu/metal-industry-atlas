@@ -36,6 +36,7 @@ G12467X2	中国	焊接	GB/T 12467.2-2009	金属材料熔焊质量要求 第2部�
 G1800X1	中国	几何与图样	GB/T 1800.1-2020	产品几何技术规范（GPS） 线性尺寸公差ISO代号体系 第1部分：公差、偏差和配合的基础	2020-11-01	线性尺寸公差代号、偏差和配合基础	先确定功能及基准温度，再选配合和验收方法	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=B2EA3A6454B903DCF466A0CE16F2ED26
 G1182	中国	几何与图样	GB/T 1182-2018	产品几何技术规范（GPS） 几何公差 形状、方向、位置和跳动公差标注	2019-04-01	形状、方向、位置和跳动的标注	明确基准次序和约束状态，勿与其他图样体系默认规则混用	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C87A687A21B36E2F2D3A09BDF03DCA01
 G1800X2	中国	几何与图样	GB/T 1800.2-2020	产品几何技术规范（GPS） 线性尺寸公差ISO代号体系 第2部分：标准公差带代号和孔、轴的极限偏差表	2020-11-01	标准孔轴偏差查表	尺寸分段、上下偏差和单位应由受控文本核定	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8450464EA932756AE6C10593E68AA1AF
+G3094	中国	钢材与管型材	GB/T 3094-2026	冷拔异型钢管	2026-12-01	按冷拔成形的异型钢管订货	与辊弯焊接结构空心型材的工艺和用途区分，核产品标准和截面公差	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=1C28896352B9D37A1DD2897E8A2E6A07
 G1348	中国	铸件	GB/T 1348-2019	球墨铸铁件	2020-07-01	约定性能级别、试块和取样	须区分附铸、单铸与本体试验。旧版 2009 已被代替	https://std.samr.gov.cn/gb/search/gbDetailed?id=9BFCCC5CEDF00F87E05397BE0A0A747C
 G1173	中国	铸件	GB/T 1173-2013	铸造铝合金	2014-06-01	铝合金铸造材料要求	铸造方法、状态和取样约定需配套。与变形铝分开	https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7E207D3A7E05397BE0A0AB82A
 G42124X3	中国	铸件	GB/T 42124.3-2025	模制件的尺寸和几何公差 第3部分 · 铸件及机械加工余量	2025-12-01	铸造毛坯公差和加工余量	已全部代替 GB/T 6414-2017。存量图纸先办受控版本核对，再决定变更	https://std.samr.gov.cn/gb/search/gbDetailed?id=36DE96AA3EC2CD71E06397BE0A0A23D9
@@ -127,3 +128,19 @@ W472	加拿大	焊接	CSA W47.2 · CWB	铝熔焊企业认证	按合同核版	查
 I9606	ISO	焊接	ISO 9606-1:2012	钢熔焊焊工资格考试	按合同核版	核焊接方法、材料、位置等范围	核持续有效条件、采用文本与修订，自动焊操作人员另查	https://www.iso.org/standard/54936.html
 I4386	ISO	取样与检测	ISO 4386-1:2019	多层金属滑动轴承的结合超声检验	按合同核版	按适用轴瓦合金层及厚度核结合缺陷	不把一般厚板超声灵敏度平移到轴瓦曲面或薄层	https://www.iso.org/standard/77223.html
 I6509	ISO	取样与检测	ISO 6509-1:2014	含锌铜合金耐脱锌性试验	按合同核版	黄铜脱锌深度评价方法	验收判据、饮用水接触和有害元素限值需另核适用要求	https://www.iso.org/standard/59999.html
+W59	加拿大	焊接	CSA W59:24	钢结构焊接施工	按合同核版	在项目采用时核焊接施工、质量及检验分工	与 W47.1 企业资格及具体焊接工艺评定分别核查	https://webstore.ansi.org/standards/csa/CSAW592024
+W592	加拿大	焊接	CSA W59.2:24	铝结构焊接施工	按合同核版	铝焊件的施工和检验规范入口	不用钢结构预认可细节替代，先查合金和热处理影响	https://webstore.ansi.org/standards/csa/csaw592024-2524362
+CSAS16	加拿大	结构钢	CSA S16:24	钢结构设计与施工	按合同核版	建筑钢结构设计、连接和建造的项目选版入口	以受管辖地和项目采用版为准，不能凭材料合格推断结构合格	https://webstore.ansi.org/standards/csa/CSAS162024
+CSAG164	加拿大	表面防护	CSA G164:26	不规则形状制件的镀锌	按合同核版	以电力和通信系统用制件为主要范围，含热浸和热扩散	目录列出连续镀线、板带和部分自动镀管等排除项，一般建筑构件先核项目指定	https://webstore.ansi.org/standards/csa/csag1642026
+I14713	ISO	表面防护	ISO 14713-2:2019	钢铁制件热浸镀锌设计建议	按合同核版	从设计阶段核几何、排液及制造要求	具体孔位、吊挂和浸镀能力需镀厂会签，验收另查制件标准	https://www.iso.org/standard/71136.html
+EN10204	欧洲	质量管理	EN 10204:2004	金属产品检验文件的类型	按合同核版	按 BSI 采用版目录核文件类型，结合产品标准与订单	核具体检验结果及签署身份，不能从文件标题推断每项都已实测	https://webstore.ansi.org/standards/bsi/BSEN102042004
+I129445	ISO	表面防护	ISO 12944-5:2019	防护涂料体系	按合同核版	在已知环境、寿命目标与基材后筛选适用体系	核具体分册排除范围、涂料商配套和施工窗口	https://www.iso.org/standard/12944-5
+I129447	ISO	表面防护	ISO 12944-7:2017	涂装施工及监督	按合同核版	确认施工条件、监督和过程记录	现场和工厂作业分别定义，制造商产品数据表与合同共同核验	https://www.iso.org/standard/64837.html
+I129448	ISO	表面防护	ISO 12944-8:2017	新建及维护涂装规格书	按合同核版	编制构件清单、维护与检查文件	现场补口、修补、显著表面及测点定义要明确	https://www.iso.org/standard/64838.html
+A351	ASTM	设备与管道	ASTM A351/A351M-24e1	奥氏体承压铸钢件	按合同核版	阀体、管件与法兰等适用奥氏体铸件的材料规范	锻件与双相铸件另核，成套压力等级与试验由设计及产品文件决定	https://store.astm.org/a0351_a0351m-24e01.html
+A403	ASTM	设备与管道	ASTM A403/A403M-26b	加工奥氏体不锈钢管件	按合同核版	对焊管件等的材料、制造类别与热处理入口	与管件尺寸及工艺管道规范配套，不能用母管材证代替	https://store.astm.org/a0403_a0403m-26b.html
+A609	ASTM	取样与检测	ASTM A609/A609M-12(2023)	碳钢、低合金钢及马氏体不锈铸钢件超声检测	按合同核版	按适用铸钢与检测区选择校准和检测程序	不自动适用于粗晶奥氏体铸件，铸件本体与修补焊缝分别评定	https://store.astm.org/a0609_a0609m-12r23.html
+B120	ASME	几何与图样	ASME B1.20.1-2013 (R2018)	通用英制管螺纹	按合同核版	NPT 等牙型、尺寸及量规体系	核实际锥度、基面和密封方式，不与 ISO 管螺纹混配	https://www.asme.org/codes-standards/find-codes-standards/b1201-pipe-threads-general-purpose-inch
+I7	ISO	几何与图样	ISO 7-1:1994	通过螺纹密封的管螺纹	按合同核版	R、Rc、Rp 类型的尺寸及标记入口	另核规具标准、修订件、密封要求与实际适用产品	https://www.iso.org/standard/20819.html
+B1634	ASME	设备与管道	ASME B16.34-2025	法兰、螺纹与焊接端阀门	按合同核版	阀门材料、额定与检查的适用范围入口	按型式、端部和设计选用，主体和关闭件分别确认	https://www.asme.org/codes-standards/find-codes-standards/b16-34-valves-flanged-threaded-welding-end/2025/pdf
+I9044	ISO	钢材与管型材	ISO 9044:2016	工业编织金属丝网	按合同核版	规定范围内的网孔、尺寸与检验	与过滤性能、密纹特殊网和拉伸网分开	https://www.iso.org/standard/62411.html
