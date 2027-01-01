@@ -2,6 +2,8 @@
 
 **[打开交互图谱](https://felixjiashengfu.github.io/metal-industry-atlas/)**　·　[全链图谱与缺陷分诊](https://felixjiashengfu.github.io/metal-industry-atlas/#atlas)　·　[在线工程表单](https://felixjiashengfu.github.io/metal-industry-atlas/#forms)　·　[下载离线网页与空表](https://felixjiashengfu.github.io/metal-industry-atlas/Metal-Atlas-offline.zip)　·　[33 篇专题](guide/README.md)　·　[技术分册](handbook/README.md)　·　[采购与质量表单](templates/README.md)
 
+<a href="https://github.com/FelixJiashengFu/metal-industry-atlas#start-of-content" title="打开仓库后，点击右上角的 Star"><img src=".github/star-zh.svg" width="182" height="36" alt="在 GitHub 点星 · metal-industry-atlas"></a>
+
 <img align="right" width="350" src="docs/assets/train.webp" alt="原创斜齿轮、轴承和阶梯轴教学模型">
 
 拿到一张零件图，先决定有什么材料和制造方法可选，再查各道工序会引入什么缺陷、怎样区分原因，以及交货时需要哪些证据。

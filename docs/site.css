@@ -39,6 +39,9 @@ svg{flex-shrink:0;vertical-align:middle}
 .hero:before,.sCard:before,.cutaway:before{content:'';position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='136' height='136'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.83' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' opacity='.7' d='M0 0h136v136H0z'/%3E%3C/svg%3E");opacity:.065}
 .hero:after{content:'';position:absolute;inset:0;z-index:-1;background-image:linear-gradient(90deg,#b5c5cd0c 1px,transparent 1px),linear-gradient(#b5c5cd0c 1px,transparent 1px);background-size:43px 43px;background-position:center;mask-image:linear-gradient(90deg,transparent 10%,#111 72%,#111)}
 .heroInner{position:relative;display:grid;grid-template-columns:49% 51%;align-items:center;min-height:clamp(438px,34vw,516px)}
+.atlas-heading{display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px}
+.atlas-star{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding-inline:12px;border:1px solid var(--cut);border-radius:4px;font-size:13px;font-weight:600;color:var(--metal)}
+.atlas-star span,.atlas-star:hover,.atlas-star:focus-visible{color:var(--warm);border-color:currentColor}
 .intro{position:relative;z-index:3;padding:46px 0 50px}
 .eyebrow,.sheading small,.sCard small,.fig,.sidecap,.metas small{font:500 12px/1.4 var(--mono);letter-spacing:.12em}
 .eyebrow{color:var(--warm);gap:12px;font-size:13px;letter-spacing:.145em}

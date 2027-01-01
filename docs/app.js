@@ -134,7 +134,8 @@ const shelf=[['R018','热轧型钢','beam','LONG PRODUCTS'],['R004','高强度�
 const stages=[['炉料与冶炼','P011','P016','P030','P035'],['熔化与铸造','P049','P053','P056','P057'],['轧制与成形','P067','P089','P114','P118'],['切割与机加','P132','P138','P140','P150'],['焊接与装配','P169','P170','P184','P190'],['热处理与防护','P218','P233','P236','P248'],['粉末与增材','P270','P275','P279','P282'],['检验与回收','Q17','Q34','Q43','P297']];
 function home(){
   return `<section class="hero"><div class="wrap heroInner">
-    <div class="intro"><div class="eyebrow"><i></i> METAL INDUSTRY ATLAS</div>
+    <div class="intro"><div class="atlas-heading"><div class="eyebrow"><i></i> METAL INDUSTRY ATLAS</div>
+    ${external(A.repo,'<span aria-hidden="true">★</span> GitHub Star','atlas-star')}</div>
     <h1>金属工业图谱</h1><p>从材料到成品，查制造工艺、选材依据与检验方法。</p>
     ${searchBar()}${suggest()}</div>
     <div class="model"><div class="cad"></div><div class="cross ptl">+</div><div class="cross ptr">+</div><div class="cross pbl">+</div><div class="cross pbr">+</div>
